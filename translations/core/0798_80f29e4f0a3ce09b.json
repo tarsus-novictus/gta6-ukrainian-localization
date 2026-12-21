@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0798_80f29e4f0a3ce09b.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "af6abfd495e66c26",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "8dc8c00d",
+      "uk": "Відпустити"
+    },
+    {
+      "hash": "4f06da04",
+      "uk": "Схопити"
+    },
+    {
+      "hash": "225860db",
+      "uk": "Прийняти"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0964_979bc3347f667834.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "4afbb60d52dab91f",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "aa8f2f33",
+      "uk": "Привіт?"
+    },
+    {
+      "hash": "a66f9213",
+      "uk": "Привернути увагу"
+    }
+  ]
+}

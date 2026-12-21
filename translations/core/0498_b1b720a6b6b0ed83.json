@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0498_b1b720a6b6b0ed83.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "874ee72c59f34bf1",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "eb88f373",
+      "uk": "Окей..."
+    },
+    {
+      "hash": "bef6d70e",
+      "uk": "Ти що робиш?"
+    },
+    {
+      "hash": "8aecacc1",
+      "uk": "Ти як?"
+    },
+    {
+      "hash": "41092994",
+      "uk": "Бро з «Максимум людино-годин»"
+    }
+  ]
+}

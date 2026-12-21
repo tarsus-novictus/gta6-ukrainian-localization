@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0905_d28e859138a1210e.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "04a1d7094b488e74",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "637e2a45",
+      "uk": "Обтрусити"
+    },
+    {
+      "hash": "35b8f66f",
+      "uk": "Дражнити"
+    },
+    {
+      "hash": "9df808d9",
+      "uk": "Пограбувати"
+    },
+    {
+      "hash": "5d093d96",
+      "uk": "Віддати сумку"
+    }
+  ]
+}

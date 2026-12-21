@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0975_e8bba1a2d86d770d.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "e7c1085effcb8eab",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "29622146",
+      "uk": "Дати напиток"
+    },
+    {
+      "hash": "cab02d56",
+      "uk": "Поговорити"
+    },
+    {
+      "hash": "403ee8d3",
+      "uk": "Візьміть ~o~води~s~ для Лусії"
+    }
+  ]
+}

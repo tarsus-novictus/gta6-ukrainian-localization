@@ -1,0 +1,1301 @@
+{
+  "source": "core",
+  "file": "0778_4451b89c525f7612.yldb",
+  "ngroups": 32,
+  "table_fingerprint": "41e9689b2e02ced9",
+  "entry_count": 323,
+  "entries": [
+    {
+      "hash": "be0dd030",
+      "uk": "JAC"
+    },
+    {
+      "hash": "395dc02f",
+      "uk": "NFB"
+    },
+    {
+      "hash": "c93f7037",
+      "uk": "JWA"
+    },
+    {
+      "hash": "f52c304e",
+      "uk": "GOR"
+    },
+    {
+      "hash": "03d9a015",
+      "uk": "FOY"
+    },
+    {
+      "hash": "d24ec059",
+      "uk": "CJH"
+    },
+    {
+      "hash": "35547044",
+      "uk": "WLF"
+    },
+    {
+      "hash": "39ed30f4",
+      "uk": "STU"
+    },
+    {
+      "hash": "6124f0b4",
+      "uk": "REC"
+    },
+    {
+      "hash": "39c040ca",
+      "uk": "MER"
+    },
+    {
+      "hash": "a4eb70fb",
+      "uk": "CHA"
+    },
+    {
+      "hash": "b7bba087",
+      "uk": "CAR"
+    },
+    {
+      "hash": "3bd1c094",
+      "uk": "BOB"
+    },
+    {
+      "hash": "0f4c30ae",
+      "uk": "SAW"
+    },
+    {
+      "hash": "7760608a",
+      "uk": "DRM"
+    },
+    {
+      "hash": "4baeb0b3",
+      "uk": "DNT"
+    },
+    {
+      "hash": "165bf091",
+      "uk": "LPG"
+    },
+    {
+      "hash": "ae7a7167",
+      "uk": "TMI"
+    },
+    {
+      "hash": "3cd71106",
+      "uk": "TGW"
+    },
+    {
+      "hash": "e6f62105",
+      "uk": "NAT"
+    },
+    {
+      "hash": "022a115b",
+      "uk": "GB*"
+    },
+    {
+      "hash": "b83d9148",
+      "uk": "RAH"
+    },
+    {
+      "hash": "0c3f2104",
+      "uk": "ADL"
+    },
+    {
+      "hash": "8225c158",
+      "uk": "STD"
+    },
+    {
+      "hash": "d9836159",
+      "uk": "OSC"
+    },
+    {
+      "hash": "98ed41ca",
+      "uk": "ARD"
+    },
+    {
+      "hash": "83b0d1bf",
+      "uk": "HGW"
+    },
+    {
+      "hash": "e26501d1",
+      "uk": "STN"
+    },
+    {
+      "hash": "12fdd1fd",
+      "uk": "MK2"
+    },
+    {
+      "hash": "b213e193",
+      "uk": "ABE"
+    },
+    {
+      "hash": "76e741f8",
+      "uk": "JAM"
+    },
+    {
+      "hash": "a14111a1",
+      "uk": "CUM"
+    },
+    {
+      "hash": "510031e8",
+      "uk": "TYR"
+    },
+    {
+      "hash": "f7ed61a2",
+      "uk": "DRE"
+    },
+    {
+      "hash": "342771b2",
+      "uk": "WAD"
+    },
+    {
+      "hash": "b1c73279",
+      "uk": "LJG"
+    },
+    {
+      "hash": "c7db2212",
+      "uk": "ALC"
+    },
+    {
+      "hash": "fa44024d",
+      "uk": "TOM"
+    },
+    {
+      "hash": "d46cf230",
+      "uk": "LEO"
+    },
+    {
+      "hash": "9145b259",
+      "uk": "HRB"
+    },
+    {
+      "hash": "477fa208",
+      "uk": "AUD"
+    },
+    {
+      "hash": "3041828a",
+      "uk": "ROB"
+    },
+    {
+      "hash": "21acb2dc",
+      "uk": "DLC"
+    },
+    {
+      "hash": "b21602c3",
+      "uk": "AGM"
+    },
+    {
+      "hash": "4a214293",
+      "uk": "MMM"
+    },
+    {
+      "hash": "ddd5e2d3",
+      "uk": "CHK"
+    },
+    {
+      "hash": "2eac9295",
+      "uk": "KNT"
+    },
+    {
+      "hash": "07d992f8",
+      "uk": "PHC"
+    },
+    {
+      "hash": "c2ffb2ae",
+      "uk": "BIL"
+    },
+    {
+      "hash": "6ad1a2db",
+      "uk": "PYN"
+    },
+    {
+      "hash": "cbc28286",
+      "uk": "USA"
+    },
+    {
+      "hash": "688992ac",
+      "uk": "SPK"
+    },
+    {
+      "hash": "b68682c8",
+      "uk": "SKU"
+    },
+    {
+      "hash": "fed0b2fa",
+      "uk": "KNG"
+    },
+    {
+      "hash": "30e722c0",
+      "uk": "YG$"
+    },
+    {
+      "hash": "b6fbd37d",
+      "uk": "UPY"
+    },
+    {
+      "hash": "e08ad32c",
+      "uk": "SAB"
+    },
+    {
+      "hash": "4144d355",
+      "uk": "NCH"
+    },
+    {
+      "hash": "9ee57312",
+      "uk": "FUN"
+    },
+    {
+      "hash": "b504331f",
+      "uk": "CRG"
+    },
+    {
+      "hash": "34b4b366",
+      "uk": "BTY"
+    },
+    {
+      "hash": "6ae3e33f",
+      "uk": "PAT"
+    },
+    {
+      "hash": "0c3df35b",
+      "uk": "ELS"
+    },
+    {
+      "hash": "48655377",
+      "uk": "LOV"
+    },
+    {
+      "hash": "d139b31e",
+      "uk": "SHY"
+    },
+    {
+      "hash": "1febf341",
+      "uk": "BCK"
+    },
+    {
+      "hash": "ddf4e325",
+      "uk": "CHE"
+    },
+    {
+      "hash": "3368336f",
+      "uk": "HEC"
+    },
+    {
+      "hash": "8fd7232b",
+      "uk": "N/A"
+    },
+    {
+      "hash": "cd0643df",
+      "uk": "GER"
+    },
+    {
+      "hash": "28b6d3a5",
+      "uk": "YEE"
+    },
+    {
+      "hash": "7d44c3df",
+      "uk": "JMA"
+    },
+    {
+      "hash": "ad347394",
+      "uk": "FNW"
+    },
+    {
+      "hash": "c7b933c6",
+      "uk": "CBA"
+    },
+    {
+      "hash": "a3029384",
+      "uk": "BSU"
+    },
+    {
+      "hash": "ce1363f9",
+      "uk": "BNG"
+    },
+    {
+      "hash": "5467d390",
+      "uk": "GHA"
+    },
+    {
+      "hash": "dac8a396",
+      "uk": "WYM"
+    },
+    {
+      "hash": "a95b23d5",
+      "uk": "LLS"
+    },
+    {
+      "hash": "53c183fb",
+      "uk": "LVA"
+    },
+    {
+      "hash": "3cf81389",
+      "uk": "Таблиця лідерів"
+    },
+    {
+      "hash": "01162417",
+      "uk": "AWG"
+    },
+    {
+      "hash": "6e43e43f",
+      "uk": "TAM"
+    },
+    {
+      "hash": "446e8441",
+      "uk": "LAM"
+    },
+    {
+      "hash": "5c683438",
+      "uk": "LAF"
+    },
+    {
+      "hash": "bd537408",
+      "uk": "EBS"
+    },
+    {
+      "hash": "3c1f240f",
+      "uk": "BIO"
+    },
+    {
+      "hash": "72720466",
+      "uk": "RDY"
+    },
+    {
+      "hash": "d0b39400",
+      "uk": "ULP"
+    },
+    {
+      "hash": "1373a47f",
+      "uk": "YAS"
+    },
+    {
+      "hash": "289c3404",
+      "uk": "NUT"
+    },
+    {
+      "hash": "d0e6c447",
+      "uk": "TIT"
+    },
+    {
+      "hash": "cb4c54a9",
+      "uk": "HJG"
+    },
+    {
+      "hash": "73b3e496",
+      "uk": "ZIG"
+    },
+    {
+      "hash": "44ef64be",
+      "uk": "NZL"
+    },
+    {
+      "hash": "f64b04f8",
+      "uk": "FOX"
+    },
+    {
+      "hash": "6922e49f",
+      "uk": "ALX"
+    },
+    {
+      "hash": "dc9004e7",
+      "uk": "MDY"
+    },
+    {
+      "hash": "fe8094ab",
+      "uk": "AIL"
+    },
+    {
+      "hash": "50ffe4fd",
+      "uk": "SUN"
+    },
+    {
+      "hash": "5dc0d483",
+      "uk": "DIC"
+    },
+    {
+      "hash": "92d84564",
+      "uk": "GMH"
+    },
+    {
+      "hash": "2048b522",
+      "uk": "VJM"
+    },
+    {
+      "hash": "95f9b50b",
+      "uk": "SII"
+    },
+    {
+      "hash": "72681564",
+      "uk": "MON"
+    },
+    {
+      "hash": "85cdc576",
+      "uk": "KJB"
+    },
+    {
+      "hash": "03bad56b",
+      "uk": "LIN"
+    },
+    {
+      "hash": "60dcc504",
+      "uk": "WNK"
+    },
+    {
+      "hash": "46864522",
+      "uk": "SWT"
+    },
+    {
+      "hash": "c68c5517",
+      "uk": "CSC"
+    },
+    {
+      "hash": "bb8f1550",
+      "uk": "TED"
+    },
+    {
+      "hash": "7cfeb579",
+      "uk": "BBL"
+    },
+    {
+      "hash": "54aa4534",
+      "uk": "XXX"
+    },
+    {
+      "hash": "abb705df",
+      "uk": "REN"
+    },
+    {
+      "hash": "330b75dc",
+      "uk": "ART"
+    },
+    {
+      "hash": "7c86a5f7",
+      "uk": "ZUC"
+    },
+    {
+      "hash": "1583c5c4",
+      "uk": "TLY"
+    },
+    {
+      "hash": "947465f5",
+      "uk": "STE"
+    },
+    {
+      "hash": "d4083582",
+      "uk": "PAM"
+    },
+    {
+      "hash": "ee97a5ab",
+      "uk": "HAM"
+    },
+    {
+      "hash": "1a5eb5d9",
+      "uk": "WHO"
+    },
+    {
+      "hash": "ff61d597",
+      "uk": "EPM"
+    },
+    {
+      "hash": "d606c5f0",
+      "uk": "ASS"
+    },
+    {
+      "hash": "e6bec5c6",
+      "uk": "YLD"
+    },
+    {
+      "hash": "9d6685e0",
+      "uk": "BUN"
+    },
+    {
+      "hash": "6ab9e5ae",
+      "uk": "WCB"
+    },
+    {
+      "hash": "d138d5e8",
+      "uk": "BCH"
+    },
+    {
+      "hash": "7d19f59e",
+      "uk": "HLW"
+    },
+    {
+      "hash": "ed2f15dc",
+      "uk": "BBT"
+    },
+    {
+      "hash": "f612c611",
+      "uk": "EMG"
+    },
+    {
+      "hash": "a9a16676",
+      "uk": "SBF"
+    },
+    {
+      "hash": "f3ea9647",
+      "uk": "GAR"
+    },
+    {
+      "hash": "b860e67c",
+      "uk": "TTH"
+    },
+    {
+      "hash": "c122a658",
+      "uk": "GIO"
+    },
+    {
+      "hash": "d16f9679",
+      "uk": "TRV"
+    },
+    {
+      "hash": "95652638",
+      "uk": "HLP"
+    },
+    {
+      "hash": "73b695e3",
+      "uk": "RED"
+    },
+    {
+      "hash": "0f8ff60c",
+      "uk": "IKE"
+    },
+    {
+      "hash": "ea0a96ed",
+      "uk": "ZAC"
+    },
+    {
+      "hash": "bb1896f2",
+      "uk": "RAN"
+    },
+    {
+      "hash": "8f2b66d4",
+      "uk": "JNA"
+    },
+    {
+      "hash": "515ff6ea",
+      "uk": "JAI"
+    },
+    {
+      "hash": "633086bf",
+      "uk": "HHH"
+    },
+    {
+      "hash": "2c2c46fb",
+      "uk": "DOD"
+    },
+    {
+      "hash": "ab6a66a0",
+      "uk": "ARW"
+    },
+    {
+      "hash": "db0ea6c2",
+      "uk": "YUE"
+    },
+    {
+      "hash": "473e56b7",
+      "uk": "JLH"
+    },
+    {
+      "hash": "c4c866f4",
+      "uk": "MUM"
+    },
+    {
+      "hash": "0e85b691",
+      "uk": "FNK"
+    },
+    {
+      "hash": "82ec36fd",
+      "uk": "CAM"
+    },
+    {
+      "hash": "ed5636fa",
+      "uk": "LVD"
+    },
+    {
+      "hash": "ffd586a3",
+      "uk": "WKT"
+    },
+    {
+      "hash": "79fb36a2",
+      "uk": "LOW"
+    },
+    {
+      "hash": "0eac06ac",
+      "uk": "NOB"
+    },
+    {
+      "hash": "49bb7776",
+      "uk": "YYY"
+    },
+    {
+      "hash": "d3cf9724",
+      "uk": "YTT"
+    },
+    {
+      "hash": "c3dec703",
+      "uk": "KIX"
+    },
+    {
+      "hash": "3697d76a",
+      "uk": "DSW"
+    },
+    {
+      "hash": "f67aa70b",
+      "uk": "BEE"
+    },
+    {
+      "hash": "535b573f",
+      "uk": "MOS"
+    },
+    {
+      "hash": "869bc74b",
+      "uk": "BEA"
+    },
+    {
+      "hash": "ae7d9712",
+      "uk": "BEL"
+    },
+    {
+      "hash": "ba60c732",
+      "uk": "ETH"
+    },
+    {
+      "hash": "b8bdb73d",
+      "uk": "KEN"
+    },
+    {
+      "hash": "ee21d6bc",
+      "uk": "ECO"
+    },
+    {
+      "hash": "011a975b",
+      "uk": "SLT"
+    },
+    {
+      "hash": "0be796c0",
+      "uk": "LDY"
+    },
+    {
+      "hash": "c9b1e782",
+      "uk": "POM"
+    },
+    {
+      "hash": "bc03d7b4",
+      "uk": "JYL"
+    },
+    {
+      "hash": "0af437c3",
+      "uk": "DAG"
+    },
+    {
+      "hash": "cf6767b9",
+      "uk": "CRS"
+    },
+    {
+      "hash": "d03647a8",
+      "uk": "CHD"
+    },
+    {
+      "hash": "77140791",
+      "uk": "CLD"
+    },
+    {
+      "hash": "ad3877d8",
+      "uk": "AND"
+    },
+    {
+      "hash": "6be36791",
+      "uk": "HRD"
+    },
+    {
+      "hash": "dad0c7b4",
+      "uk": "SAL"
+    },
+    {
+      "hash": "7c0b07de",
+      "uk": "ARH"
+    },
+    {
+      "hash": "16338794",
+      "uk": "LUI"
+    },
+    {
+      "hash": "3e38c7d0",
+      "uk": "JIM"
+    },
+    {
+      "hash": "296d081f",
+      "uk": "FUL"
+    },
+    {
+      "hash": "1b23d85b",
+      "uk": "ROX"
+    },
+    {
+      "hash": "cf88984e",
+      "uk": "HNT"
+    },
+    {
+      "hash": "1761481d",
+      "uk": "DNK"
+    },
+    {
+      "hash": "6eea382d",
+      "uk": "MAC"
+    },
+    {
+      "hash": "020958d8",
+      "uk": "CPR"
+    },
+    {
+      "hash": "7d9408a8",
+      "uk": "SMS"
+    },
+    {
+      "hash": "7d16a89f",
+      "uk": "RES"
+    },
+    {
+      "hash": "55c078b1",
+      "uk": "PYE"
+    },
+    {
+      "hash": "771d8884",
+      "uk": "CMC"
+    },
+    {
+      "hash": "6cc688c5",
+      "uk": "BLY"
+    },
+    {
+      "hash": "391f18fd",
+      "uk": "RVW"
+    },
+    {
+      "hash": "a519b8e8",
+      "uk": "DOX"
+    },
+    {
+      "hash": "34e498fe",
+      "uk": "BLX"
+    },
+    {
+      "hash": "233568e9",
+      "uk": "CDY"
+    },
+    {
+      "hash": "ffe65890",
+      "uk": "END"
+    },
+    {
+      "hash": "c495a8de",
+      "uk": "GME"
+    },
+    {
+      "hash": "db68a899",
+      "uk": "DRG"
+    },
+    {
+      "hash": "6121a8d9",
+      "uk": "DTF"
+    },
+    {
+      "hash": "1199e8f4",
+      "uk": "KEL"
+    },
+    {
+      "hash": "82e01903",
+      "uk": "TNK"
+    },
+    {
+      "hash": "4db6d974",
+      "uk": "ZEE"
+    },
+    {
+      "hash": "01b7f96c",
+      "uk": "YJH"
+    },
+    {
+      "hash": "67e71920",
+      "uk": "JMM"
+    },
+    {
+      "hash": "a1c3897e",
+      "uk": "GON"
+    },
+    {
+      "hash": "d3efc939",
+      "uk": "TJR"
+    },
+    {
+      "hash": "a6504946",
+      "uk": "HOT"
+    },
+    {
+      "hash": "94125949",
+      "uk": "CAL"
+    },
+    {
+      "hash": "01cc794e",
+      "uk": "VIK"
+    },
+    {
+      "hash": "ee95b95e",
+      "uk": "MRS"
+    },
+    {
+      "hash": "53c3c94d",
+      "uk": "DAN"
+    },
+    {
+      "hash": "09b4091d",
+      "uk": "VIN"
+    },
+    {
+      "hash": "434c4951",
+      "uk": "LOC"
+    },
+    {
+      "hash": "2faeb95f",
+      "uk": "CUK"
+    },
+    {
+      "hash": "dd9ec9f7",
+      "uk": "TZM"
+    },
+    {
+      "hash": "e713c989",
+      "uk": "LAW"
+    },
+    {
+      "hash": "9172c997",
+      "uk": "EZZ"
+    },
+    {
+      "hash": "885a29c9",
+      "uk": "DIV"
+    },
+    {
+      "hash": "d73fe9c6",
+      "uk": "BBY"
+    },
+    {
+      "hash": "a4ce6a62",
+      "uk": "RAC"
+    },
+    {
+      "hash": "81362a60",
+      "uk": "FIS"
+    },
+    {
+      "hash": "60aa5a72",
+      "uk": "AYE"
+    },
+    {
+      "hash": "89b42a24",
+      "uk": "APP"
+    },
+    {
+      "hash": "4f45da3e",
+      "uk": "RIP"
+    },
+    {
+      "hash": "1a519a46",
+      "uk": "DWN"
+    },
+    {
+      "hash": "e767ea3a",
+      "uk": "FLS"
+    },
+    {
+      "hash": "122cda2b",
+      "uk": "OPS"
+    },
+    {
+      "hash": "536a2a1c",
+      "uk": "PHL"
+    },
+    {
+      "hash": "123b1a32",
+      "uk": "HMR"
+    },
+    {
+      "hash": "103c3abf",
+      "uk": "CMP"
+    },
+    {
+      "hash": "18115a90",
+      "uk": "BKS"
+    },
+    {
+      "hash": "c1c8aac9",
+      "uk": "CHP"
+    },
+    {
+      "hash": "917c6acc",
+      "uk": "BNK"
+    },
+    {
+      "hash": "29061aa0",
+      "uk": "KAI"
+    },
+    {
+      "hash": "4a112ad3",
+      "uk": "APE"
+    },
+    {
+      "hash": "8e1e0af5",
+      "uk": "DOG"
+    },
+    {
+      "hash": "fbd19b15",
+      "uk": "FET"
+    },
+    {
+      "hash": "2e0a1b79",
+      "uk": "BWN"
+    },
+    {
+      "hash": "b046bb52",
+      "uk": "ELC"
+    },
+    {
+      "hash": "e9df1b60",
+      "uk": "BNY"
+    },
+    {
+      "hash": "bbfc8b3b",
+      "uk": "TNA"
+    },
+    {
+      "hash": "078d5b78",
+      "uk": "BRI"
+    },
+    {
+      "hash": "0c84bb11",
+      "uk": "RON"
+    },
+    {
+      "hash": "f5bc8b9c",
+      "uk": "DCR"
+    },
+    {
+      "hash": "55552b83",
+      "uk": "AED"
+    },
+    {
+      "hash": "c796dbae",
+      "uk": "JHN"
+    },
+    {
+      "hash": "58992ba9",
+      "uk": "YNK"
+    },
+    {
+      "hash": "1f78eb9b",
+      "uk": "BIF"
+    },
+    {
+      "hash": "a540fb8e",
+      "uk": "CAT"
+    },
+    {
+      "hash": "1cea5b9b",
+      "uk": "DAR"
+    },
+    {
+      "hash": "c2302b88",
+      "uk": "CHI"
+    },
+    {
+      "hash": "e7d90b90",
+      "uk": "MIA"
+    },
+    {
+      "hash": "2f8dfbf1",
+      "uk": "SCO"
+    },
+    {
+      "hash": "5eecbbbb",
+      "uk": "K&A"
+    },
+    {
+      "hash": "82154c68",
+      "uk": "JLL"
+    },
+    {
+      "hash": "847bac6b",
+      "uk": "FEL"
+    },
+    {
+      "hash": "a1bf0c69",
+      "uk": "CRV"
+    },
+    {
+      "hash": "9fc48c64",
+      "uk": "COK"
+    },
+    {
+      "hash": "c1569c38",
+      "uk": "FNG"
+    },
+    {
+      "hash": "5d474c78",
+      "uk": "QUE"
+    },
+    {
+      "hash": "c0195c72",
+      "uk": "MRC"
+    },
+    {
+      "hash": "db7c6c3b",
+      "uk": "FUD"
+    },
+    {
+      "hash": "05099c6e",
+      "uk": "ALF"
+    },
+    {
+      "hash": "75280ccf",
+      "uk": "TIM"
+    },
+    {
+      "hash": "9590ecbe",
+      "uk": "SPH"
+    },
+    {
+      "hash": "8f7aecf5",
+      "uk": "CNT"
+    },
+    {
+      "hash": "25ca2cec",
+      "uk": "NTE"
+    },
+    {
+      "hash": "4fe25cce",
+      "uk": "STA"
+    },
+    {
+      "hash": "898facab",
+      "uk": "FNL"
+    },
+    {
+      "hash": "d7131ce6",
+      "uk": "DON"
+    },
+    {
+      "hash": "c13c5cd8",
+      "uk": "MAD"
+    },
+    {
+      "hash": "05f8cc81",
+      "uk": "ZCH"
+    },
+    {
+      "hash": "892d6cff",
+      "uk": "MAT"
+    },
+    {
+      "hash": "510cfd43",
+      "uk": "MSC"
+    },
+    {
+      "hash": "b7babd68",
+      "uk": "LIL"
+    },
+    {
+      "hash": "f8994d65",
+      "uk": "MRV"
+    },
+    {
+      "hash": "27b56d70",
+      "uk": "FRK"
+    },
+    {
+      "hash": "ef62fd00",
+      "uk": "FRY"
+    },
+    {
+      "hash": "00ab2d6c",
+      "uk": "MKY"
+    },
+    {
+      "hash": "38b56d19",
+      "uk": "M7*"
+    },
+    {
+      "hash": "873e4d82",
+      "uk": "HIR"
+    },
+    {
+      "hash": "ecc8adc1",
+      "uk": "JAY"
+    },
+    {
+      "hash": "d0245dfb",
+      "uk": "BYE"
+    },
+    {
+      "hash": "f1b75de3",
+      "uk": "YNG"
+    },
+    {
+      "hash": "39f32def",
+      "uk": "BET"
+    },
+    {
+      "hash": "84ad5dfc",
+      "uk": "RSG"
+    },
+    {
+      "hash": "8969dde7",
+      "uk": "BUK"
+    },
+    {
+      "hash": "9400be41",
+      "uk": "SEA"
+    },
+    {
+      "hash": "d9e08e20",
+      "uk": "MAR"
+    },
+    {
+      "hash": "47599e78",
+      "uk": "ARS"
+    },
+    {
+      "hash": "8d542e07",
+      "uk": "TNY"
+    },
+    {
+      "hash": "b9b40e71",
+      "uk": "KTH"
+    },
+    {
+      "hash": "0fc88e50",
+      "uk": "DOR"
+    },
+    {
+      "hash": "37153e19",
+      "uk": "JEC"
+    },
+    {
+      "hash": "2f850e4b",
+      "uk": "GDA"
+    },
+    {
+      "hash": "bb049e11",
+      "uk": "CIM"
+    },
+    {
+      "hash": "29f58e00",
+      "uk": "BEC"
+    },
+    {
+      "hash": "577f3e7f",
+      "uk": "SGT"
+    },
+    {
+      "hash": "651fce7f",
+      "uk": "PIS"
+    },
+    {
+      "hash": "30fe5e5e",
+      "uk": "AAA"
+    },
+    {
+      "hash": "dea6fee9",
+      "uk": "SPC"
+    },
+    {
+      "hash": "9b868ec6",
+      "uk": "JBP"
+    },
+    {
+      "hash": "13fa0e97",
+      "uk": "JOE"
+    },
+    {
+      "hash": "7de1be8c",
+      "uk": "SUX"
+    },
+    {
+      "hash": "f3671e9c",
+      "uk": "GZL"
+    },
+    {
+      "hash": "227dbf73",
+      "uk": "ECM"
+    },
+    {
+      "hash": "8088af7d",
+      "uk": "GAM"
+    },
+    {
+      "hash": "1f76ff56",
+      "uk": "KHA"
+    },
+    {
+      "hash": "14c0ef3e",
+      "uk": "KEV"
+    },
+    {
+      "hash": "051c3f7e",
+      "uk": "FUC"
+    },
+    {
+      "hash": "524dff41",
+      "uk": "MAX"
+    },
+    {
+      "hash": "580b7f2b",
+      "uk": "LJR"
+    },
+    {
+      "hash": "4759af30",
+      "uk": "FPE"
+    },
+    {
+      "hash": "ee75af59",
+      "uk": "PTT"
+    },
+    {
+      "hash": "9d3e2f4e",
+      "uk": "UNC"
+    },
+    {
+      "hash": "89c41f7c",
+      "uk": "S4S"
+    },
+    {
+      "hash": "a3668f57",
+      "uk": "KAT"
+    },
+    {
+      "hash": "fc710f98",
+      "uk": "APX"
+    },
+    {
+      "hash": "12df6fbb",
+      "uk": "NIK"
+    },
+    {
+      "hash": "7c519fd4",
+      "uk": "CHS"
+    },
+    {
+      "hash": "be9e0f98",
+      "uk": "ALB"
+    },
+    {
+      "hash": "56a11fe1",
+      "uk": "YGO"
+    },
+    {
+      "hash": "a92a4fe6",
+      "uk": "UFO"
+    },
+    {
+      "hash": "9a54cfb7",
+      "uk": "KTY"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0442_7c5174b3a738aa22.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "6a5d53ffbfac29bd",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "dc33710c",
+      "uk": "Тут щось мутне..."
+    },
+    {
+      "hash": "e2453945",
+      "uk": "Підозріло..."
+    },
+    {
+      "hash": "58cb096a",
+      "uk": "А моя частка?"
+    },
+    {
+      "hash": "af2600e3",
+      "uk": "Я заважаю?"
+    },
+    {
+      "hash": "ebdbd6c2",
+      "uk": "Що в сумці?"
+    },
+    {
+      "hash": "465e33dc",
+      "uk": "А мій відсоток?"
+    }
+  ]
+}

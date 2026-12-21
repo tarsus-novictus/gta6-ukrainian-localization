@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0220_9591985f9f1a5145.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "0b86484129123c41",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "cf7da801",
+      "uk": "Вовк"
+    },
+    {
+      "hash": "7b9b20a6",
+      "uk": "Танцюрист"
+    },
+    {
+      "hash": "d6186286",
+      "uk": "Ви розблокували подарунок одягу в Stock 305 ~1b~"
+    }
+  ]
+}

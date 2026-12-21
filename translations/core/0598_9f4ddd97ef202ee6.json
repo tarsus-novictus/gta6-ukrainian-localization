@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0598_9f4ddd97ef202ee6.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "32cce73fd8d7662d",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "980e9688",
+      "uk": "Дражнити"
+    },
+    {
+      "hash": "440ddee1",
+      "uk": "Тримати"
+    },
+    {
+      "hash": "23734c94",
+      "uk": "Обійняти"
+    }
+  ]
+}

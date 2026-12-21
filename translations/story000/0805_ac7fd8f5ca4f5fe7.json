@@ -1,0 +1,29 @@
+{
+  "source": "story000",
+  "file": "0805_ac7fd8f5ca4f5fe7.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "5b662a2b95b650b8",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "75253f7b",
+      "uk": "Тихіше"
+    },
+    {
+      "hash": "f5b31376",
+      "uk": "Ти як?"
+    },
+    {
+      "hash": "3b719474",
+      "uk": "Заткнися"
+    },
+    {
+      "hash": "3c4158bf",
+      "uk": "То просто припини"
+    },
+    {
+      "hash": "15db3df0",
+      "uk": "Привіт"
+    }
+  ]
+}

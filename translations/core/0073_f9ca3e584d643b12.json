@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0073_f9ca3e584d643b12.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "6984fafe9509b755",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "c67c5165",
+      "uk": "Місце додано на карту ~INPUT_VEH_HANDBRAKE~"
+    },
+    {
+      "hash": "da2d8408",
+      "uk": "Місце додано на карту ~INPUT_MAP~"
+    },
+    {
+      "hash": "0a79edff",
+      "uk": "Невідоме місце"
+    },
+    {
+      "hash": "753317a8",
+      "uk": "Інформацію про місце оновлено ~INPUT_MAP~"
+    },
+    {
+      "hash": "dc3e7ce9",
+      "uk": "Місце додано на карту ~INPUT_FRONTEND_DELETE~"
+    }
+  ]
+}

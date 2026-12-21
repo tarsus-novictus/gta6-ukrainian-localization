@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0738_f75b895667cef68b.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "34b8702b47e418b9",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "3792a435",
+      "uk": "Пограбувати"
+    },
+    {
+      "hash": "7b61e72f",
+      "uk": "Дражнити"
+    },
+    {
+      "hash": "9304d737",
+      "uk": "Дати грошей (~1$~)"
+    }
+  ]
+}

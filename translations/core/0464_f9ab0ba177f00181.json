@@ -1,0 +1,41 @@
+{
+  "source": "core",
+  "file": "0464_f9ab0ba177f00181.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "c4e4dd7f7401a953",
+  "entry_count": 8,
+  "entries": [
+    {
+      "hash": "48af6857",
+      "uk": "АДМІН"
+    },
+    {
+      "hash": "f68ae670",
+      "uk": "123456"
+    },
+    {
+      "hash": "fcd7bd56",
+      "uk": "ПАРОЛЬ"
+    },
+    {
+      "hash": "03fd2905",
+      "uk": "S0FTSH3LL"
+    },
+    {
+      "hash": "0eb9cbe8",
+      "uk": "QWERTY"
+    },
+    {
+      "hash": "395b13c0",
+      "uk": "CL4WSN0TP4WS"
+    },
+    {
+      "hash": "15c2cc90",
+      "uk": "IW4LKSID3W4YS"
+    },
+    {
+      "hash": "664e6dd2",
+      "uk": "CLEAVES"
+    }
+  ]
+}

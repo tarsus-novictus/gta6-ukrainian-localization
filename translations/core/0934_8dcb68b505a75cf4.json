@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0934_8dcb68b505a75cf4.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "bf3098816b008cff",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "70b1f165",
+      "uk": "Завдання"
+    },
+    {
+      "hash": "fde7ca30",
+      "uk": "Залиште територію"
+    },
+    {
+      "hash": "f38b5372",
+      "uk": "Знищіть~o~швидку допомогу~s~"
+    }
+  ]
+}

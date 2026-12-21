@@ -1,0 +1,29 @@
+{
+  "source": "story000",
+  "file": "0852_f7cf81d94b82947c.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "f3192daa0c859d5b",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "983e9d17",
+      "uk": "Сумка-слінг"
+    },
+    {
+      "hash": "1e85eb5a",
+      "uk": "Сумка з грошима"
+    },
+    {
+      "hash": "a07b9777",
+      "uk": "Сумка з бомбою"
+    },
+    {
+      "hash": "9f9ad691",
+      "uk": "Сумка зі спорядженням"
+    },
+    {
+      "hash": "6737239e",
+      "uk": "Продукція Cellerica"
+    }
+  ]
+}

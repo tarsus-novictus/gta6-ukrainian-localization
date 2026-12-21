@@ -1,0 +1,6789 @@
+{
+  "source": "core",
+  "file": "0747_b45c3b6ff744ce46.yldb",
+  "ngroups": 128,
+  "table_fingerprint": "00377db4e28cdf4e",
+  "entry_count": 1695,
+  "entries": [
+    {
+      "hash": "b834c05d",
+      "uk": "Chokola"
+    },
+    {
+      "hash": "f7da407f",
+      "uk": "5LAN FT. TONYMIX"
+    },
+    {
+      "hash": "bc36402c",
+      "uk": "Dr. Feelgood"
+    },
+    {
+      "hash": "c6354033",
+      "uk": "FOREIGNER"
+    },
+    {
+      "hash": "0633803b",
+      "uk": "38 SPECIAL"
+    },
+    {
+      "hash": "e2748062",
+      "uk": "TINA TURNER"
+    },
+    {
+      "hash": "1bdf404e",
+      "uk": "TEE GRIZZLEY"
+    },
+    {
+      "hash": "590e807f",
+      "uk": "Whip Appeal"
+    },
+    {
+      "hash": "004dc065",
+      "uk": "B.G. FT. HOT BOYS & BIG TYMERS"
+    },
+    {
+      "hash": "1e648049",
+      "uk": "DOM DOLLA & SOLOMUN"
+    },
+    {
+      "hash": "5b39806a",
+      "uk": "E Samba 2018"
+    },
+    {
+      "hash": "dc658070",
+      "uk": "Armed"
+    },
+    {
+      "hash": "cb2b4069",
+      "uk": "Baby"
+    },
+    {
+      "hash": "3940c034",
+      "uk": "DUA LIPA"
+    },
+    {
+      "hash": "3746c026",
+      "uk": "CALVIN HARRIS FT. PHARRELL WILLIAMS, KATY PERRY & BIG SEAN"
+    },
+    {
+      "hash": "76fe401c",
+      "uk": "Pickup Man"
+    },
+    {
+      "hash": "77788092",
+      "uk": "TF?"
+    },
+    {
+      "hash": "da50c095",
+      "uk": "MYSTERY TIIME"
+    },
+    {
+      "hash": "18d48095",
+      "uk": "ALEXANDER O'NEAL"
+    },
+    {
+      "hash": "bb8f80a3",
+      "uk": "Ligia Elena"
+    },
+    {
+      "hash": "cb8a80c7",
+      "uk": "WILLY CHIRINO & ALBITA RODRÍGUEZ"
+    },
+    {
+      "hash": "a4d3c082",
+      "uk": "The Boy Is Mine"
+    },
+    {
+      "hash": "56ed00e6",
+      "uk": "Overpowered"
+    },
+    {
+      "hash": "dec580ce",
+      "uk": "Trouble"
+    },
+    {
+      "hash": "5d7300a1",
+      "uk": "Don't Play Around"
+    },
+    {
+      "hash": "413f00f1",
+      "uk": "Never Look Back"
+    },
+    {
+      "hash": "5b6400b4",
+      "uk": "GEORGE JONES & JOHNNY PAYCHECK"
+    },
+    {
+      "hash": "f96000d7",
+      "uk": "GMA"
+    },
+    {
+      "hash": "9a1d805e",
+      "uk": "Let Your Love Flow"
+    },
+    {
+      "hash": "dc1b415b",
+      "uk": "Епізод #021 — Зворотний відлік до локдауну"
+    },
+    {
+      "hash": "9e3b4137",
+      "uk": "JOHN WICKS FT. KODAK BLACK"
+    },
+    {
+      "hash": "043e416e",
+      "uk": "Take Me Home Tonight"
+    },
+    {
+      "hash": "c9488138",
+      "uk": "DWNPLY FT. REAL DIMEZ"
+    },
+    {
+      "hash": "9ef2011b",
+      "uk": "CASIOPEA"
+    },
+    {
+      "hash": "995e417d",
+      "uk": "ACE"
+    },
+    {
+      "hash": "cdb20177",
+      "uk": "HANK WILLIAMS JR. & WAYLON JENNINGS"
+    },
+    {
+      "hash": "5dc8014f",
+      "uk": "KETTAMA & CHRIS STASSY"
+    },
+    {
+      "hash": "7affc10a",
+      "uk": "Return To Bhibo"
+    },
+    {
+      "hash": "52194177",
+      "uk": "Intocable"
+    },
+    {
+      "hash": "815e8123",
+      "uk": "DJ TENNIS FT. TOMIKE"
+    },
+    {
+      "hash": "94fe8175",
+      "uk": "TRDWFE"
+    },
+    {
+      "hash": "a504c144",
+      "uk": "CAMILA CABELLO"
+    },
+    {
+      "hash": "50e28155",
+      "uk": "CHINA CRISIS"
+    },
+    {
+      "hash": "cd8d41e6",
+      "uk": "CMD/CTRL"
+    },
+    {
+      "hash": "192c419a",
+      "uk": "OMAR APOLLO"
+    },
+    {
+      "hash": "a564c181",
+      "uk": "RED RIDER"
+    },
+    {
+      "hash": "82cb41ba",
+      "uk": "CHRISTOPHER CROSS"
+    },
+    {
+      "hash": "8e84418d",
+      "uk": "РІДКЕ МІСТО"
+    },
+    {
+      "hash": "dc69c1b8",
+      "uk": "THUNDERCAT"
+    },
+    {
+      "hash": "806fc1ad",
+      "uk": "CHAMPION JACK DUPREE"
+    },
+    {
+      "hash": "f14e4196",
+      "uk": "ASAKE"
+    },
+    {
+      "hash": "7d8fc1cf",
+      "uk": "GEORGE LAM"
+    },
+    {
+      "hash": "c0cd01d7",
+      "uk": "CHOPPA STYLE FT. MASTER P"
+    },
+    {
+      "hash": "438041b9",
+      "uk": "Monroe"
+    },
+    {
+      "hash": "f3200224",
+      "uk": "APRIL WINE"
+    },
+    {
+      "hash": "1fc58235",
+      "uk": "THE REVOLUTIONARIES"
+    },
+    {
+      "hash": "36b0024c",
+      "uk": "THE POLICE"
+    },
+    {
+      "hash": "795ec262",
+      "uk": "We Don't Have To Take Our Clothes Off"
+    },
+    {
+      "hash": "0133c273",
+      "uk": "EL GRAN COMBO DE PUERTO RICO"
+    },
+    {
+      "hash": "e6bc0216",
+      "uk": "Águia Não Come Mosca"
+    },
+    {
+      "hash": "9ff7c275",
+      "uk": "ROBERT PLANT"
+    },
+    {
+      "hash": "41314237",
+      "uk": "Bling Bling"
+    },
+    {
+      "hash": "274a0211",
+      "uk": "Soak City (Do It)"
+    },
+    {
+      "hash": "971d8260",
+      "uk": "MIGOS FT. LIL UZI VERT"
+    },
+    {
+      "hash": "b8f0c276",
+      "uk": "LIL UZI VERT"
+    },
+    {
+      "hash": "427cc21b",
+      "uk": "MAP.ACHE"
+    },
+    {
+      "hash": "1ad7c27f",
+      "uk": "Overtown Lights"
+    },
+    {
+      "hash": "92ccc2d6",
+      "uk": "Off The Grid"
+    },
+    {
+      "hash": "270242f0",
+      "uk": "AC/DC"
+    },
+    {
+      "hash": "1db5c2ac",
+      "uk": "BIG AUDIO DYNAMITE"
+    },
+    {
+      "hash": "c499c2d5",
+      "uk": "Hoochie Coochie"
+    },
+    {
+      "hash": "4ff5c29d",
+      "uk": "The Vampire That Ate Miami"
+    },
+    {
+      "hash": "838f82f0",
+      "uk": "The Fireman"
+    },
+    {
+      "hash": "7b094288",
+      "uk": "LATTO"
+    },
+    {
+      "hash": "e6c182d9",
+      "uk": "Geburt Einer Nation"
+    },
+    {
+      "hash": "52db0333",
+      "uk": "WAYLON JENNINGS"
+    },
+    {
+      "hash": "99148301",
+      "uk": "Kanpe Devan'm"
+    },
+    {
+      "hash": "0ab68314",
+      "uk": "Digits"
+    },
+    {
+      "hash": "37534375",
+      "uk": "WHIM WHAMIEE"
+    },
+    {
+      "hash": "dd5fc371",
+      "uk": "Ies Manziel"
+    },
+    {
+      "hash": "70e24325",
+      "uk": "Get It On Tonite"
+    },
+    {
+      "hash": "b265831b",
+      "uk": "KAIDI TATHAM FT. STRO ELLIOT"
+    },
+    {
+      "hash": "eb36833f",
+      "uk": "DAVE GRUSIN"
+    },
+    {
+      "hash": "617f4349",
+      "uk": "Overnite"
+    },
+    {
+      "hash": "8613c345",
+      "uk": "TAMMY WYNETTE"
+    },
+    {
+      "hash": "b6ed436f",
+      "uk": "Shay'sana"
+    },
+    {
+      "hash": "d775030e",
+      "uk": "Bad and Boujee"
+    },
+    {
+      "hash": "39a9433d",
+      "uk": "All da Smoke"
+    },
+    {
+      "hash": "c82bc33e",
+      "uk": "Shake Dat Ass (Twerk Song)"
+    },
+    {
+      "hash": "f4330329",
+      "uk": "POOH SHIESTY"
+    },
+    {
+      "hash": "47520311",
+      "uk": "The Night's Coming"
+    },
+    {
+      "hash": "269c83a3",
+      "uk": "Розв'язка"
+    },
+    {
+      "hash": "e9aa43dd",
+      "uk": "The Cars"
+    },
+    {
+      "hash": "82bf43a1",
+      "uk": "Let My Love Open The Door"
+    },
+    {
+      "hash": "b778c3b4",
+      "uk": "ELTON JOHN"
+    },
+    {
+      "hash": "5b8283f8",
+      "uk": "Loverboy"
+    },
+    {
+      "hash": "acc543c1",
+      "uk": "Humpin' Around"
+    },
+    {
+      "hash": "84ebc39e",
+      "uk": "Hard To Say I'm Sorry"
+    },
+    {
+      "hash": "7c6ec3f4",
+      "uk": "BARRY CAN'T SWIM"
+    },
+    {
+      "hash": "591243af",
+      "uk": "KODAK BLACK"
+    },
+    {
+      "hash": "316a03ca",
+      "uk": "Ola Afta Pou Fovamai"
+    },
+    {
+      "hash": "247843fb",
+      "uk": "NEIL FRANCES"
+    },
+    {
+      "hash": "283583b7",
+      "uk": "TINA TURNER"
+    },
+    {
+      "hash": "64cfc385",
+      "uk": "CAPTAIN & TENNILLE"
+    },
+    {
+      "hash": "4368041a",
+      "uk": "THE DARE"
+    },
+    {
+      "hash": "b9d38412",
+      "uk": "MALA & MAGUGU"
+    },
+    {
+      "hash": "a9954416",
+      "uk": "STEPHEN STILLS"
+    },
+    {
+      "hash": "0783040c",
+      "uk": "Lunatic Fringe"
+    },
+    {
+      "hash": "8a08441a",
+      "uk": "ERIC CLAPTON"
+    },
+    {
+      "hash": "0632045a",
+      "uk": "KANO"
+    },
+    {
+      "hash": "f01d8404",
+      "uk": "Miss Me Blind"
+    },
+    {
+      "hash": "5c78c40c",
+      "uk": "LOUISA MARK"
+    },
+    {
+      "hash": "6959046c",
+      "uk": "GLORIA ESTEFAN"
+    },
+    {
+      "hash": "d965c41c",
+      "uk": "Anacaona"
+    },
+    {
+      "hash": "996e4432",
+      "uk": "CHEO FELICIANO"
+    },
+    {
+      "hash": "52724476",
+      "uk": "Al Zman Saib"
+    },
+    {
+      "hash": "b2220448",
+      "uk": "Slow Down"
+    },
+    {
+      "hash": "64aa8444",
+      "uk": "Lie To Me"
+    },
+    {
+      "hash": "37318430",
+      "uk": "Trippy Yeah"
+    },
+    {
+      "hash": "a2db8459",
+      "uk": "TINA TURNER"
+    },
+    {
+      "hash": "afa2c4f1",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "73c404ba",
+      "uk": "Rock 'N' Roll Fantasy"
+    },
+    {
+      "hash": "020244c7",
+      "uk": "Mass in B Minor, BWV 232: Sanctus"
+    },
+    {
+      "hash": "aff204ac",
+      "uk": "Silly Games"
+    },
+    {
+      "hash": "31a084dc",
+      "uk": "HÉCTOR LAVOE"
+    },
+    {
+      "hash": "f1e104a9",
+      "uk": "Tojo"
+    },
+    {
+      "hash": "a3b204b6",
+      "uk": "STANLEY CLARKE"
+    },
+    {
+      "hash": "98b144b6",
+      "uk": "Persuasive"
+    },
+    {
+      "hash": "de2b44f7",
+      "uk": "CHIMBALA & OMEGA"
+    },
+    {
+      "hash": "488dc49e",
+      "uk": "WAYLON JENNINGS"
+    },
+    {
+      "hash": "4e4b8525",
+      "uk": "The First Time Ever I Saw Your Face"
+    },
+    {
+      "hash": "7ed2c55a",
+      "uk": "MÖTLEY CRÜE"
+    },
+    {
+      "hash": "8214c516",
+      "uk": "Go Insane"
+    },
+    {
+      "hash": "ef97457d",
+      "uk": "What's On Your Mind (Pure Energy)"
+    },
+    {
+      "hash": "458c451c",
+      "uk": "SHECK WES"
+    },
+    {
+      "hash": "bb7b4549",
+      "uk": "CELIA CRUZ, JUSTO BETANCOURT, JOHNNY PACHECO & PAPO LUCCA"
+    },
+    {
+      "hash": "6958c504",
+      "uk": "Wanderlust"
+    },
+    {
+      "hash": "18ca4503",
+      "uk": "PHIL COLLINS"
+    },
+    {
+      "hash": "91fc0542",
+      "uk": "All By Myself"
+    },
+    {
+      "hash": "44c80566",
+      "uk": "GEORGE STRAIT"
+    },
+    {
+      "hash": "c53e0546",
+      "uk": "LA ROUX"
+    },
+    {
+      "hash": "3c824557",
+      "uk": "DUA LIPA"
+    },
+    {
+      "hash": "99b0454d",
+      "uk": "BLACK LOUNGE"
+    },
+    {
+      "hash": "ec25c5b8",
+      "uk": "Heart To Heart"
+    },
+    {
+      "hash": "75bf0582",
+      "uk": "ORCHESTRAL MANOEUVRES IN THE DARK"
+    },
+    {
+      "hash": "9b0c45a6",
+      "uk": "I Am The Law"
+    },
+    {
+      "hash": "055c45df",
+      "uk": "LEE \"SCRATCH\" PERRY & THE UPSETTERS"
+    },
+    {
+      "hash": "c04e45d9",
+      "uk": "RON"
+    },
+    {
+      "hash": "c7c245ff",
+      "uk": "CARDI B"
+    },
+    {
+      "hash": "c95085cc",
+      "uk": "YOUNG NUDY"
+    },
+    {
+      "hash": "3a1fc5c4",
+      "uk": "Feels"
+    },
+    {
+      "hash": "dd09c5e4",
+      "uk": "Last Night"
+    },
+    {
+      "hash": "863c05e3",
+      "uk": "DISCLOSURE"
+    },
+    {
+      "hash": "bc52059b",
+      "uk": "SISTER ROSETTA THARPE FT. MARIE KNIGHT & SAM PRICE TRIO"
+    },
+    {
+      "hash": "458d459f",
+      "uk": "MOUNT KIMBIE"
+    },
+    {
+      "hash": "b7f9865f",
+      "uk": "Maybach Coupe"
+    },
+    {
+      "hash": "1ffbc648",
+      "uk": "Do It For You"
+    },
+    {
+      "hash": "491b060d",
+      "uk": "Rockin' Into The Night"
+    },
+    {
+      "hash": "082d0650",
+      "uk": "Good Thing"
+    },
+    {
+      "hash": "a988c651",
+      "uk": "Infatuation"
+    },
+    {
+      "hash": "5094c646",
+      "uk": "Sugar"
+    },
+    {
+      "hash": "6b070647",
+      "uk": "Nocturnes, L. 91: II. Fêtes"
+    },
+    {
+      "hash": "1bcb0601",
+      "uk": "BABYFACE"
+    },
+    {
+      "hash": "074c465d",
+      "uk": "NAJEE"
+    },
+    {
+      "hash": "f5534615",
+      "uk": "ARIANA GRANDE FT. ZEDD"
+    },
+    {
+      "hash": "e2494637",
+      "uk": "CHRIS REA"
+    },
+    {
+      "hash": "98024625",
+      "uk": "EL ALFA, CJ & CHAEL PRODUCIENDO FT. EL CHERRY SCOM"
+    },
+    {
+      "hash": "2657864c",
+      "uk": "FAVORED NATIONS"
+    },
+    {
+      "hash": "5f234659",
+      "uk": "Don't You Know"
+    },
+    {
+      "hash": "e9e4c61d",
+      "uk": "KENYA GRACE"
+    },
+    {
+      "hash": "b13686a7",
+      "uk": "UNDERSCORES"
+    },
+    {
+      "hash": "842ec684",
+      "uk": "PETE TOWNSHEND"
+    },
+    {
+      "hash": "f85806bb",
+      "uk": "Concerto for Orchestra: I. Intrada Allegro maestoso"
+    },
+    {
+      "hash": "66f986d6",
+      "uk": "Humpty Dumpty"
+    },
+    {
+      "hash": "9851c6bc",
+      "uk": "It's Goin' Down"
+    },
+    {
+      "hash": "c3c04686",
+      "uk": "Nuestra Canción"
+    },
+    {
+      "hash": "ccbd86ac",
+      "uk": "All There"
+    },
+    {
+      "hash": "6af446df",
+      "uk": "JT MONEY FT. SOLÉ"
+    },
+    {
+      "hash": "380546a5",
+      "uk": "TGIF"
+    },
+    {
+      "hash": "2f6b86a0",
+      "uk": "Bootlicker"
+    },
+    {
+      "hash": "e16646f5",
+      "uk": "Paradise"
+    },
+    {
+      "hash": "40cc472e",
+      "uk": "DJ PLATNUM-D"
+    },
+    {
+      "hash": "13750779",
+      "uk": "I'm A Sucker For Your Love"
+    },
+    {
+      "hash": "6ff54709",
+      "uk": "Kenny Loggins"
+    },
+    {
+      "hash": "39b5c731",
+      "uk": "PHIL COLLINS"
+    },
+    {
+      "hash": "1158471d",
+      "uk": "Players"
+    },
+    {
+      "hash": "88304709",
+      "uk": "KELLY ROWLAND FT. LIL WAYNE"
+    },
+    {
+      "hash": "a5434774",
+      "uk": "GEORGE MICHAEL"
+    },
+    {
+      "hash": "99d4c77a",
+      "uk": "COLLECT THE COMMAS"
+    },
+    {
+      "hash": "87df074b",
+      "uk": "LEFT WRIST"
+    },
+    {
+      "hash": "bd1f0739",
+      "uk": "Didn't It Rain"
+    },
+    {
+      "hash": "c64c0745",
+      "uk": "JUSTICE FT. TAME IMPALA, SZA, KING GIZZARD & THE LIZARD WIZARD"
+    },
+    {
+      "hash": "705847cb",
+      "uk": "I'm Alright"
+    },
+    {
+      "hash": "23ed87c0",
+      "uk": "Takin' It To The Streets"
+    },
+    {
+      "hash": "339e47f2",
+      "uk": "NEXT"
+    },
+    {
+      "hash": "b6f6c791",
+      "uk": "GLEN CAMPBELL"
+    },
+    {
+      "hash": "f33a07f8",
+      "uk": "Got My Mojo Working"
+    },
+    {
+      "hash": "5010c7ea",
+      "uk": "SETH TROXLER"
+    },
+    {
+      "hash": "ceb4879e",
+      "uk": "White Tee"
+    },
+    {
+      "hash": "4f71c785",
+      "uk": "Steppin' Out"
+    },
+    {
+      "hash": "8cbec846",
+      "uk": "PAT THOMAS FT. EBO TAYLOR"
+    },
+    {
+      "hash": "f989c85d",
+      "uk": "Magic Gouyad #6"
+    },
+    {
+      "hash": "c8ed4832",
+      "uk": "TOM PETTY"
+    },
+    {
+      "hash": "ad39481f",
+      "uk": "YOUNG THUG"
+    },
+    {
+      "hash": "a3cb4815",
+      "uk": "Mr. Cop"
+    },
+    {
+      "hash": "66628867",
+      "uk": "Tvoj Svijet"
+    },
+    {
+      "hash": "3ddb886e",
+      "uk": "T-Pain FT. YUNG JOC"
+    },
+    {
+      "hash": "26858853",
+      "uk": "RONNIE LAWS"
+    },
+    {
+      "hash": "b0fac81e",
+      "uk": "Green Light"
+    },
+    {
+      "hash": "8194880e",
+      "uk": "PATTI LABELLE AND MICHAEL MCDONALD"
+    },
+    {
+      "hash": "38334855",
+      "uk": "FUTURE, METRO BOOMIN, TRAVIS SCOTT & PLAYBOI CARTI"
+    },
+    {
+      "hash": "4fc588d4",
+      "uk": "Убивство Руссо"
+    },
+    {
+      "hash": "ec0248e9",
+      "uk": "SOULEY KANTÉ"
+    },
+    {
+      "hash": "876b88a0",
+      "uk": "Don't Chart"
+    },
+    {
+      "hash": "4ae248b7",
+      "uk": "ERIC CLAPTON"
+    },
+    {
+      "hash": "826e88ba",
+      "uk": "BOB SEGER"
+    },
+    {
+      "hash": "9c98c8e0",
+      "uk": "YES"
+    },
+    {
+      "hash": "2af348f5",
+      "uk": "DENZEL CURRY"
+    },
+    {
+      "hash": "9c4508f6",
+      "uk": "FRANK OCEAN"
+    },
+    {
+      "hash": "bb4308a6",
+      "uk": "THE WALKER BROTHERS"
+    },
+    {
+      "hash": "07a78893",
+      "uk": "BO DIDDLEY"
+    },
+    {
+      "hash": "8d1448c4",
+      "uk": "THE GHOSTBUSTERS"
+    },
+    {
+      "hash": "02aa88da",
+      "uk": "YUNG LEAN FT. FUTURE & METRO BOOMIN"
+    },
+    {
+      "hash": "73d288da",
+      "uk": "NO11 & AYJAY BOBO FT. MONOCHROME"
+    },
+    {
+      "hash": "11cf48e3",
+      "uk": "Afterimage"
+    },
+    {
+      "hash": "12938904",
+      "uk": "Child Support"
+    },
+    {
+      "hash": "5b1d4949",
+      "uk": "ROY AYERS, THUNDERCAT & OM'MAS KEITH"
+    },
+    {
+      "hash": "cbae8928",
+      "uk": "STEVE MILLER BAND"
+    },
+    {
+      "hash": "2a6ac90b",
+      "uk": "Love The One You're With"
+    },
+    {
+      "hash": "a9f9c94b",
+      "uk": "STANLEY CLARKE & GEORGE DUKE"
+    },
+    {
+      "hash": "8a9a4953",
+      "uk": "SEXYY RED"
+    },
+    {
+      "hash": "0824893a",
+      "uk": "TESTAMENT"
+    },
+    {
+      "hash": "5c18490b",
+      "uk": "Hit The Freeway"
+    },
+    {
+      "hash": "a4c68953",
+      "uk": "Forever More"
+    },
+    {
+      "hash": "cc89c956",
+      "uk": "Modaji"
+    },
+    {
+      "hash": "e0b48953",
+      "uk": "Friends"
+    },
+    {
+      "hash": "013d0922",
+      "uk": "Candy"
+    },
+    {
+      "hash": "01a8095c",
+      "uk": "OL' DIRTY BASTARD FT. KELIS"
+    },
+    {
+      "hash": "293f493d",
+      "uk": "Rock N Roll"
+    },
+    {
+      "hash": "4540c915",
+      "uk": "Steamy Windows"
+    },
+    {
+      "hash": "d040895f",
+      "uk": "This Is The Day"
+    },
+    {
+      "hash": "bcac0995",
+      "uk": "Епізод #023 — Уже запізно"
+    },
+    {
+      "hash": "b1e2c9e9",
+      "uk": "Едді Лоу"
+    },
+    {
+      "hash": "221389c5",
+      "uk": "Ou Paka Fè Sa"
+    },
+    {
+      "hash": "3a1e898e",
+      "uk": "SAMURAI (SAMBA HOUSE REMIX)"
+    },
+    {
+      "hash": "3d410998",
+      "uk": "ZENA"
+    },
+    {
+      "hash": "ac8209fc",
+      "uk": "4HERO"
+    },
+    {
+      "hash": "3ff98986",
+      "uk": "AUGUSTUS PABLO"
+    },
+    {
+      "hash": "b257098a",
+      "uk": "JANET KAY"
+    },
+    {
+      "hash": "f06349aa",
+      "uk": "Caballo Viejo"
+    },
+    {
+      "hash": "250649b3",
+      "uk": "OSCAR D'LEÓN"
+    },
+    {
+      "hash": "5e0dc9b6",
+      "uk": "No Letting Go"
+    },
+    {
+      "hash": "e73c89be",
+      "uk": "Always There"
+    },
+    {
+      "hash": "abbf49d8",
+      "uk": "THE WEEKND"
+    },
+    {
+      "hash": "d0cdc99f",
+      "uk": "Casanova"
+    },
+    {
+      "hash": "408549a2",
+      "uk": "DOUBLE"
+    },
+    {
+      "hash": "73d809f5",
+      "uk": "Slow Motion"
+    },
+    {
+      "hash": "7255ca7c",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "76794a67",
+      "uk": "Thanks to the Cathouse (I'm in the Doghouse With You)"
+    },
+    {
+      "hash": "c6670a1e",
+      "uk": "Interesting"
+    },
+    {
+      "hash": "aa70ca35",
+      "uk": "Winners"
+    },
+    {
+      "hash": "ce198a7a",
+      "uk": "Bulletproof Ski Mask"
+    },
+    {
+      "hash": "05208a00",
+      "uk": "Llorarás"
+    },
+    {
+      "hash": "37068a14",
+      "uk": "TLC"
+    },
+    {
+      "hash": "3083ca28",
+      "uk": "Hit 'Em Up Style (Oops!)"
+    },
+    {
+      "hash": "c1688a5e",
+      "uk": "VENNA, YUSSEF DAYES, MARCO BERNARDIS FT. ROCCO PALLADINO"
+    },
+    {
+      "hash": "46564a55",
+      "uk": "YING YANG TWINS FT. TRICK DADDY"
+    },
+    {
+      "hash": "413d0a64",
+      "uk": "JESSI COLTER"
+    },
+    {
+      "hash": "b75a89f0",
+      "uk": "JADEN THOMPSON & RAMPA FT. NAFE SMALLZ"
+    },
+    {
+      "hash": "3c000983",
+      "uk": "No Flockin'"
+    },
+    {
+      "hash": "c6b34a1d",
+      "uk": "712PM"
+    },
+    {
+      "hash": "389aca2a",
+      "uk": "JANE'S ADDICTION"
+    },
+    {
+      "hash": "0b8fc9dc",
+      "uk": "Girl"
+    },
+    {
+      "hash": "0f700af3",
+      "uk": "П'яні королі"
+    },
+    {
+      "hash": "9f318acf",
+      "uk": "TOM PETTY"
+    },
+    {
+      "hash": "fdca0aeb",
+      "uk": "GUNNA"
+    },
+    {
+      "hash": "829d4a83",
+      "uk": "Everything I Own"
+    },
+    {
+      "hash": "e8180a84",
+      "uk": "MEXICAN INSTITUTE OF SOUND"
+    },
+    {
+      "hash": "9cbe8aa7",
+      "uk": "WEATHER REPORT"
+    },
+    {
+      "hash": "44e4caa2",
+      "uk": "BOB JAMES"
+    },
+    {
+      "hash": "64710afe",
+      "uk": "NATION OF LANGUAGE"
+    },
+    {
+      "hash": "9f1e8aa6",
+      "uk": "MOLOKO"
+    },
+    {
+      "hash": "a1670abd",
+      "uk": "JUSTIN BIEBER & BLOODPOP®"
+    },
+    {
+      "hash": "b4258aab",
+      "uk": "JUVENILE FT. SOULJA SLIM"
+    },
+    {
+      "hash": "4953ca81",
+      "uk": "JAŸ-Z FT. UGK"
+    },
+    {
+      "hash": "a296ca4f",
+      "uk": "Silver Lines"
+    },
+    {
+      "hash": "397649fe",
+      "uk": "RINA SAWAYAMA"
+    },
+    {
+      "hash": "1b1249f7",
+      "uk": "Go Shorty"
+    },
+    {
+      "hash": "b4bc0a88",
+      "uk": "How Far"
+    },
+    {
+      "hash": "94934b51",
+      "uk": "Епізод #047 — Каміла Фуентес"
+    },
+    {
+      "hash": "90338b43",
+      "uk": "Vibin' With The Dimez"
+    },
+    {
+      "hash": "1e568b2e",
+      "uk": "DIGITALISM"
+    },
+    {
+      "hash": "7e7a8b21",
+      "uk": "FACTA FT. WARRIOR QUEEN & KILLA P"
+    },
+    {
+      "hash": "defacb24",
+      "uk": "NARASIMHA"
+    },
+    {
+      "hash": "fdeb4b75",
+      "uk": "THE KINKS"
+    },
+    {
+      "hash": "48794b15",
+      "uk": "HARRY NILSSON"
+    },
+    {
+      "hash": "725fcb40",
+      "uk": "DWNPLY"
+    },
+    {
+      "hash": "13b48b28",
+      "uk": "I Just Came To Pop It"
+    },
+    {
+      "hash": "02414b29",
+      "uk": "KING JAMMY"
+    },
+    {
+      "hash": "a8788b3a",
+      "uk": "Sinfonía Agridulce"
+    },
+    {
+      "hash": "39550b10",
+      "uk": "Your Sweetness Is My Weakness"
+    },
+    {
+      "hash": "2fd74b0d",
+      "uk": "KATSEYE"
+    },
+    {
+      "hash": "0c0d0b66",
+      "uk": "HOWLIN' WOLF"
+    },
+    {
+      "hash": "da854b76",
+      "uk": "Holy Ghost"
+    },
+    {
+      "hash": "ff23cb57",
+      "uk": "LIL BABY, YOUNG THUG & FUTURE"
+    },
+    {
+      "hash": "f6a40bf9",
+      "uk": "Вайс-Сіті: реальні історії"
+    },
+    {
+      "hash": "94c04baf",
+      "uk": "Справжні історії Вайс-Сіті"
+    },
+    {
+      "hash": "5ac74bf4",
+      "uk": "KEY GLOCK & TAY KEITH"
+    },
+    {
+      "hash": "d5e34bdf",
+      "uk": "RUPA"
+    },
+    {
+      "hash": "007a8b88",
+      "uk": "JESSE JOHNSON & DĀM FUNK"
+    },
+    {
+      "hash": "5f8f8b94",
+      "uk": "Love Is A Long Road"
+    },
+    {
+      "hash": "82418bcd",
+      "uk": "Sicily' Box"
+    },
+    {
+      "hash": "9cb1cbd0",
+      "uk": "MOSES BOYD"
+    },
+    {
+      "hash": "ed330bb7",
+      "uk": "What You Waiting For?"
+    },
+    {
+      "hash": "f143cbbf",
+      "uk": "Power Trip"
+    },
+    {
+      "hash": "44e8cbf0",
+      "uk": "Yonder Wall"
+    },
+    {
+      "hash": "91794b56",
+      "uk": "The Attention Deficit Track"
+    },
+    {
+      "hash": "cc268b64",
+      "uk": "Don Da Da"
+    },
+    {
+      "hash": "bc208b39",
+      "uk": "MIND AGAINST"
+    },
+    {
+      "hash": "16a50b9c",
+      "uk": "DAVID ALLAN COE"
+    },
+    {
+      "hash": "75224c64",
+      "uk": "Бика за роги"
+    },
+    {
+      "hash": "8dff0c35",
+      "uk": "TONY ALLEN & THE AFRO MESSENGERS"
+    },
+    {
+      "hash": "b7248c72",
+      "uk": "What You Won't Do For Love"
+    },
+    {
+      "hash": "8d288c43",
+      "uk": "Gino Vannelli"
+    },
+    {
+      "hash": "06b04c1f",
+      "uk": "JAY FERGUSON"
+    },
+    {
+      "hash": "9b694c30",
+      "uk": "OVERKILL"
+    },
+    {
+      "hash": "3db30c41",
+      "uk": "TONI BRAXTON FT. LOON"
+    },
+    {
+      "hash": "93988c56",
+      "uk": "Even Angels Ghost"
+    },
+    {
+      "hash": "5cdc0c3a",
+      "uk": "No Sucker"
+    },
+    {
+      "hash": "c7584b81",
+      "uk": "Tenderoni"
+    },
+    {
+      "hash": "aa808be7",
+      "uk": "X"
+    },
+    {
+      "hash": "d8314b32",
+      "uk": "Got Dat"
+    },
+    {
+      "hash": "0f96cbd0",
+      "uk": "Do I (Remix)"
+    },
+    {
+      "hash": "614b8a57",
+      "uk": "HANK WILLIAMS JR."
+    },
+    {
+      "hash": "e6474b13",
+      "uk": "ARCA"
+    },
+    {
+      "hash": "919bcc37",
+      "uk": "FARRUKO"
+    },
+    {
+      "hash": "f17cccbc",
+      "uk": "DWNPLY"
+    },
+    {
+      "hash": "bcc94c82",
+      "uk": "LIONEL RICHIE"
+    },
+    {
+      "hash": "56860ca4",
+      "uk": "GENESIS"
+    },
+    {
+      "hash": "85d90c9f",
+      "uk": "JOSSIE ESTEBAN & LA PATRULLA 15"
+    },
+    {
+      "hash": "cae7cc90",
+      "uk": "MONA CARITA"
+    },
+    {
+      "hash": "939dcce0",
+      "uk": "GANGSTA BOO FT. DJ PAUL & JUICY J"
+    },
+    {
+      "hash": "a4ae0cca",
+      "uk": "Damn"
+    },
+    {
+      "hash": "79eb8cb1",
+      "uk": "KODAK BLACK"
+    },
+    {
+      "hash": "aa344ca7",
+      "uk": "SANTIGOLD"
+    },
+    {
+      "hash": "c4234cc7",
+      "uk": "Sexy Magic"
+    },
+    {
+      "hash": "ba368b7f",
+      "uk": "THE POLICE"
+    },
+    {
+      "hash": "a21a4a10",
+      "uk": "Hammer To Fall"
+    },
+    {
+      "hash": "27ef0ac4",
+      "uk": "Turbo Rosso"
+    },
+    {
+      "hash": "0b5f8ad9",
+      "uk": "Turn Me On"
+    },
+    {
+      "hash": "f6faca0e",
+      "uk": "Love Sex Magic"
+    },
+    {
+      "hash": "27004cf4",
+      "uk": "USHER"
+    },
+    {
+      "hash": "54b6cd7b",
+      "uk": "Skhaftin Saka Fonque / Star Chasers"
+    },
+    {
+      "hash": "5c7ecd02",
+      "uk": "TOM PETTY AND THE HEARTBREAKERS"
+    },
+    {
+      "hash": "7d1dcd1c",
+      "uk": "All Night Long (All Night)"
+    },
+    {
+      "hash": "e8494d40",
+      "uk": "Rooms On Fire"
+    },
+    {
+      "hash": "7ed5cd04",
+      "uk": "JERMAINE STEWART"
+    },
+    {
+      "hash": "085c0d05",
+      "uk": "Countess Bathory"
+    },
+    {
+      "hash": "e23fcd24",
+      "uk": "The Trooper"
+    },
+    {
+      "hash": "e0834d1e",
+      "uk": "Symphony No. 5 in E-Flat major Op. 82: III. Allegro molto"
+    },
+    {
+      "hash": "09abcd17",
+      "uk": "BANDA BLANCA"
+    },
+    {
+      "hash": "07c24d78",
+      "uk": "HEINZ RUDOLF KUNZE"
+    },
+    {
+      "hash": "80384d1c",
+      "uk": "Love Like This"
+    },
+    {
+      "hash": "e8818d5c",
+      "uk": "Wild Dog"
+    },
+    {
+      "hash": "af2d4d35",
+      "uk": "STEVIE NICKS FT. TOM PETTY AND THE HEARTBREAKERS"
+    },
+    {
+      "hash": "7a2f0d0b",
+      "uk": "DJ KHALED FT. TRICK DADDY, RICK ROSS & PITBULL"
+    },
+    {
+      "hash": "a6514d13",
+      "uk": "KIKI GYAN"
+    },
+    {
+      "hash": "7c488d11",
+      "uk": "RÓISÍN MURPHY"
+    },
+    {
+      "hash": "020c4dbb",
+      "uk": "Haitian Scarface"
+    },
+    {
+      "hash": "cde7cda3",
+      "uk": "Skhaftin Saka Fonque"
+    },
+    {
+      "hash": "d96b0db4",
+      "uk": "Duel (Bittersweet)"
+    },
+    {
+      "hash": "81d30da1",
+      "uk": "Pound Town"
+    },
+    {
+      "hash": "ff490ded",
+      "uk": "Count Up"
+    },
+    {
+      "hash": "29198d8a",
+      "uk": "Only Happy When It Rains"
+    },
+    {
+      "hash": "c763cd8a",
+      "uk": "#1 Stunna"
+    },
+    {
+      "hash": "2d768db3",
+      "uk": "Si Es Trucho Es Trucho (Remix)"
+    },
+    {
+      "hash": "bae60de0",
+      "uk": "Amanece"
+    },
+    {
+      "hash": "0ee8cd23",
+      "uk": "RHYTHM OF THE NIGHT"
+    },
+    {
+      "hash": "d9c80d7e",
+      "uk": "DEF LEPPARD"
+    },
+    {
+      "hash": "08f94db9",
+      "uk": "Positive"
+    },
+    {
+      "hash": "4a7acd06",
+      "uk": "TREVOR M. SIMPSON & HI LO SINGERS"
+    },
+    {
+      "hash": "1e9e0d3b",
+      "uk": "TEXAS"
+    },
+    {
+      "hash": "5c3c4d86",
+      "uk": "Let's Rock"
+    },
+    {
+      "hash": "e0560e16",
+      "uk": "WET LEG"
+    },
+    {
+      "hash": "56d14e1d",
+      "uk": "Aaj Shanibar"
+    },
+    {
+      "hash": "b8138e5c",
+      "uk": "BOBBY CALDWELL"
+    },
+    {
+      "hash": "0c05ce39",
+      "uk": "REO Speedwagon"
+    },
+    {
+      "hash": "7fb04e2d",
+      "uk": "TODD RUNDGREN"
+    },
+    {
+      "hash": "32a98e2c",
+      "uk": "People Are People"
+    },
+    {
+      "hash": "5e634e65",
+      "uk": "KORN"
+    },
+    {
+      "hash": "069f8e26",
+      "uk": "El Tigueron"
+    },
+    {
+      "hash": "68c60e1d",
+      "uk": "Devil Woman"
+    },
+    {
+      "hash": "299ace2e",
+      "uk": "RICK ROSS"
+    },
+    {
+      "hash": "a79b8e49",
+      "uk": "ELVIS CRESPO"
+    },
+    {
+      "hash": "ce998e14",
+      "uk": "Who Dat"
+    },
+    {
+      "hash": "d0734e01",
+      "uk": "Mystery Of Raw"
+    },
+    {
+      "hash": "1f150e1d",
+      "uk": "Inner Smile"
+    },
+    {
+      "hash": "a0bf0dbd",
+      "uk": "THE BELLAMY BROTHERS"
+    },
+    {
+      "hash": "24404e4e",
+      "uk": "QUEEN"
+    },
+    {
+      "hash": "54aa8efb",
+      "uk": "Бухі королі"
+    },
+    {
+      "hash": "00ee4ea3",
+      "uk": "300 Blackout"
+    },
+    {
+      "hash": "42fe0ea6",
+      "uk": "Fox The Fox"
+    },
+    {
+      "hash": "02724ecd",
+      "uk": "SIMPLE MINDS"
+    },
+    {
+      "hash": "b00c4ef7",
+      "uk": "Stop Draggin' My Heart Around"
+    },
+    {
+      "hash": "dc7aceb5",
+      "uk": "La Mamá de la Mamá"
+    },
+    {
+      "hash": "06b8cea9",
+      "uk": "One Scotch, One Bourbon, One Beer"
+    },
+    {
+      "hash": "ca9c0e81",
+      "uk": "I'm A Man"
+    },
+    {
+      "hash": "4a080dee",
+      "uk": "But I Think It's A Dream"
+    },
+    {
+      "hash": "b92b4e7c",
+      "uk": "CIARA FT. JUSTIN TIMBERLAKE"
+    },
+    {
+      "hash": "e766cdc6",
+      "uk": "Bad Girl"
+    },
+    {
+      "hash": "90714bc6",
+      "uk": "Kiss You All Over"
+    },
+    {
+      "hash": "47b48f00",
+      "uk": "Mariposas en el Estómago"
+    },
+    {
+      "hash": "03560f4f",
+      "uk": "Precious Little Diamond"
+    },
+    {
+      "hash": "66f14f10",
+      "uk": "21 Savage"
+    },
+    {
+      "hash": "63dc4f63",
+      "uk": "I"
+    },
+    {
+      "hash": "119c0f19",
+      "uk": "Que Bueno Baila Usted"
+    },
+    {
+      "hash": "cf4acf30",
+      "uk": "I'm N Luv (Wit A Stripper)"
+    },
+    {
+      "hash": "87914f2d",
+      "uk": "Yumi"
+    },
+    {
+      "hash": "bd318f6b",
+      "uk": "KODAK BLACK & DON TOLIVER"
+    },
+    {
+      "hash": "43c08f6f",
+      "uk": "U2"
+    },
+    {
+      "hash": "d1534f66",
+      "uk": "PHYNO & BURNA BOY"
+    },
+    {
+      "hash": "f66bcf95",
+      "uk": "EMELINE MICHEL"
+    },
+    {
+      "hash": "7d578fd3",
+      "uk": "JAZZTRONIK"
+    },
+    {
+      "hash": "8ef4cfc1",
+      "uk": "Talking In Your Sleep"
+    },
+    {
+      "hash": "8eef8fcd",
+      "uk": "Black Cars"
+    },
+    {
+      "hash": "f1880fd7",
+      "uk": "DONNA SUMMER"
+    },
+    {
+      "hash": "11e10fa7",
+      "uk": "BENNY MORÉ"
+    },
+    {
+      "hash": "ba4b4fb0",
+      "uk": "Pumped Up Kicks"
+    },
+    {
+      "hash": "bf9acf85",
+      "uk": "Feels so Good #1"
+    },
+    {
+      "hash": "c5a04fc5",
+      "uk": "CA7RIEL & PACO AMOROSO, PINKPANTHERESS, FRED AGAIN.., ETIENNE DE CRÉCY"
+    },
+    {
+      "hash": "d0f94f86",
+      "uk": "OFEGE"
+    },
+    {
+      "hash": "80be1042",
+      "uk": "Епізод #022 — The Alchemist"
+    },
+    {
+      "hash": "7d649003",
+      "uk": "Illegal"
+    },
+    {
+      "hash": "7e9f502f",
+      "uk": "Shine"
+    },
+    {
+      "hash": "28a5107e",
+      "uk": "NEW ORDER"
+    },
+    {
+      "hash": "5566d051",
+      "uk": "Bills Paid"
+    },
+    {
+      "hash": "156f5067",
+      "uk": "DJ KHALED FT. LATTO & CITY GIRLS"
+    },
+    {
+      "hash": "dfb3d054",
+      "uk": "Tú Con Él"
+    },
+    {
+      "hash": "387fd02d",
+      "uk": "Get Your Number"
+    },
+    {
+      "hash": "0d4ed057",
+      "uk": "BILLY COBHAM"
+    },
+    {
+      "hash": "c6fa5003",
+      "uk": "Across That Fine Line"
+    },
+    {
+      "hash": "1650906c",
+      "uk": "DJ Got Us Fallin' In Love"
+    },
+    {
+      "hash": "6f771072",
+      "uk": "I'm A Thug"
+    },
+    {
+      "hash": "1d3d9026",
+      "uk": "WHATCHU KNO ABOUT ME"
+    },
+    {
+      "hash": "5085907a",
+      "uk": "STEVE WINWOOD"
+    },
+    {
+      "hash": "02c7101d",
+      "uk": "MOJABI GHOST"
+    },
+    {
+      "hash": "2d329083",
+      "uk": "Я був у стрип-клубі"
+    },
+    {
+      "hash": "460590a7",
+      "uk": "DOPENATION"
+    },
+    {
+      "hash": "67119080",
+      "uk": "KODAK BLACK & MICHAËL BRUN"
+    },
+    {
+      "hash": "b40810d1",
+      "uk": "International Man"
+    },
+    {
+      "hash": "68909091",
+      "uk": "KAMIKAZI"
+    },
+    {
+      "hash": "7efb10e8",
+      "uk": "LINKIN PARK"
+    },
+    {
+      "hash": "1c24d0f0",
+      "uk": "Voivod"
+    },
+    {
+      "hash": "949250ed",
+      "uk": "Dub Inspector"
+    },
+    {
+      "hash": "ff3610a8",
+      "uk": "TONY! TONI! TONÉ!"
+    },
+    {
+      "hash": "af3c90ec",
+      "uk": "THE BRECKER BROTHERS"
+    },
+    {
+      "hash": "4ebb50c0",
+      "uk": "FISCHERSPOONER"
+    },
+    {
+      "hash": "e071109e",
+      "uk": "LATTO"
+    },
+    {
+      "hash": "1ede50af",
+      "uk": "AHH YEA"
+    },
+    {
+      "hash": "20f81083",
+      "uk": "Blood In Your Eyes"
+    },
+    {
+      "hash": "0d1390af",
+      "uk": "DIGABLE PLANETS"
+    },
+    {
+      "hash": "ccca5141",
+      "uk": "WHOMADEWHO & RAMPA"
+    },
+    {
+      "hash": "e9d51109",
+      "uk": "Intimate Connection"
+    },
+    {
+      "hash": "e736d146",
+      "uk": "DONGURIZU"
+    },
+    {
+      "hash": "fa9c1118",
+      "uk": "Roller"
+    },
+    {
+      "hash": "c78ad117",
+      "uk": "YO GOTTI FT. NICKI MINAJ"
+    },
+    {
+      "hash": "4eefd137",
+      "uk": "TRAVIS SCOTT FT. PLAYBOI CARTI"
+    },
+    {
+      "hash": "c5691133",
+      "uk": "METALLICA"
+    },
+    {
+      "hash": "403e111c",
+      "uk": "TOURÉ KUNDA"
+    },
+    {
+      "hash": "6d19d12a",
+      "uk": "Cola"
+    },
+    {
+      "hash": "09f5915a",
+      "uk": "All Out Of Love"
+    },
+    {
+      "hash": "35a59109",
+      "uk": "Step In The Arena"
+    },
+    {
+      "hash": "78849147",
+      "uk": "What U Gon' Do"
+    },
+    {
+      "hash": "354e1119",
+      "uk": "Bright Lights, Big City"
+    },
+    {
+      "hash": "8bbf9120",
+      "uk": "TOKISCHA & BULIN 47"
+    },
+    {
+      "hash": "d59e91c5",
+      "uk": "П'яні королі"
+    },
+    {
+      "hash": "4b62919a",
+      "uk": "YOUNG THUG"
+    },
+    {
+      "hash": "93de5185",
+      "uk": "Pedro Navaja"
+    },
+    {
+      "hash": "af9191d2",
+      "uk": "THREE 6 MAFIA FT. PAULA CAMPBELL"
+    },
+    {
+      "hash": "4519519f",
+      "uk": "El Makinon"
+    },
+    {
+      "hash": "8f67d1ce",
+      "uk": "West Coast (Solomun Remix)"
+    },
+    {
+      "hash": "9a4fd1e7",
+      "uk": "DON OMAR"
+    },
+    {
+      "hash": "05f511f2",
+      "uk": "Got Your Money"
+    },
+    {
+      "hash": "c19a11a8",
+      "uk": "This Rhythm"
+    },
+    {
+      "hash": "16e81252",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "fe23927f",
+      "uk": "SLAYYYTER"
+    },
+    {
+      "hash": "2aea9247",
+      "uk": "Slow Jam"
+    },
+    {
+      "hash": "1f825218",
+      "uk": "McDonald's Drug Money"
+    },
+    {
+      "hash": "cbe5124f",
+      "uk": "Livin' On The Edge"
+    },
+    {
+      "hash": "f1bc1263",
+      "uk": "ROSE ROYCE"
+    },
+    {
+      "hash": "cc01522c",
+      "uk": "Sorceress"
+    },
+    {
+      "hash": "1f9a1241",
+      "uk": "RÓISÍN MURPHY"
+    },
+    {
+      "hash": "8c0c527a",
+      "uk": "PINKPANTHERESS"
+    },
+    {
+      "hash": "3d14927b",
+      "uk": "Born N Raised"
+    },
+    {
+      "hash": "b8c81253",
+      "uk": "ÂME"
+    },
+    {
+      "hash": "517d521b",
+      "uk": "MICHAEL BIBI"
+    },
+    {
+      "hash": "d30fd21a",
+      "uk": "SKREAM"
+    },
+    {
+      "hash": "b050522c",
+      "uk": "ROSANNE CASH"
+    },
+    {
+      "hash": "65691276",
+      "uk": "I've Been Down"
+    },
+    {
+      "hash": "05e6126d",
+      "uk": "ROBERT PALMER"
+    },
+    {
+      "hash": "7fc8528d",
+      "uk": "BOOTY LUV"
+    },
+    {
+      "hash": "eb1dd2e5",
+      "uk": "STEVIE NICKS"
+    },
+    {
+      "hash": "7fbe1289",
+      "uk": "CHANGE"
+    },
+    {
+      "hash": "34235285",
+      "uk": "Catalina la O"
+    },
+    {
+      "hash": "0943d297",
+      "uk": "Brujeria"
+    },
+    {
+      "hash": "f4ac12a8",
+      "uk": "Can't You See"
+    },
+    {
+      "hash": "add3d286",
+      "uk": "BRANDY & MONICA"
+    },
+    {
+      "hash": "88ac9293",
+      "uk": "SHAWTY LO"
+    },
+    {
+      "hash": "dc4f1288",
+      "uk": "Comin' Under Fire"
+    },
+    {
+      "hash": "0dd4d2a2",
+      "uk": "JHAYCO"
+    },
+    {
+      "hash": "16aad2a6",
+      "uk": "JUSTICE FT. RIMON"
+    },
+    {
+      "hash": "6c9f52d1",
+      "uk": "Move Your Body"
+    },
+    {
+      "hash": "4c39923c",
+      "uk": "My Only Vice"
+    },
+    {
+      "hash": "f932d361",
+      "uk": "TEENA MARIE"
+    },
+    {
+      "hash": "b8c4137f",
+      "uk": "THE SISTERS OF MERCY"
+    },
+    {
+      "hash": "94a21351",
+      "uk": "Blow A Check"
+    },
+    {
+      "hash": "2f659357",
+      "uk": "She Make It Clap (Remix)"
+    },
+    {
+      "hash": "9198931a",
+      "uk": "BOSSMAN DLOW"
+    },
+    {
+      "hash": "f9881317",
+      "uk": "LOOSE ENDS"
+    },
+    {
+      "hash": "3a0f1344",
+      "uk": "Birthday Sex"
+    },
+    {
+      "hash": "7364d346",
+      "uk": "Here We Go Again!"
+    },
+    {
+      "hash": "06151302",
+      "uk": "Feenin'"
+    },
+    {
+      "hash": "c8a3d35a",
+      "uk": "Funky Sea, Funky Dew"
+    },
+    {
+      "hash": "1d2a131a",
+      "uk": "OLIVIA RODRIGO"
+    },
+    {
+      "hash": "99441368",
+      "uk": "BILLIE EILISH"
+    },
+    {
+      "hash": "36d8936b",
+      "uk": "GANG STARR"
+    },
+    {
+      "hash": "9929531e",
+      "uk": "Rej"
+    },
+    {
+      "hash": "dd1c9317",
+      "uk": "Had A Dad"
+    },
+    {
+      "hash": "b18753f8",
+      "uk": "Bi Magni"
+    },
+    {
+      "hash": "efcf13b6",
+      "uk": "TOMMY RICHMAN"
+    },
+    {
+      "hash": "074613e0",
+      "uk": "On My Way"
+    },
+    {
+      "hash": "4c90d388",
+      "uk": "Illegal"
+    },
+    {
+      "hash": "cb1b938b",
+      "uk": "AIR SUPPLY"
+    },
+    {
+      "hash": "9fcf9397",
+      "uk": "LIGHTNIN' HOPKINS"
+    },
+    {
+      "hash": "5f8953c3",
+      "uk": "ADANA TWINS FT. GLOWAL"
+    },
+    {
+      "hash": "0eaed3cf",
+      "uk": "Outside"
+    },
+    {
+      "hash": "f684934b",
+      "uk": "KEITH RICHARDS"
+    },
+    {
+      "hash": "2dc2d3f9",
+      "uk": "Wild Ones"
+    },
+    {
+      "hash": "89bbd447",
+      "uk": "Got Me Under Pressure"
+    },
+    {
+      "hash": "7b86143a",
+      "uk": "BAD COMPANY"
+    },
+    {
+      "hash": "cc715412",
+      "uk": "Black Panta"
+    },
+    {
+      "hash": "f956144c",
+      "uk": "Periódico de Ayer"
+    },
+    {
+      "hash": "3579943e",
+      "uk": "TOTAL FT. THE NOTORIOUS B.I.G."
+    },
+    {
+      "hash": "a7fcd47f",
+      "uk": "My Life"
+    },
+    {
+      "hash": "dd4f1449",
+      "uk": "Rhinestone Cowboy"
+    },
+    {
+      "hash": "93e39409",
+      "uk": "Sure Know Something"
+    },
+    {
+      "hash": "44d01456",
+      "uk": "TAINY & BAD BUNNY"
+    },
+    {
+      "hash": "edc75407",
+      "uk": "JESSIE MURPH & JELLY ROLL"
+    },
+    {
+      "hash": "0e9fd4fb",
+      "uk": "HOT CHIP"
+    },
+    {
+      "hash": "da0ed49d",
+      "uk": "!!!"
+    },
+    {
+      "hash": "7633d4ed",
+      "uk": "ROBERTA FLACK"
+    },
+    {
+      "hash": "1327d4aa",
+      "uk": "Atmosphere Strut (Part 1 & 2)"
+    },
+    {
+      "hash": "2019d4a7",
+      "uk": "I'm Broken"
+    },
+    {
+      "hash": "8b4d14f7",
+      "uk": "Sweet Love"
+    },
+    {
+      "hash": "34be949c",
+      "uk": "What About Your Friends"
+    },
+    {
+      "hash": "35c054a5",
+      "uk": "BLU CANTRELL"
+    },
+    {
+      "hash": "7a2cd4c5",
+      "uk": "ALUNA & JAYDA G"
+    },
+    {
+      "hash": "880594f4",
+      "uk": "On My Own"
+    },
+    {
+      "hash": "13e614fc",
+      "uk": "JEEZY FT. BANKROLL FRESH"
+    },
+    {
+      "hash": "bd7954d2",
+      "uk": "Sports Car"
+    },
+    {
+      "hash": "500154ef",
+      "uk": "PHOENIX"
+    },
+    {
+      "hash": "11ec9561",
+      "uk": "AYRA STARR"
+    },
+    {
+      "hash": "ff929559",
+      "uk": "INTERNET $TAR"
+    },
+    {
+      "hash": "fd10d557",
+      "uk": "FCUKERS"
+    },
+    {
+      "hash": "f12c9535",
+      "uk": "Cocaine"
+    },
+    {
+      "hash": "4b05d501",
+      "uk": "LUDWIG VAN BEETHOVEN"
+    },
+    {
+      "hash": "74c65576",
+      "uk": "JENNIFER PAIGE"
+    },
+    {
+      "hash": "ab1b1501",
+      "uk": "Shorty Wanna Ride"
+    },
+    {
+      "hash": "2bdd9550",
+      "uk": "Pop Bottles"
+    },
+    {
+      "hash": "7142951f",
+      "uk": "Just To Satisfy You"
+    },
+    {
+      "hash": "35b61529",
+      "uk": "JOHN LEE HOOKER"
+    },
+    {
+      "hash": "c6fe9572",
+      "uk": "LIL WAYNE"
+    },
+    {
+      "hash": "9578152a",
+      "uk": "DEM FRANCHIZE BOYZ"
+    },
+    {
+      "hash": "9697d570",
+      "uk": "JOE JACKSON"
+    },
+    {
+      "hash": "2cb7d557",
+      "uk": "DVNO"
+    },
+    {
+      "hash": "c59415a4",
+      "uk": "Stone Kold Krazy Luuv"
+    },
+    {
+      "hash": "e973d584",
+      "uk": "Yoppa Ratta"
+    },
+    {
+      "hash": "c8aa15fe",
+      "uk": "Dance With Me"
+    },
+    {
+      "hash": "3d8215a2",
+      "uk": "FRANZ SCHUBERT"
+    },
+    {
+      "hash": "8a77d5b3",
+      "uk": "Night Crawler"
+    },
+    {
+      "hash": "de689594",
+      "uk": "Good 4 U"
+    },
+    {
+      "hash": "8726d5c0",
+      "uk": "DEF LEPPARD"
+    },
+    {
+      "hash": "da5d1589",
+      "uk": "Baby Scratch My Back"
+    },
+    {
+      "hash": "a77c15d7",
+      "uk": "Gan Ai Gan Zuo"
+    },
+    {
+      "hash": "1a49166f",
+      "uk": "Hold Tight"
+    },
+    {
+      "hash": "4889165c",
+      "uk": "DAVID LEE ROTH"
+    },
+    {
+      "hash": "8ad19630",
+      "uk": "Everybody Wants You"
+    },
+    {
+      "hash": "4d0d5673",
+      "uk": "Ride Like The Wind"
+    },
+    {
+      "hash": "29b7161c",
+      "uk": "Ragnampaiza Version"
+    },
+    {
+      "hash": "3dfa962e",
+      "uk": "If You Leave"
+    },
+    {
+      "hash": "e01e9657",
+      "uk": "CURIOSITY KILLED THE CAT"
+    },
+    {
+      "hash": "4dc45658",
+      "uk": "Help Me"
+    },
+    {
+      "hash": "93239634",
+      "uk": "Mr Pot Scraper"
+    },
+    {
+      "hash": "7e6c1635",
+      "uk": "Freak Me"
+    },
+    {
+      "hash": "bfad9659",
+      "uk": "That's Not My Name"
+    },
+    {
+      "hash": "bab8d64e",
+      "uk": "CHEAP TRICK"
+    },
+    {
+      "hash": "0cbdd609",
+      "uk": "CHINGY FT. LUDACRIS & SNOOP DOGG"
+    },
+    {
+      "hash": "bbee9648",
+      "uk": "ELLA FITZGERALD"
+    },
+    {
+      "hash": "24c95636",
+      "uk": "FIREBOY DML"
+    },
+    {
+      "hash": "6eff562a",
+      "uk": "Disparate Youth"
+    },
+    {
+      "hash": "ef9b96ae",
+      "uk": "Фінальний акт"
+    },
+    {
+      "hash": "39bb56c1",
+      "uk": "Time Machine"
+    },
+    {
+      "hash": "b1e6d6d1",
+      "uk": "ROD STEWART"
+    },
+    {
+      "hash": "b73596ce",
+      "uk": "She Works Hard For The Money"
+    },
+    {
+      "hash": "766256f2",
+      "uk": "ZOEY DOLLAZ"
+    },
+    {
+      "hash": "a70856b2",
+      "uk": "IRON MAIDEN"
+    },
+    {
+      "hash": "c2d916f3",
+      "uk": "Breaking Point"
+    },
+    {
+      "hash": "da95d6b3",
+      "uk": "Lemonade"
+    },
+    {
+      "hash": "1ec116f7",
+      "uk": "BURNA BOY FT. SEYI VIBEZ"
+    },
+    {
+      "hash": "07ac16c0",
+      "uk": "A Milli"
+    },
+    {
+      "hash": "214516d5",
+      "uk": "Back On The Road"
+    },
+    {
+      "hash": "6ca8968a",
+      "uk": "ROCKMI"
+    },
+    {
+      "hash": "e53bd644",
+      "uk": "CARLITA & BAKAR"
+    },
+    {
+      "hash": "03ee1653",
+      "uk": "JT"
+    },
+    {
+      "hash": "308a96f1",
+      "uk": "KALI UCHIS & HELADO NEGRO"
+    },
+    {
+      "hash": "b4d096b9",
+      "uk": "DJ STEVIE J"
+    },
+    {
+      "hash": "238e173c",
+      "uk": "Solid"
+    },
+    {
+      "hash": "f9a8d711",
+      "uk": "OFFSET"
+    },
+    {
+      "hash": "a78ad718",
+      "uk": "FRENCH MONTANA FT. SWAE LEE"
+    },
+    {
+      "hash": "9ec3573f",
+      "uk": "Sober"
+    },
+    {
+      "hash": "4da21716",
+      "uk": "La Cartera"
+    },
+    {
+      "hash": "bbef5732",
+      "uk": "MONTELL JORDAN"
+    },
+    {
+      "hash": "614e570f",
+      "uk": "Whip.wav"
+    },
+    {
+      "hash": "3b32d757",
+      "uk": "ROBYN"
+    },
+    {
+      "hash": "4a17d73f",
+      "uk": "GEORGE MICHAEL"
+    },
+    {
+      "hash": "5b001747",
+      "uk": "ERIC CARMEN"
+    },
+    {
+      "hash": "4e385758",
+      "uk": "CHRIS ISAAK"
+    },
+    {
+      "hash": "ecd2172e",
+      "uk": "BIRDMAN FT. LIL WAYNE"
+    },
+    {
+      "hash": "cb76d703",
+      "uk": "NOTRE DAME"
+    },
+    {
+      "hash": "ccc05757",
+      "uk": "Nonstop"
+    },
+    {
+      "hash": "7167d740",
+      "uk": "KEVIN LYTTLE"
+    },
+    {
+      "hash": "139c9740",
+      "uk": "Earthquake"
+    },
+    {
+      "hash": "d2ae9780",
+      "uk": "RED 7"
+    },
+    {
+      "hash": "c06d978c",
+      "uk": "Seek & Destroy"
+    },
+    {
+      "hash": "c94bd7d0",
+      "uk": "Hai Capito O No?"
+    },
+    {
+      "hash": "119097a5",
+      "uk": "No Rain, No Flowers"
+    },
+    {
+      "hash": "a5b917c7",
+      "uk": "Forever More"
+    },
+    {
+      "hash": "70379789",
+      "uk": "Talkin' To Myself Again"
+    },
+    {
+      "hash": "15d197ef",
+      "uk": "KISS"
+    },
+    {
+      "hash": "d1af17d1",
+      "uk": "JUSTICE FT. DJO"
+    },
+    {
+      "hash": "91fe1874",
+      "uk": "SIMPLY RED"
+    },
+    {
+      "hash": "e71c1825",
+      "uk": "Love Song"
+    },
+    {
+      "hash": "21f6981b",
+      "uk": "In The Air Tonight"
+    },
+    {
+      "hash": "c0ad5814",
+      "uk": "BELOUIS SOME"
+    },
+    {
+      "hash": "dbf7d83b",
+      "uk": "MASTODON"
+    },
+    {
+      "hash": "2cef1838",
+      "uk": "I'm So Sorry"
+    },
+    {
+      "hash": "56b05877",
+      "uk": "TLC"
+    },
+    {
+      "hash": "d8109827",
+      "uk": "BABY BASH FT. T-PAIN"
+    },
+    {
+      "hash": "23ee1856",
+      "uk": "Lost"
+    },
+    {
+      "hash": "1c5c9808",
+      "uk": "ZARA LARSSON & PINKPANTHERESS"
+    },
+    {
+      "hash": "3c061872",
+      "uk": "RICK JAMES"
+    },
+    {
+      "hash": "e17d581a",
+      "uk": "2PAC FT. TRICK DADDY"
+    },
+    {
+      "hash": "b092582e",
+      "uk": "Stone Crazy"
+    },
+    {
+      "hash": "ec2a580b",
+      "uk": "CRAZY FOR YOU"
+    },
+    {
+      "hash": "f1a59804",
+      "uk": "CALLE 13"
+    },
+    {
+      "hash": "2940588f",
+      "uk": "ROODY ROODBOY"
+    },
+    {
+      "hash": "50a198e8",
+      "uk": "POISON"
+    },
+    {
+      "hash": "9b5d1895",
+      "uk": "Sometimes"
+    },
+    {
+      "hash": "64cbd8f6",
+      "uk": "ANTHRAX"
+    },
+    {
+      "hash": "6e5518c3",
+      "uk": "Jah Jah Dub The Conqueror"
+    },
+    {
+      "hash": "7a35d88b",
+      "uk": "CACHAO"
+    },
+    {
+      "hash": "4319d891",
+      "uk": "Blue Guitar"
+    },
+    {
+      "hash": "cbb9d8e1",
+      "uk": "ELTON JOHN"
+    },
+    {
+      "hash": "c91298d2",
+      "uk": "ROSALÍA"
+    },
+    {
+      "hash": "26f2d8d5",
+      "uk": "BADBADNOTGOOD & RANDY BRECKER"
+    },
+    {
+      "hash": "43ec996a",
+      "uk": "FLOATING POINTS"
+    },
+    {
+      "hash": "2f68d94a",
+      "uk": "PREFAB SPROUT"
+    },
+    {
+      "hash": "4979195d",
+      "uk": "SLAYER"
+    },
+    {
+      "hash": "3eaa193a",
+      "uk": "MAURICE RAVEL"
+    },
+    {
+      "hash": "4b1c593c",
+      "uk": "Father Figure"
+    },
+    {
+      "hash": "5179d952",
+      "uk": "MERLE HAGGARD"
+    },
+    {
+      "hash": "710ad918",
+      "uk": "BUDDY GUY"
+    },
+    {
+      "hash": "1088d93d",
+      "uk": "KEVIN GATES"
+    },
+    {
+      "hash": "75661968",
+      "uk": "CLOWN"
+    },
+    {
+      "hash": "c06e5950",
+      "uk": "All Again"
+    },
+    {
+      "hash": "dafd19d4",
+      "uk": "ZENGLEN"
+    },
+    {
+      "hash": "8250d9fd",
+      "uk": "R DYDY"
+    },
+    {
+      "hash": "2db819cd",
+      "uk": "Maktoub"
+    },
+    {
+      "hash": "8b4799a4",
+      "uk": "Runaway"
+    },
+    {
+      "hash": "fff2999c",
+      "uk": "GUSTAV MAHLER"
+    },
+    {
+      "hash": "29df59a3",
+      "uk": "BIG SHIP"
+    },
+    {
+      "hash": "70a599ed",
+      "uk": "SYLVIE VARTAN"
+    },
+    {
+      "hash": "272a99e0",
+      "uk": "ELLA LANGLEY"
+    },
+    {
+      "hash": "099759e2",
+      "uk": "YORUBA SINGERS"
+    },
+    {
+      "hash": "06bed9dd",
+      "uk": "Houdini"
+    },
+    {
+      "hash": "43269a37",
+      "uk": "EL OTRO LADO"
+    },
+    {
+      "hash": "fd7f9a4e",
+      "uk": "Inner Light"
+    },
+    {
+      "hash": "e5e29a53",
+      "uk": "Space Invaders"
+    },
+    {
+      "hash": "6fc79a7b",
+      "uk": "GENESIS"
+    },
+    {
+      "hash": "2963da77",
+      "uk": "BLACK SABBATH"
+    },
+    {
+      "hash": "98581a75",
+      "uk": "PETE \"EL CONDE\" RODRÍGUEZ"
+    },
+    {
+      "hash": "780a5a50",
+      "uk": "BOBBY BROWN"
+    },
+    {
+      "hash": "c9e69a72",
+      "uk": "FUSE ONE"
+    },
+    {
+      "hash": "01871a07",
+      "uk": "THE TING TINGS"
+    },
+    {
+      "hash": "f95e9a23",
+      "uk": "Me and my Chauffeur"
+    },
+    {
+      "hash": "c6955a68",
+      "uk": "MISSING PERSONS"
+    },
+    {
+      "hash": "db739aca",
+      "uk": "Fatal Incursion"
+    },
+    {
+      "hash": "98985aa9",
+      "uk": "What Love Is"
+    },
+    {
+      "hash": "5f0b9ae5",
+      "uk": "QUEEN YAHNA"
+    },
+    {
+      "hash": "f5129af0",
+      "uk": "Star Chasers"
+    },
+    {
+      "hash": "11829aff",
+      "uk": "Another Life"
+    },
+    {
+      "hash": "21a39ab2",
+      "uk": "MUSTARD FT. QUAVO & ROB49"
+    },
+    {
+      "hash": "2d731ac0",
+      "uk": "Symphony No. 3 in F Major, Op. 90: III. Poco allegretto (Goodbye Again)"
+    },
+    {
+      "hash": "63f99acd",
+      "uk": "MADONNA FT. NICKI MINAJ & M.I.A."
+    },
+    {
+      "hash": "4a601a86",
+      "uk": "HEART"
+    },
+    {
+      "hash": "f9bf9ae1",
+      "uk": "LITTLE WALTER FT. MEMPHIS MINNIE"
+    },
+    {
+      "hash": "44cd1ac9",
+      "uk": "Roll in Peace"
+    },
+    {
+      "hash": "f39f9ad4",
+      "uk": "Suzuki"
+    },
+    {
+      "hash": "185e1a96",
+      "uk": "Break My Stride"
+    },
+    {
+      "hash": "99b5daba",
+      "uk": "French Dip"
+    },
+    {
+      "hash": "641a5b19",
+      "uk": "Brasil da Capoeira"
+    },
+    {
+      "hash": "44bd9b08",
+      "uk": "DEL ORO"
+    },
+    {
+      "hash": "f50c5b07",
+      "uk": "Stranger"
+    },
+    {
+      "hash": "2c4e9b41",
+      "uk": "Blue Öyster Cult"
+    },
+    {
+      "hash": "b6059b7f",
+      "uk": "Love Don't Live Here Anymore"
+    },
+    {
+      "hash": "ecac1b46",
+      "uk": "THE BRECKER BROTHERS"
+    },
+    {
+      "hash": "a3ffdb57",
+      "uk": "DOECHII & SZA"
+    },
+    {
+      "hash": "bb01db5f",
+      "uk": "Fame Is A Gun"
+    },
+    {
+      "hash": "1b1f9b35",
+      "uk": "Prove It To You"
+    },
+    {
+      "hash": "c48f1b22",
+      "uk": "No Regrets"
+    },
+    {
+      "hash": "7de99b44",
+      "uk": "ALKISTIS PROTOPSALTI"
+    },
+    {
+      "hash": "e7679b10",
+      "uk": "THE FLIRTS"
+    },
+    {
+      "hash": "c0975b22",
+      "uk": "Polk Salad Annie"
+    },
+    {
+      "hash": "00bcdb7b",
+      "uk": "A Good Heart"
+    },
+    {
+      "hash": "fe415bb5",
+      "uk": "Бренда Строукс"
+    },
+    {
+      "hash": "cdd55bc6",
+      "uk": "CARIMI"
+    },
+    {
+      "hash": "f0d69bc9",
+      "uk": "Jump Into The Fire"
+    },
+    {
+      "hash": "0b8f1b95",
+      "uk": "Shakedown"
+    },
+    {
+      "hash": "c6265bf6",
+      "uk": "A Flock Of Seagulls"
+    },
+    {
+      "hash": "50179bcb",
+      "uk": "Head Over Heels"
+    },
+    {
+      "hash": "e35adb82",
+      "uk": "Mutual Death Warrant"
+    },
+    {
+      "hash": "eb891ba5",
+      "uk": "Sinfonietta, JW VI/18: V. Allegro"
+    },
+    {
+      "hash": "6d9d5bb2",
+      "uk": "GREGORY ISAACS"
+    },
+    {
+      "hash": "d0eb5bec",
+      "uk": "RETURN TO FOREVER"
+    },
+    {
+      "hash": "8a5d9bed",
+      "uk": "Rotation"
+    },
+    {
+      "hash": "64629b8b",
+      "uk": "Give Me All Your Luvin'"
+    },
+    {
+      "hash": "8ba51b88",
+      "uk": "ANOTR"
+    },
+    {
+      "hash": "f4289b86",
+      "uk": "Better Be Good To Me"
+    },
+    {
+      "hash": "fa321b99",
+      "uk": "PSYCHIC MIRRORS"
+    },
+    {
+      "hash": "74bcdbd3",
+      "uk": "Mr. Cool"
+    },
+    {
+      "hash": "4a409c79",
+      "uk": "Oe Batla Kae"
+    },
+    {
+      "hash": "21ca9c2e",
+      "uk": "TOP ADLERMAN"
+    },
+    {
+      "hash": "d507dc03",
+      "uk": "ATMOS BLAQ"
+    },
+    {
+      "hash": "a16fdc29",
+      "uk": "Lovin' Every Minute Of It"
+    },
+    {
+      "hash": "aabb9c6e",
+      "uk": "Freedom Overspill"
+    },
+    {
+      "hash": "c50c9c0a",
+      "uk": "JENNIFER LARA"
+    },
+    {
+      "hash": "43d49c24",
+      "uk": "MOSES YOOFEE TRIO"
+    },
+    {
+      "hash": "5199dc2b",
+      "uk": "PLACEBO"
+    },
+    {
+      "hash": "8a4c9c0f",
+      "uk": "HERB ALPERT"
+    },
+    {
+      "hash": "f9f21c47",
+      "uk": "LEVERT"
+    },
+    {
+      "hash": "83405c3a",
+      "uk": "DJ LAG & ROBOT BOII FT. KAMO MPHELA"
+    },
+    {
+      "hash": "b93cdc51",
+      "uk": "MATTHEW WILDER"
+    },
+    {
+      "hash": "e7a8dc49",
+      "uk": "YOUNG MIKO"
+    },
+    {
+      "hash": "6553dcd2",
+      "uk": "Free as the Wind"
+    },
+    {
+      "hash": "11591c96",
+      "uk": "THE CRUSADERS"
+    },
+    {
+      "hash": "5bb35cb4",
+      "uk": "Glad to Know You (Todd Terje Re-Edit)"
+    },
+    {
+      "hash": "e1d75cfb",
+      "uk": "Loverboy"
+    },
+    {
+      "hash": "ec689c8f",
+      "uk": "THE DOOBIE BROTHERS"
+    },
+    {
+      "hash": "2b9c1cf1",
+      "uk": "Too Much Time On My Hands"
+    },
+    {
+      "hash": "bc131c88",
+      "uk": "COI LERAY"
+    },
+    {
+      "hash": "82119c80",
+      "uk": "SERGEI PROKOFIEV"
+    },
+    {
+      "hash": "3bf45cf5",
+      "uk": "Bemba Colorá"
+    },
+    {
+      "hash": "3bb35c97",
+      "uk": "CELIA CRUZ"
+    },
+    {
+      "hash": "ee091c9f",
+      "uk": "After the Love Has Gone"
+    },
+    {
+      "hash": "3e371cb0",
+      "uk": "She Blew My Mind (69 Times)"
+    },
+    {
+      "hash": "3211dcb2",
+      "uk": "BRUCE HORNSBY AND THE RANGE"
+    },
+    {
+      "hash": "b1b39cf5",
+      "uk": "Bismuth"
+    },
+    {
+      "hash": "52fadcd2",
+      "uk": "BAND4BAND"
+    },
+    {
+      "hash": "c15f5cf6",
+      "uk": "TATE MCRAE"
+    },
+    {
+      "hash": "5a805d3b",
+      "uk": "CHAMPION, BAKEY & JAMAKABI"
+    },
+    {
+      "hash": "8f2d9d5e",
+      "uk": "KASSA OVERALL"
+    },
+    {
+      "hash": "63951d3f",
+      "uk": "LIONEL RICHIE"
+    },
+    {
+      "hash": "27319d5b",
+      "uk": "Fake"
+    },
+    {
+      "hash": "4ea11d24",
+      "uk": "RCKSTRLIVING"
+    },
+    {
+      "hash": "b8319d2e",
+      "uk": "Friends And Strangers"
+    },
+    {
+      "hash": "aca2dd2b",
+      "uk": "RUSS BALLARD"
+    },
+    {
+      "hash": "37d5dd60",
+      "uk": "ROXETTE"
+    },
+    {
+      "hash": "b8759d1a",
+      "uk": "ROMEO SANTOS & EL CHAVAL DE LA BACHATA"
+    },
+    {
+      "hash": "15421d19",
+      "uk": "KYLIE MINOGUE"
+    },
+    {
+      "hash": "b93a9d3c",
+      "uk": "Bumble Bee"
+    },
+    {
+      "hash": "f7ce1d37",
+      "uk": "Burning Jungle"
+    },
+    {
+      "hash": "a82b5d47",
+      "uk": "Ni Le Cabe"
+    },
+    {
+      "hash": "d3025da5",
+      "uk": "Abu Simbel"
+    },
+    {
+      "hash": "68feddf7",
+      "uk": "Thank You Deeply"
+    },
+    {
+      "hash": "4b685d91",
+      "uk": "STEVE WINWOOD"
+    },
+    {
+      "hash": "2c205da7",
+      "uk": "Just Like Paradise"
+    },
+    {
+      "hash": "4ece1d82",
+      "uk": "HXG FT. TANA & QUAVO"
+    },
+    {
+      "hash": "8a0a1dee",
+      "uk": "Raining Blood"
+    },
+    {
+      "hash": "b27bddf2",
+      "uk": "Over the Wall"
+    },
+    {
+      "hash": "2a0bddfa",
+      "uk": "WILLIE COLÓN & RUBÉN BLADES"
+    },
+    {
+      "hash": "9ad79df8",
+      "uk": "ROBYN, CA7RIEL & PACO AMOROSO"
+    },
+    {
+      "hash": "557b5df2",
+      "uk": "LANA DEL REY"
+    },
+    {
+      "hash": "935cdd8d",
+      "uk": "CENTRAL CEE FT. LIL BABY"
+    },
+    {
+      "hash": "110f5df9",
+      "uk": "JAMBACK"
+    },
+    {
+      "hash": "38485e07",
+      "uk": "Епізод №402 — Сім'я"
+    },
+    {
+      "hash": "a6fdde6c",
+      "uk": "ELEMENTS OF LIFE FT. RAHSAAN PATTERSON & CINDY MIZELLE"
+    },
+    {
+      "hash": "1bf7de7a",
+      "uk": "GILLES PETERSON'S HAVANA CULTURA BAND FT. DANAY & CARINA"
+    },
+    {
+      "hash": "26ffde43",
+      "uk": "EXODUS"
+    },
+    {
+      "hash": "04191e41",
+      "uk": "WITOLD LUTOSŁAWSKI"
+    },
+    {
+      "hash": "92a95e3e",
+      "uk": "COLOR ME BADD"
+    },
+    {
+      "hash": "10615e23",
+      "uk": "School Days"
+    },
+    {
+      "hash": "1448de4f",
+      "uk": "Crosswind"
+    },
+    {
+      "hash": "23e89e70",
+      "uk": "MANU DIBANGO"
+    },
+    {
+      "hash": "aca6de6b",
+      "uk": "ANOTR FT. EMILY WARREN"
+    },
+    {
+      "hash": "d008de49",
+      "uk": "LARRY LATENIGHT"
+    },
+    {
+      "hash": "79b91e6e",
+      "uk": "BIG MAMA THORNTON"
+    },
+    {
+      "hash": "23259ed0",
+      "uk": "Ville"
+    },
+    {
+      "hash": "25285e82",
+      "uk": "Japan Greatly"
+    },
+    {
+      "hash": "9b6e1e81",
+      "uk": "GARFIELD FLEMING"
+    },
+    {
+      "hash": "f24e5eba",
+      "uk": "Neutron Dance"
+    },
+    {
+      "hash": "f2415e84",
+      "uk": "THE POINTER SISTERS"
+    },
+    {
+      "hash": "79939ee8",
+      "uk": "Crime Pays"
+    },
+    {
+      "hash": "7af6de8a",
+      "uk": "REAL DIMEZ FT. SEXYY RED"
+    },
+    {
+      "hash": "ebb21ed2",
+      "uk": "SUSAN CADOGAN"
+    },
+    {
+      "hash": "1dcc5ea7",
+      "uk": "Rokkibaby"
+    },
+    {
+      "hash": "f204ded1",
+      "uk": "CARLY SIMON"
+    },
+    {
+      "hash": "d0681ef0",
+      "uk": "Sarama"
+    },
+    {
+      "hash": "aff4def6",
+      "uk": "Tomorrow"
+    },
+    {
+      "hash": "f5929eb6",
+      "uk": "FUERZA REGIDA"
+    },
+    {
+      "hash": "e0e75e99",
+      "uk": "THE CARS"
+    },
+    {
+      "hash": "00339f40",
+      "uk": "Епізод #048 — Останній рубіж"
+    },
+    {
+      "hash": "7eeb9f4c",
+      "uk": "ALAFIA"
+    },
+    {
+      "hash": "fe4ddf55",
+      "uk": "Flanm"
+    },
+    {
+      "hash": "723c1f70",
+      "uk": "Tonight, Tonight, Tonight"
+    },
+    {
+      "hash": "bd9b9f53",
+      "uk": "ATMOS BLAQ / 4HERO"
+    },
+    {
+      "hash": "cb771f42",
+      "uk": "FOOD COURTS"
+    },
+    {
+      "hash": "186fdf26",
+      "uk": "CLOUD ONE"
+    },
+    {
+      "hash": "ef945f06",
+      "uk": "Back Then"
+    },
+    {
+      "hash": "c3735f5e",
+      "uk": "ROSE GRAY"
+    },
+    {
+      "hash": "41d79f58",
+      "uk": "DR. HOOK"
+    },
+    {
+      "hash": "cdca9f07",
+      "uk": "That's It"
+    },
+    {
+      "hash": "cc4c1f3e",
+      "uk": "I Didn't Mean To Turn You On"
+    },
+    {
+      "hash": "d63a9f52",
+      "uk": "ZAYLEVELTEN"
+    },
+    {
+      "hash": "4038dfa7",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "a54b5ff0",
+      "uk": "Rotten To The Core"
+    },
+    {
+      "hash": "fbdd9f86",
+      "uk": "ADRIAN SHERWOOD"
+    },
+    {
+      "hash": "29801fe1",
+      "uk": "Besito De Coco"
+    },
+    {
+      "hash": "995adfa8",
+      "uk": "GORILLAZ FT. SHAUN RYDER & ROSES GABOR"
+    },
+    {
+      "hash": "324f9fea",
+      "uk": "GARBAGE"
+    },
+    {
+      "hash": "affadfb8",
+      "uk": "MIKE JONES"
+    },
+    {
+      "hash": "f2241fb2",
+      "uk": "Knuck If You Buck"
+    },
+    {
+      "hash": "44a7df85",
+      "uk": "Dimples"
+    },
+    {
+      "hash": "eded1ff3",
+      "uk": "GREGORY ABBOTT"
+    },
+    {
+      "hash": "f3ea1fde",
+      "uk": "Stupid Girl"
+    },
+    {
+      "hash": "14969fe3",
+      "uk": "Cashout"
+    },
+    {
+      "hash": "f2829fe8",
+      "uk": "JIMI JULES"
+    },
+    {
+      "hash": "76182052",
+      "uk": "Million Dollar Baby"
+    },
+    {
+      "hash": "0f46e00c",
+      "uk": "Ou Paka Gangster"
+    },
+    {
+      "hash": "15836051",
+      "uk": "Thank You Deeply"
+    },
+    {
+      "hash": "afafe016",
+      "uk": "Hot Together"
+    },
+    {
+      "hash": "afc0e034",
+      "uk": "THE POINTER SISTERS"
+    },
+    {
+      "hash": "8ecb606b",
+      "uk": "CREATION REBEL"
+    },
+    {
+      "hash": "566b6024",
+      "uk": "Emerge"
+    },
+    {
+      "hash": "f274a057",
+      "uk": "CRIME MOB FT. LIL SCRAPPY"
+    },
+    {
+      "hash": "8bb5a015",
+      "uk": "I Feel Love"
+    },
+    {
+      "hash": "9e7d604b",
+      "uk": "EPARAPO FT. DELE SOSIMI"
+    },
+    {
+      "hash": "c4a260e3",
+      "uk": "Tu Me Touches"
+    },
+    {
+      "hash": "7a7020ad",
+      "uk": "DARYL HALL & JOHN OATES"
+    },
+    {
+      "hash": "af4c20dd",
+      "uk": "ALIM QASIMOV & FARGANA QASIMOVA"
+    },
+    {
+      "hash": "33e920c3",
+      "uk": "I Adore Mi Amor"
+    },
+    {
+      "hash": "da1ea0af",
+      "uk": "Cyclone"
+    },
+    {
+      "hash": "2f33e0f3",
+      "uk": "In The Mood"
+    },
+    {
+      "hash": "e9dbe0f7",
+      "uk": "CeeSeeMee"
+    },
+    {
+      "hash": "b38960c1",
+      "uk": "Cheap Thrills"
+    },
+    {
+      "hash": "497fe092",
+      "uk": "Go Easy"
+    },
+    {
+      "hash": "052160c5",
+      "uk": "THE KENTUCKY HEADHUNTERS"
+    },
+    {
+      "hash": "80076134",
+      "uk": "Drunk Kings"
+    },
+    {
+      "hash": "4ceda149",
+      "uk": "Koul Non"
+    },
+    {
+      "hash": "734d6132",
+      "uk": "Cars And Girls"
+    },
+    {
+      "hash": "215d6101",
+      "uk": "Stro Kyat"
+    },
+    {
+      "hash": "56652151",
+      "uk": "THE BLACK KEYS"
+    },
+    {
+      "hash": "ba41a175",
+      "uk": "DARE"
+    },
+    {
+      "hash": "5e95615d",
+      "uk": "I Got What It Takes"
+    },
+    {
+      "hash": "b2a6e13a",
+      "uk": "Wadibusa"
+    },
+    {
+      "hash": "a971e158",
+      "uk": "PROSPA FT. RAHH"
+    },
+    {
+      "hash": "75786173",
+      "uk": "Rebirth of Slick (Cool Like Dat)"
+    },
+    {
+      "hash": "163d21c6",
+      "uk": "Qué es lo que Haré Para Amarte"
+    },
+    {
+      "hash": "5fea21b0",
+      "uk": "CHANGE"
+    },
+    {
+      "hash": "719fa1f4",
+      "uk": "Thunder Island"
+    },
+    {
+      "hash": "3639a1e3",
+      "uk": "TRAVIS SCOTT & SOFAYGO"
+    },
+    {
+      "hash": "8e1761e2",
+      "uk": "Someone To Give My Love To"
+    },
+    {
+      "hash": "7243e182",
+      "uk": "Fastlove, Pt. 1"
+    },
+    {
+      "hash": "2139e1cf",
+      "uk": "Bring It On Home"
+    },
+    {
+      "hash": "d479e196",
+      "uk": "Friend Do Remix"
+    },
+    {
+      "hash": "6de6a1fe",
+      "uk": "Lean On"
+    },
+    {
+      "hash": "f59e61f3",
+      "uk": "SOFAYGO"
+    },
+    {
+      "hash": "2c1761ca",
+      "uk": "Hotel Alphonso"
+    },
+    {
+      "hash": "b603a246",
+      "uk": "Take It On The Run"
+    },
+    {
+      "hash": "243ea22b",
+      "uk": "LIVING IN A BOX"
+    },
+    {
+      "hash": "f015222f",
+      "uk": "Rake It Up"
+    },
+    {
+      "hash": "68da6273",
+      "uk": "Bonded By Blood"
+    },
+    {
+      "hash": "41932260",
+      "uk": "JEREMIH"
+    },
+    {
+      "hash": "abaaa276",
+      "uk": "BRANDY"
+    },
+    {
+      "hash": "c145e223",
+      "uk": "HEAT"
+    },
+    {
+      "hash": "1b6da222",
+      "uk": "Gabriela"
+    },
+    {
+      "hash": "9f2b2217",
+      "uk": "USHER FT. PITBULL"
+    },
+    {
+      "hash": "00d76228",
+      "uk": "Mine O' Mine"
+    },
+    {
+      "hash": "e192226f",
+      "uk": "JERRY REED"
+    },
+    {
+      "hash": "47ffa208",
+      "uk": "DJ KOZE"
+    },
+    {
+      "hash": "10f12268",
+      "uk": "Last Thing You Need"
+    },
+    {
+      "hash": "6f5f62e5",
+      "uk": "GETO BOYS"
+    },
+    {
+      "hash": "9ffd62ff",
+      "uk": "CRISTINA CAMARGO"
+    },
+    {
+      "hash": "16116281",
+      "uk": "You Wreck Me"
+    },
+    {
+      "hash": "28ca6280",
+      "uk": "FRANKIE RUIZ"
+    },
+    {
+      "hash": "ad01a2fd",
+      "uk": "112"
+    },
+    {
+      "hash": "6d19e2de",
+      "uk": "Fleer Ultra"
+    },
+    {
+      "hash": "11e662bd",
+      "uk": "DAPHNI"
+    },
+    {
+      "hash": "4d1362fe",
+      "uk": "PAWSA FT. NATE DOGG"
+    },
+    {
+      "hash": "c160a283",
+      "uk": "JUSTICE & TAME IMPALA"
+    },
+    {
+      "hash": "13f5a293",
+      "uk": "Flower In A Hurricane"
+    },
+    {
+      "hash": "0a15e326",
+      "uk": "I Saw The Light"
+    },
+    {
+      "hash": "9757632d",
+      "uk": "Everybody Have Fun Tonight"
+    },
+    {
+      "hash": "e8cd2329",
+      "uk": "HUEY LEWIS & THE NEWS"
+    },
+    {
+      "hash": "9ccca34b",
+      "uk": "WILL TO POWER"
+    },
+    {
+      "hash": "b571631b",
+      "uk": "LORETTA LYNN"
+    },
+    {
+      "hash": "420f2371",
+      "uk": "SONNY BOY WILLIAMSON II"
+    },
+    {
+      "hash": "13ece34b",
+      "uk": "Fried (She a Vibe)"
+    },
+    {
+      "hash": "cb0aa342",
+      "uk": "STANLEY CLARKE, YUSSEF DAYES & ROBERT GLASPER"
+    },
+    {
+      "hash": "87e1a31f",
+      "uk": "THE CLASH"
+    },
+    {
+      "hash": "81a163cb",
+      "uk": "Затягнуло в дівочий вир"
+    },
+    {
+      "hash": "fef86394",
+      "uk": "Епізод #403 — The Real Dimez"
+    },
+    {
+      "hash": "24e5a3d6",
+      "uk": "FAMOUS SALLY & YB"
+    },
+    {
+      "hash": "d9efe3c5",
+      "uk": "Messiah, HWV 56: Pt. III: Aria. I know That my Redeemer liveth (Soprano)"
+    },
+    {
+      "hash": "b0b323bf",
+      "uk": "Say It Right"
+    },
+    {
+      "hash": "8be723bc",
+      "uk": "Mr. Groove"
+    },
+    {
+      "hash": "88e2a3d6",
+      "uk": "Rye Lane Shuffle"
+    },
+    {
+      "hash": "8f1be3ef",
+      "uk": "JOHNNY PAYCHECK"
+    },
+    {
+      "hash": "2921e38f",
+      "uk": "DAVID SANBORN"
+    },
+    {
+      "hash": "1882e3b3",
+      "uk": "Hard Out Here For A Pimp"
+    },
+    {
+      "hash": "e41e6383",
+      "uk": "Chimicalissimo"
+    },
+    {
+      "hash": "7b5ba3cb",
+      "uk": "MICHAEL BIBI & KETTAMA"
+    },
+    {
+      "hash": "bbfbe420",
+      "uk": "Епізод #405 — Wax"
+    },
+    {
+      "hash": "0fd72453",
+      "uk": "KAKALIKA"
+    },
+    {
+      "hash": "164de45b",
+      "uk": "Hungry Child"
+    },
+    {
+      "hash": "b525640b",
+      "uk": "CARDI B"
+    },
+    {
+      "hash": "c788240a",
+      "uk": "Driven To Tears"
+    },
+    {
+      "hash": "653c2419",
+      "uk": "Blow The House Down"
+    },
+    {
+      "hash": "8682e46f",
+      "uk": "One of Them Ones"
+    },
+    {
+      "hash": "24c8a408",
+      "uk": "Wassup Gway"
+    },
+    {
+      "hash": "53376414",
+      "uk": "Sinfonia concertante for Violin and Viola in E-Flat Major, K. 364: II. Andante"
+    },
+    {
+      "hash": "9a1a6433",
+      "uk": "GEORGE FRIDERIC HANDEL"
+    },
+    {
+      "hash": "2e87a47c",
+      "uk": "Hurt So Good"
+    },
+    {
+      "hash": "4b6ba46e",
+      "uk": "WAYNE WONDER"
+    },
+    {
+      "hash": "2cb8a440",
+      "uk": "Baby"
+    },
+    {
+      "hash": "1704a404",
+      "uk": "GWEN STEFANI FT. EVE"
+    },
+    {
+      "hash": "f588243a",
+      "uk": "Like A Pimp"
+    },
+    {
+      "hash": "f5e8e40d",
+      "uk": "Don't Come Home A-Drinkin' (With Lovin' On Your Mind)"
+    },
+    {
+      "hash": "a3d124d7",
+      "uk": "Ain't It Time"
+    },
+    {
+      "hash": "1fa764f9",
+      "uk": "CHAZ JANKEL"
+    },
+    {
+      "hash": "74aea4c0",
+      "uk": "We Don't Need Another Hero (Thunderdome)"
+    },
+    {
+      "hash": "083ce4e7",
+      "uk": "Kiss The Bride"
+    },
+    {
+      "hash": "f875a4fc",
+      "uk": "SkeeYee"
+    },
+    {
+      "hash": "6d8964ad",
+      "uk": "Ras Menilik Congo (Harp)"
+    },
+    {
+      "hash": "c854a4ba",
+      "uk": "No Hay Cama Pa' Tanta Gente"
+    },
+    {
+      "hash": "a364e483",
+      "uk": "You're Makin' Me High"
+    },
+    {
+      "hash": "638d64d1",
+      "uk": "TONI BRAXTON"
+    },
+    {
+      "hash": "2be8e491",
+      "uk": "Buy U A Drank (Shawty Snappin')"
+    },
+    {
+      "hash": "020764d6",
+      "uk": "The Flame"
+    },
+    {
+      "hash": "8ea7e4cb",
+      "uk": "KAROL G & MARIAH ANGELIQ"
+    },
+    {
+      "hash": "6f2424a2",
+      "uk": "Black Pepper"
+    },
+    {
+      "hash": "eb2e6465",
+      "uk": "DJ MORUTI"
+    },
+    {
+      "hash": "8821e491",
+      "uk": "Isaka (6am)"
+    },
+    {
+      "hash": "82bfe473",
+      "uk": "Joha"
+    },
+    {
+      "hash": "877ce575",
+      "uk": "NAÏKA"
+    },
+    {
+      "hash": "7858253f",
+      "uk": "SOULJA BOY FT. FRENCH MONTANA"
+    },
+    {
+      "hash": "c87f6547",
+      "uk": "CIZA, THUKUTHELA & JAZZWRLD"
+    },
+    {
+      "hash": "0494a55f",
+      "uk": "CA7RIEL & PACO AMOROSO"
+    },
+    {
+      "hash": "173c6554",
+      "uk": "DUMMY"
+    },
+    {
+      "hash": "3deda4cc",
+      "uk": "SKREAM & JACKMASTER"
+    },
+    {
+      "hash": "d38a2469",
+      "uk": "RAMPA"
+    },
+    {
+      "hash": "2816655f",
+      "uk": "Body Rock FM"
+    },
+    {
+      "hash": "085024df",
+      "uk": "PAWSA"
+    },
+    {
+      "hash": "79ef2545",
+      "uk": "SLOW JAMZ"
+    },
+    {
+      "hash": "bc75a41e",
+      "uk": "ROSSI. & DEMI"
+    },
+    {
+      "hash": "ce082551",
+      "uk": "CHRIS STASSY"
+    },
+    {
+      "hash": "d77b242d",
+      "uk": "Love Is Alive"
+    },
+    {
+      "hash": "6974a47a",
+      "uk": "Fast Emotion"
+    },
+    {
+      "hash": "65f72543",
+      "uk": "Lemon"
+    },
+    {
+      "hash": "31d06446",
+      "uk": "MORGAN WALLEN"
+    },
+    {
+      "hash": "a88b25df",
+      "uk": "PLUTO & YKNIECE"
+    },
+    {
+      "hash": "acba6585",
+      "uk": "JEAN SIBELIUS"
+    },
+    {
+      "hash": "a1cce5d9",
+      "uk": "Tell Me"
+    },
+    {
+      "hash": "b29e659e",
+      "uk": "Valdez In The Country"
+    },
+    {
+      "hash": "5115a5b2",
+      "uk": "Voices"
+    },
+    {
+      "hash": "0e23a58f",
+      "uk": "We On This Ride"
+    },
+    {
+      "hash": "73536421",
+      "uk": "Macacoa 2000"
+    },
+    {
+      "hash": "0f00a59c",
+      "uk": "The Unforgettable Fire"
+    },
+    {
+      "hash": "ecb225b1",
+      "uk": "Passion"
+    },
+    {
+      "hash": "b3b1e574",
+      "uk": "EoO"
+    },
+    {
+      "hash": "5572e46e",
+      "uk": "There is Only Us"
+    },
+    {
+      "hash": "4b0da426",
+      "uk": "THE THOMPSON TWINS"
+    },
+    {
+      "hash": "8be6a5a4",
+      "uk": "Shattered Dreams"
+    },
+    {
+      "hash": "dbf82590",
+      "uk": "CHLOE MORIONDO"
+    },
+    {
+      "hash": "b6ff64aa",
+      "uk": "People Watching"
+    },
+    {
+      "hash": "16efa495",
+      "uk": "SAM FENDER"
+    },
+    {
+      "hash": "73272636",
+      "uk": "THE DOOBIE BROTHERS"
+    },
+    {
+      "hash": "2ef4e67c",
+      "uk": "DEF LEPPARD"
+    },
+    {
+      "hash": "576f663e",
+      "uk": "Dior"
+    },
+    {
+      "hash": "5c75261b",
+      "uk": "Territory"
+    },
+    {
+      "hash": "3968261e",
+      "uk": "DMITRI SHOSTAKOVICH"
+    },
+    {
+      "hash": "1345665d",
+      "uk": "JOHANNES BRAHMS"
+    },
+    {
+      "hash": "32de6618",
+      "uk": "DONNY HATHAWAY"
+    },
+    {
+      "hash": "d82f2656",
+      "uk": "Rich Girl"
+    },
+    {
+      "hash": "d0632622",
+      "uk": "Alone"
+    },
+    {
+      "hash": "4f4e6614",
+      "uk": "Love Bites"
+    },
+    {
+      "hash": "fa782672",
+      "uk": "TRICK DADDY"
+    },
+    {
+      "hash": "54d7e640",
+      "uk": "Holidae In"
+    },
+    {
+      "hash": "8e81a634",
+      "uk": "MEL MCDANIEL"
+    },
+    {
+      "hash": "63f1e644",
+      "uk": "Trouble In Mind"
+    },
+    {
+      "hash": "8d5ee679",
+      "uk": "T' Materiaal"
+    },
+    {
+      "hash": "b361667e",
+      "uk": "LANA DEL REY"
+    },
+    {
+      "hash": "207ca6a3",
+      "uk": "Кримінальні парочки"
+    },
+    {
+      "hash": "d8eea6d2",
+      "uk": "Sin City"
+    },
+    {
+      "hash": "ccb326be",
+      "uk": "BILLY IDOL"
+    },
+    {
+      "hash": "e936e6ea",
+      "uk": "PANTERA"
+    },
+    {
+      "hash": "681ae6e4",
+      "uk": "METALLICA"
+    },
+    {
+      "hash": "634e66f2",
+      "uk": "Blood And Thunder"
+    },
+    {
+      "hash": "aa6766bc",
+      "uk": "I Am In Love"
+    },
+    {
+      "hash": "e6b4e6c9",
+      "uk": "SILK"
+    },
+    {
+      "hash": "4575e6f5",
+      "uk": "X-PRESS 2 FT. DAVID BYRNE"
+    },
+    {
+      "hash": "a29a66b6",
+      "uk": "MUDDY WATERS"
+    },
+    {
+      "hash": "87f46686",
+      "uk": "Goro City"
+    },
+    {
+      "hash": "1d8066ce",
+      "uk": "Floral"
+    },
+    {
+      "hash": "5910e6d9",
+      "uk": "Suave Mix (Blass Remix)"
+    },
+    {
+      "hash": "dc8a6680",
+      "uk": "OFF MY CHEST"
+    },
+    {
+      "hash": "3da82639",
+      "uk": "EXILE"
+    },
+    {
+      "hash": "2297271c",
+      "uk": "Катастрофа"
+    },
+    {
+      "hash": "ceeae735",
+      "uk": "JELLYBEAN FT. ELISA FIORILLO"
+    },
+    {
+      "hash": "66382760",
+      "uk": "Don't Tell Me"
+    },
+    {
+      "hash": "a629a736",
+      "uk": "BLANCMANGE"
+    },
+    {
+      "hash": "2fa56767",
+      "uk": "Unforgettable"
+    },
+    {
+      "hash": "6a086717",
+      "uk": "Hey Mr. D.J."
+    },
+    {
+      "hash": "8f02a73a",
+      "uk": "Louisiana Saturday Night"
+    },
+    {
+      "hash": "f4a0a70b",
+      "uk": "DRAKE"
+    },
+    {
+      "hash": "d4e3a720",
+      "uk": "The Church (DJ Lag & Palms Trax Remix)"
+    },
+    {
+      "hash": "6a08e707",
+      "uk": "PLAYBOI CARTI"
+    },
+    {
+      "hash": "17e0270b",
+      "uk": "BOSSMAN DLOW"
+    },
+    {
+      "hash": "f8ce2761",
+      "uk": "Largate"
+    },
+    {
+      "hash": "e6a12763",
+      "uk": "OUTKAST"
+    },
+    {
+      "hash": "19b3e7d0",
+      "uk": "WANG CHUNG"
+    },
+    {
+      "hash": "df7067bf",
+      "uk": "DEPECHE MODE"
+    },
+    {
+      "hash": "88696785",
+      "uk": "Imagination"
+    },
+    {
+      "hash": "155427fd",
+      "uk": "Skylarking"
+    },
+    {
+      "hash": "64e1e7d6",
+      "uk": "JOE ARROYO Y LA VERDAD"
+    },
+    {
+      "hash": "7ad367cf",
+      "uk": "Ride Wit U"
+    },
+    {
+      "hash": "a9e327ba",
+      "uk": "Back To New Orleans"
+    },
+    {
+      "hash": "9e5fe7eb",
+      "uk": "Deep N Sexy"
+    },
+    {
+      "hash": "8ddfe7b7",
+      "uk": "DON MELODY CLUB"
+    },
+    {
+      "hash": "3856e7e2",
+      "uk": "Sweet Like Candy"
+    },
+    {
+      "hash": "f4d2e7d1",
+      "uk": "BAD BUNNY"
+    },
+    {
+      "hash": "3ec1e861",
+      "uk": "REAL DIMEZ"
+    },
+    {
+      "hash": "ff67a842",
+      "uk": "ZIMMER90"
+    },
+    {
+      "hash": "4c1be829",
+      "uk": "ALAN CAVÉ"
+    },
+    {
+      "hash": "0d48e850",
+      "uk": "WYCLEF JEAN FT. MS. LAURYN HILL, CELIA CRUZ & JENI FUJITA"
+    },
+    {
+      "hash": "08666846",
+      "uk": "T-VICE"
+    },
+    {
+      "hash": "ec816872",
+      "uk": "MY LOVE YOUR LOVE"
+    },
+    {
+      "hash": "1968e81c",
+      "uk": "VAN HALEN"
+    },
+    {
+      "hash": "ac502816",
+      "uk": "Wishing (If I Had A Photograph Of You)"
+    },
+    {
+      "hash": "6a466858",
+      "uk": "STING"
+    },
+    {
+      "hash": "86372857",
+      "uk": "La valse, M. 72"
+    },
+    {
+      "hash": "3495e832",
+      "uk": "NTOMBI NDABA"
+    },
+    {
+      "hash": "ab7a680c",
+      "uk": "BOB MOSES"
+    },
+    {
+      "hash": "abe1e861",
+      "uk": "KODAK BLACK FT. XXXTENTACION"
+    },
+    {
+      "hash": "49f76835",
+      "uk": "ICEWEAR VEZZO"
+    },
+    {
+      "hash": "90ec6809",
+      "uk": "MAJOR LAZER & DJ SNAKE FT. MØ"
+    },
+    {
+      "hash": "defa280c",
+      "uk": "Good Ones"
+    },
+    {
+      "hash": "aa4fa8c6",
+      "uk": "BLACK DADA"
+    },
+    {
+      "hash": "0e2e28bd",
+      "uk": "SRIRAJAH SOUND SYSTEM FT. MOLAM INTENG KEAWBUALA"
+    },
+    {
+      "hash": "7fe3e8b0",
+      "uk": "Things Can Only Get Better"
+    },
+    {
+      "hash": "f508a8dc",
+      "uk": "Symphony No. 7 in A Major, Op. 92: II. Allegretto"
+    },
+    {
+      "hash": "80ab68dc",
+      "uk": "WILFRIDO VARGAS"
+    },
+    {
+      "hash": "1941e8e3",
+      "uk": "Gloria"
+    },
+    {
+      "hash": "b85ea884",
+      "uk": "D'ANGELO"
+    },
+    {
+      "hash": "eba828b1",
+      "uk": "Birdland"
+    },
+    {
+      "hash": "d49e68df",
+      "uk": "BOB JAMES & DAVID SANBORN"
+    },
+    {
+      "hash": "810468d6",
+      "uk": "CARLY RAE JEPSEN"
+    },
+    {
+      "hash": "9587a8f0",
+      "uk": "La Pari"
+    },
+    {
+      "hash": "180c68c6",
+      "uk": "BELLY GANG KUSHINGTON FT. YKNIECE"
+    },
+    {
+      "hash": "b83228a1",
+      "uk": "2 Phones"
+    },
+    {
+      "hash": "736ce89e",
+      "uk": "Unwritten"
+    },
+    {
+      "hash": "2a866942",
+      "uk": "IZCO FT. REEK0 & S.I"
+    },
+    {
+      "hash": "54d4695c",
+      "uk": "SICKO MODE"
+    },
+    {
+      "hash": "859ba955",
+      "uk": "FLA Flow"
+    },
+    {
+      "hash": "6487e966",
+      "uk": "JOSÉ LUIS RODRÍGUEZ"
+    },
+    {
+      "hash": "4e9e290f",
+      "uk": "EUGE GROOVE"
+    },
+    {
+      "hash": "baf42971",
+      "uk": "Gold Dust Woman"
+    },
+    {
+      "hash": "a9eb690b",
+      "uk": "PAWSA & FAST EDDIE"
+    },
+    {
+      "hash": "147ce94a",
+      "uk": "Just Like Heaven"
+    },
+    {
+      "hash": "1465e928",
+      "uk": "THE CURE"
+    },
+    {
+      "hash": "4daba961",
+      "uk": "Malvada"
+    },
+    {
+      "hash": "678da953",
+      "uk": "FEARGAL SHARKEY"
+    },
+    {
+      "hash": "435929c0",
+      "uk": "Moral Tem Hora (Ray Mang Edit)"
+    },
+    {
+      "hash": "9902e9aa",
+      "uk": "The Wild One, Forever"
+    },
+    {
+      "hash": "5921a9ec",
+      "uk": "Nothin' But A Good Time"
+    },
+    {
+      "hash": "a4db29b5",
+      "uk": "LAID BACK"
+    },
+    {
+      "hash": "551369de",
+      "uk": "TRAVIS SCOTT"
+    },
+    {
+      "hash": "fb50a9c6",
+      "uk": "FE!N"
+    },
+    {
+      "hash": "847669a5",
+      "uk": "Too Close"
+    },
+    {
+      "hash": "dc9f6995",
+      "uk": "DAVE GRUSIN"
+    },
+    {
+      "hash": "5802e995",
+      "uk": "RENATO COHEN"
+    },
+    {
+      "hash": "5a24e996",
+      "uk": "310BABII, BLUEFACE & TYGA FT. OHGEESY & BLUEBUCKSCLAN"
+    },
+    {
+      "hash": "a7bf29ac",
+      "uk": "Player's Ball"
+    },
+    {
+      "hash": "fb72e9be",
+      "uk": "Guap Up"
+    },
+    {
+      "hash": "397e2a72",
+      "uk": "Жонглювання собачим лайном"
+    },
+    {
+      "hash": "3051aa45",
+      "uk": "KODAK BLACK"
+    },
+    {
+      "hash": "ad426a2f",
+      "uk": "Rhythm Of Love"
+    },
+    {
+      "hash": "61be6a2a",
+      "uk": "Think Twice (4hero Remix)"
+    },
+    {
+      "hash": "23482a7d",
+      "uk": "Descarga Cubana"
+    },
+    {
+      "hash": "1613aa72",
+      "uk": "ANITA BAKER"
+    },
+    {
+      "hash": "6557aa09",
+      "uk": "Midnight Sun (Girls Trip)"
+    },
+    {
+      "hash": "bf456a6f",
+      "uk": "Crush"
+    },
+    {
+      "hash": "31322a1c",
+      "uk": "PRYDA"
+    },
+    {
+      "hash": "5c282a31",
+      "uk": "Tennessee Flat Top Box"
+    },
+    {
+      "hash": "782cea2e",
+      "uk": "JUSTICE FT. THE WEEKND"
+    },
+    {
+      "hash": "12e9aafe",
+      "uk": "Haiti"
+    },
+    {
+      "hash": "0211eae2",
+      "uk": "Pax"
+    },
+    {
+      "hash": "bf14aaed",
+      "uk": "State Of Independence"
+    },
+    {
+      "hash": "49066aaf",
+      "uk": "7.62 God"
+    },
+    {
+      "hash": "bbf0eaea",
+      "uk": "Catch Up Witcha Kind"
+    },
+    {
+      "hash": "8925aaa4",
+      "uk": "Piano Concerto No. 2 in G Minor, Op. 16: IV. Finale (Allegro tempestoso)"
+    },
+    {
+      "hash": "5bb96ac0",
+      "uk": "Symphony No. 5 in D Minor, Op. 47: IV. Allegro non troppo"
+    },
+    {
+      "hash": "8fcf2a90",
+      "uk": "Caught You In A Lie"
+    },
+    {
+      "hash": "d12feae1",
+      "uk": "The Captain Of Her Heart"
+    },
+    {
+      "hash": "2e636ad6",
+      "uk": "Milandu Bhe"
+    },
+    {
+      "hash": "0b56aaf7",
+      "uk": "Simulation (Mano Le Tough Remix)"
+    },
+    {
+      "hash": "fa0feacb",
+      "uk": "CENTRAL CEE"
+    },
+    {
+      "hash": "a0f32aad",
+      "uk": "THE THE"
+    },
+    {
+      "hash": "316b6aee",
+      "uk": "JAN HAMMER GROUP"
+    },
+    {
+      "hash": "953bab08",
+      "uk": "HEALTH"
+    },
+    {
+      "hash": "bd16eb43",
+      "uk": "That's All Right"
+    },
+    {
+      "hash": "01f7ab62",
+      "uk": "Fantastic Man"
+    },
+    {
+      "hash": "2792ab43",
+      "uk": "A Country Boy Can Survive"
+    },
+    {
+      "hash": "9b6a2bca",
+      "uk": "SEX BILLS BASS THRILLS"
+    },
+    {
+      "hash": "cf8aab93",
+      "uk": "Si Phan Don Lovers Rock"
+    },
+    {
+      "hash": "5bcbebac",
+      "uk": "Find Your Way Back"
+    },
+    {
+      "hash": "2c68ebfd",
+      "uk": "HANSEL Y RAUL"
+    },
+    {
+      "hash": "399d2bd9",
+      "uk": "Danse Ta Vie"
+    },
+    {
+      "hash": "fcd0ebd0",
+      "uk": "JOE FT. G-UNIT"
+    },
+    {
+      "hash": "0c90eb80",
+      "uk": "EARL HOOKER"
+    },
+    {
+      "hash": "8fa4abfa",
+      "uk": "Vision Of Love"
+    },
+    {
+      "hash": "3b182ba3",
+      "uk": "Waymore's Blues"
+    },
+    {
+      "hash": "baa72ba3",
+      "uk": "Stop The World And Let Me Off"
+    },
+    {
+      "hash": "aac3eba4",
+      "uk": "OMAH LAY"
+    },
+    {
+      "hash": "fbc06bc7",
+      "uk": "Gass"
+    },
+    {
+      "hash": "f898eba3",
+      "uk": "Bulletproof"
+    },
+    {
+      "hash": "85206c69",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "c561ac7f",
+      "uk": "Never Come Back"
+    },
+    {
+      "hash": "db982c75",
+      "uk": "LUIS ANTONIO DÍAZ Y SU SOL BANDA"
+    },
+    {
+      "hash": "ac2eec69",
+      "uk": "Between Two Worlds"
+    },
+    {
+      "hash": "7508ac7e",
+      "uk": "JOHN PARR"
+    },
+    {
+      "hash": "ac1fec06",
+      "uk": "If You Love Somebody Set Them Free"
+    },
+    {
+      "hash": "45c72c2f",
+      "uk": "Coming Back To Life"
+    },
+    {
+      "hash": "89e9ec79",
+      "uk": "POOH SHIESTY"
+    },
+    {
+      "hash": "0d18ec49",
+      "uk": "Fuck These Hoes"
+    },
+    {
+      "hash": "469dac18",
+      "uk": "Where The Party At"
+    },
+    {
+      "hash": "9630ec55",
+      "uk": "Da Baddest Bitch"
+    },
+    {
+      "hash": "328cac01",
+      "uk": "MICHAEL BIBI & KINAHAU FT. AUDIO BULLYS"
+    },
+    {
+      "hash": "82732c2a",
+      "uk": "Freewheel Burning"
+    },
+    {
+      "hash": "0e4dacc7",
+      "uk": "Безпечна пастка"
+    },
+    {
+      "hash": "2558aca3",
+      "uk": "Фінальний акт"
+    },
+    {
+      "hash": "1b196cbe",
+      "uk": "GERRY RAFFERTY"
+    },
+    {
+      "hash": "39226cc4",
+      "uk": "AEROSMITH"
+    },
+    {
+      "hash": "2f68acd2",
+      "uk": "La Hija De Lola"
+    },
+    {
+      "hash": "63952c83",
+      "uk": "ADDISON RAE"
+    },
+    {
+      "hash": "aca9ecac",
+      "uk": "Otra Noche en Miami"
+    },
+    {
+      "hash": "02c8acc0",
+      "uk": "WILLIAM ONYEABOR"
+    },
+    {
+      "hash": "8d5a2c9c",
+      "uk": "XTC"
+    },
+    {
+      "hash": "df22acb2",
+      "uk": "STEVIE NICKS"
+    },
+    {
+      "hash": "f8782d3f",
+      "uk": "MIDNIGHT STAR"
+    },
+    {
+      "hash": "12ccad26",
+      "uk": "JAMIROQUAI"
+    },
+    {
+      "hash": "bca9ad67",
+      "uk": "TOTO"
+    },
+    {
+      "hash": "b4c82d1b",
+      "uk": "It Keeps You Runnin'"
+    },
+    {
+      "hash": "1514ad44",
+      "uk": "BON JOVI"
+    },
+    {
+      "hash": "ffe56d3b",
+      "uk": "KENNY LOGGINS"
+    },
+    {
+      "hash": "123aad45",
+      "uk": "IKYFL"
+    },
+    {
+      "hash": "337d6d4e",
+      "uk": "Master Of Puppets"
+    },
+    {
+      "hash": "f123ed65",
+      "uk": "Kumbia Dark"
+    },
+    {
+      "hash": "2653ed46",
+      "uk": "KOKOROKO"
+    },
+    {
+      "hash": "e097ed09",
+      "uk": "Strict Machine"
+    },
+    {
+      "hash": "6ba92d7f",
+      "uk": "HOT TO GO!"
+    },
+    {
+      "hash": "99442d4d",
+      "uk": "Coming Around Again"
+    },
+    {
+      "hash": "ef596d4a",
+      "uk": "How Long"
+    },
+    {
+      "hash": "507aed10",
+      "uk": "Big Mama"
+    },
+    {
+      "hash": "424f2d13",
+      "uk": "Pepas"
+    },
+    {
+      "hash": "6d8c6df9",
+      "uk": "FEJAO & SAMTHEMAN"
+    },
+    {
+      "hash": "a1c1adc6",
+      "uk": "Pullin' Me Back"
+    },
+    {
+      "hash": "e19d2d94",
+      "uk": "CHINGY FT. TYRESE"
+    },
+    {
+      "hash": "369fadd7",
+      "uk": "EARTH, WIND & FIRE"
+    },
+    {
+      "hash": "a0e26d97",
+      "uk": "GOLDFRAPP"
+    },
+    {
+      "hash": "a1f3ad9d",
+      "uk": "Baby I Love Your Way / Freebird"
+    },
+    {
+      "hash": "86102de5",
+      "uk": "GUCCI MANE"
+    },
+    {
+      "hash": "395cedfc",
+      "uk": "UNCLE WAFFLES FT. ROYAL MUSIQ, OHP SAGE & PCEE"
+    },
+    {
+      "hash": "35ebeda9",
+      "uk": "NATASHA BEDINGFIELD"
+    },
+    {
+      "hash": "1291eda2",
+      "uk": "Adventure of a Lifetime"
+    },
+    {
+      "hash": "d1562da5",
+      "uk": "Blowin' Smoke"
+    },
+    {
+      "hash": "dfc62dfd",
+      "uk": "Wild Heart"
+    },
+    {
+      "hash": "bf086d6e",
+      "uk": "Valerie"
+    },
+    {
+      "hash": "e8772d51",
+      "uk": "HANK WILLIAMS JR."
+    },
+    {
+      "hash": "afcaae29",
+      "uk": "La Familia"
+    },
+    {
+      "hash": "f208ee27",
+      "uk": "MOSES IDEKA & PHIL"
+    },
+    {
+      "hash": "3a45ae1f",
+      "uk": "SEXYY RED"
+    },
+    {
+      "hash": "e824ee76",
+      "uk": "DENZEL CURRY FT. 454"
+    },
+    {
+      "hash": "c90aae6e",
+      "uk": "Creep"
+    },
+    {
+      "hash": "a3062e69",
+      "uk": "Blow My Mind (CA7RIEL & Paco Amoroso Version)"
+    },
+    {
+      "hash": "9f2e2e32",
+      "uk": "2 CHAINZ FT. DRAKE"
+    },
+    {
+      "hash": "3af06e6b",
+      "uk": "The Way It Is"
+    },
+    {
+      "hash": "f9176e44",
+      "uk": "Freek-A-Leek"
+    },
+    {
+      "hash": "aae26e04",
+      "uk": "Lost Without You"
+    },
+    {
+      "hash": "4f14ee43",
+      "uk": "JUNIOR KIMBROUGH"
+    },
+    {
+      "hash": "015bae7d",
+      "uk": "Canalla"
+    },
+    {
+      "hash": "68be6e9e",
+      "uk": "!!! FT. MEAH PACE"
+    },
+    {
+      "hash": "da58ee98",
+      "uk": "Lawyers, Guns And Money"
+    },
+    {
+      "hash": "8ebceea4",
+      "uk": "Miami Sound Machine"
+    },
+    {
+      "hash": "93b62ebf",
+      "uk": "E=MC2"
+    },
+    {
+      "hash": "d9396efe",
+      "uk": "THE AGGROVATORS, LINVAL THOMPSON, BUNNY LEE & PRINCE FATTY"
+    },
+    {
+      "hash": "985e6e9e",
+      "uk": "Lola"
+    },
+    {
+      "hash": "f722ee8a",
+      "uk": "SCRITTI POLITTI"
+    },
+    {
+      "hash": "a6472ef8",
+      "uk": "Stranger In My House"
+    },
+    {
+      "hash": "9869aee4",
+      "uk": "OUMOU SANGARÉ"
+    },
+    {
+      "hash": "8d172ed2",
+      "uk": "My Computer"
+    },
+    {
+      "hash": "f2eaaeb6",
+      "uk": "When the Lights Go Out"
+    },
+    {
+      "hash": "cb4d6e93",
+      "uk": "Type Shit"
+    },
+    {
+      "hash": "7cc36ebf",
+      "uk": "THE JUDDS"
+    },
+    {
+      "hash": "a2bb2e90",
+      "uk": "GUCCI MANE"
+    },
+    {
+      "hash": "70e0aef4",
+      "uk": "Words"
+    },
+    {
+      "hash": "c5be2e82",
+      "uk": "Good Lies"
+    },
+    {
+      "hash": "702a6f1b",
+      "uk": "Безпечна пастка"
+    },
+    {
+      "hash": "0673ef22",
+      "uk": "Убивця з Боган-Біч"
+    },
+    {
+      "hash": "3da56f58",
+      "uk": "STEPHEN STILLS"
+    },
+    {
+      "hash": "7ed12f38",
+      "uk": "FLEETWOOD MAC"
+    },
+    {
+      "hash": "06bbef49",
+      "uk": "ERASURE"
+    },
+    {
+      "hash": "2e9c2f57",
+      "uk": "REAL DIMEZ"
+    },
+    {
+      "hash": "eb4eef41",
+      "uk": "Panorama"
+    },
+    {
+      "hash": "2c85af2d",
+      "uk": "CHAPPELL ROAN"
+    },
+    {
+      "hash": "6718af06",
+      "uk": "Lunch"
+    },
+    {
+      "hash": "5b9a6f12",
+      "uk": "Big Pimpin'"
+    },
+    {
+      "hash": "9dff2f44",
+      "uk": "Smokestack Lightnin'"
+    },
+    {
+      "hash": "5b4fef0f",
+      "uk": "SG LEWIS & DJ SEINFELD"
+    },
+    {
+      "hash": "5c426f10",
+      "uk": "FOUR TET"
+    },
+    {
+      "hash": "a6f5af1b",
+      "uk": "SLIM HARPO"
+    },
+    {
+      "hash": "7f0baf7a",
+      "uk": "Sin Dormir"
+    },
+    {
+      "hash": "bd152f7d",
+      "uk": "LAIBACH"
+    },
+    {
+      "hash": "14b82fa3",
+      "uk": "Tranble"
+    },
+    {
+      "hash": "d3556ff3",
+      "uk": "Ain't It Time"
+    },
+    {
+      "hash": "13902fb7",
+      "uk": "Pour Some Sugar On Me"
+    },
+    {
+      "hash": "17712fc1",
+      "uk": "Cookin"
+    },
+    {
+      "hash": "12e7afdc",
+      "uk": "SEXYY RED & TAY KEITH"
+    },
+    {
+      "hash": "24a42fef",
+      "uk": "WILLY CHIRINO"
+    },
+    {
+      "hash": "08e2afcd",
+      "uk": "Rebelión (No Le Pegue a la Negra)"
+    },
+    {
+      "hash": "48696ff4",
+      "uk": "MARIAH CAREY FT. JERMAINE DUPRI"
+    },
+    {
+      "hash": "0f90efcd",
+      "uk": "Just Wanna Rock"
+    },
+    {
+      "hash": "913f6ff8",
+      "uk": "Dum, Dumb, and Dumber"
+    },
+    {
+      "hash": "2ea4afcc",
+      "uk": "LIL BABY & MONEYBAGG YO"
+    },
+    {
+      "hash": "0b5faf97",
+      "uk": "Super Gremlin"
+    },
+    {
+      "hash": "9451aff5",
+      "uk": "Home Now"
+    },
+    {
+      "hash": "53bd6ff0",
+      "uk": "COLDPLAY"
+    },
+    {
+      "hash": "8d48eeb3",
+      "uk": "MARIAH CAREY"
+    },
+    {
+      "hash": "d2acf03c",
+      "uk": "Fresh From Head To Toe"
+    },
+    {
+      "hash": "dd56f025",
+      "uk": "MYSTERY TIIME"
+    },
+    {
+      "hash": "6aa6b011",
+      "uk": "PROPAGANDA"
+    },
+    {
+      "hash": "95efb026",
+      "uk": "T-Shirt"
+    },
+    {
+      "hash": "bc64f04d",
+      "uk": "Twisted"
+    },
+    {
+      "hash": "e84e3057",
+      "uk": "TOVE LO & SG LEWIS"
+    },
+    {
+      "hash": "7a9df007",
+      "uk": "Hustlin'"
+    },
+    {
+      "hash": "fa23f061",
+      "uk": "PETEY PABLO"
+    },
+    {
+      "hash": "e61af06a",
+      "uk": "KOKO TAYLOR"
+    },
+    {
+      "hash": "9de3303e",
+      "uk": "NEMZZZ FT. TRAVIS SCOTT"
+    },
+    {
+      "hash": "5d2d7017",
+      "uk": "NOKIA"
+    },
+    {
+      "hash": "94833054",
+      "uk": "ALINE UMBER & KROL FT. TILLMANN OSTENDARP"
+    },
+    {
+      "hash": "392a305a",
+      "uk": "Addicted"
+    },
+    {
+      "hash": "65ef30ee",
+      "uk": "Шоу Річарда Бастіона"
+    },
+    {
+      "hash": "f79070ec",
+      "uk": "Bring Me Down"
+    },
+    {
+      "hash": "6df9f0be",
+      "uk": "PINKPANTHERESS"
+    },
+    {
+      "hash": "faa8f080",
+      "uk": "Wakin Up Flex"
+    },
+    {
+      "hash": "f1a2b0b3",
+      "uk": "Mangetout (The Dare Remix)"
+    },
+    {
+      "hash": "7e6ab0bd",
+      "uk": "Jefferson Starship"
+    },
+    {
+      "hash": "7bf130a6",
+      "uk": "Eddie Money"
+    },
+    {
+      "hash": "1d9bf086",
+      "uk": "Panama"
+    },
+    {
+      "hash": "b37a708a",
+      "uk": "SLAYER"
+    },
+    {
+      "hash": "004530ec",
+      "uk": "T-PAIN FT. MIKE JONES"
+    },
+    {
+      "hash": "e87f70d3",
+      "uk": "LIL JON & THE EAST SIDE BOYZ FT. LIL SCRAPPY"
+    },
+    {
+      "hash": "3fc3b13c",
+      "uk": "The Romantics"
+    },
+    {
+      "hash": "10b6f150",
+      "uk": "Living On A Thin Line"
+    },
+    {
+      "hash": "5b84f111",
+      "uk": "Mo Bamba"
+    },
+    {
+      "hash": "dd123121",
+      "uk": "CAMELPHAT & ELDERBROOK"
+    },
+    {
+      "hash": "a6d9711b",
+      "uk": "Seen It All"
+    },
+    {
+      "hash": "8a75b11f",
+      "uk": "DUMBAI"
+    },
+    {
+      "hash": "7bd7b157",
+      "uk": "Up"
+    },
+    {
+      "hash": "96f4f139",
+      "uk": "PHUONG THANH"
+    },
+    {
+      "hash": "084871b4",
+      "uk": "Епізод #406 — Stevie J"
+    },
+    {
+      "hash": "d01331e6",
+      "uk": "DON TOLIVER"
+    },
+    {
+      "hash": "396671d5",
+      "uk": "REBIRTH OF SLICK (COOL LIKE DAT)"
+    },
+    {
+      "hash": "fdfe31e6",
+      "uk": "Bargain"
+    },
+    {
+      "hash": "33b671b1",
+      "uk": "Bryan Ferry"
+    },
+    {
+      "hash": "0730b194",
+      "uk": "ROLF BERGSTRÖM & PYHIMYKSET"
+    },
+    {
+      "hash": "08eb31c5",
+      "uk": "FADOUL"
+    },
+    {
+      "hash": "afdbb198",
+      "uk": "LCD SOUNDSYSTEM"
+    },
+    {
+      "hash": "81f1f197",
+      "uk": "Listen To Your Heart"
+    },
+    {
+      "hash": "1850b1d5",
+      "uk": "Dey Know"
+    },
+    {
+      "hash": "3646b24a",
+      "uk": "STYX"
+    },
+    {
+      "hash": "c322f253",
+      "uk": "Bridge To Your Heart"
+    },
+    {
+      "hash": "7d89b266",
+      "uk": "POP SMOKE"
+    },
+    {
+      "hash": "e111f27b",
+      "uk": "Looking For A New Love"
+    },
+    {
+      "hash": "3ad0324b",
+      "uk": "KELE"
+    },
+    {
+      "hash": "89b232c5",
+      "uk": "ELDERBROOK & BOB MOSES"
+    },
+    {
+      "hash": "6940f2db",
+      "uk": "All U Writers"
+    },
+    {
+      "hash": "e962b2df",
+      "uk": "Bakerman"
+    },
+    {
+      "hash": "d2f772d8",
+      "uk": "BILLY OCEAN"
+    },
+    {
+      "hash": "f170b2ea",
+      "uk": "ASHFORD & SIMPSON"
+    },
+    {
+      "hash": "b70b32b2",
+      "uk": "LEOŠ JANÁČEK"
+    },
+    {
+      "hash": "df3e72eb",
+      "uk": "AZYMUTH"
+    },
+    {
+      "hash": "f30072b8",
+      "uk": "MARIAH CAREY"
+    },
+    {
+      "hash": "96e232e6",
+      "uk": "BRISCO"
+    },
+    {
+      "hash": "5f9072e5",
+      "uk": "Side 2 Side"
+    },
+    {
+      "hash": "c8183284",
+      "uk": "HUGH MASEKELA"
+    },
+    {
+      "hash": "d92f32d2",
+      "uk": "Keep On Dancing"
+    },
+    {
+      "hash": "99daf2e3",
+      "uk": "CANDY"
+    },
+    {
+      "hash": "ce5f7325",
+      "uk": "6:45"
+    },
+    {
+      "hash": "788cb37a",
+      "uk": "Naughty Naughty"
+    },
+    {
+      "hash": "87d2b36c",
+      "uk": "CULTURE CLUB"
+    },
+    {
+      "hash": "d377332b",
+      "uk": "Symphony Of Destruction"
+    },
+    {
+      "hash": "9c02f347",
+      "uk": "BRAZIL"
+    },
+    {
+      "hash": "5b7ef341",
+      "uk": "STANLEY CLARKE & GEORGE DUKE"
+    },
+    {
+      "hash": "1b2d730c",
+      "uk": "FUTURE"
+    },
+    {
+      "hash": "c4bf739a",
+      "uk": "Трахнути, одружитися, вбити"
+    },
+    {
+      "hash": "24dfb381",
+      "uk": "Politik"
+    },
+    {
+      "hash": "d459f39a",
+      "uk": "Billy Blue"
+    },
+    {
+      "hash": "72a3f390",
+      "uk": "SLoPE VIP"
+    },
+    {
+      "hash": "1eb3f3ff",
+      "uk": "Right Down The Line"
+    },
+    {
+      "hash": "03bc7381",
+      "uk": "WAX"
+    },
+    {
+      "hash": "c59cb3a8",
+      "uk": "DONNA SUMMER"
+    },
+    {
+      "hash": "307b73e6",
+      "uk": "In The End"
+    },
+    {
+      "hash": "4f8d33f1",
+      "uk": "POWER TRIP"
+    },
+    {
+      "hash": "4517f3bc",
+      "uk": "Que Viva Changó"
+    },
+    {
+      "hash": "689ff3f5",
+      "uk": "BLOWFLY"
+    },
+    {
+      "hash": "5ad2338a",
+      "uk": "MJ NEBREDA"
+    },
+    {
+      "hash": "ced0f381",
+      "uk": "JOHN LEE HOOKER"
+    },
+    {
+      "hash": "1c2fb3e3",
+      "uk": "ALBERT COLLINS"
+    },
+    {
+      "hash": "8c39b3bb",
+      "uk": "ARGOMAN"
+    },
+    {
+      "hash": "def57395",
+      "uk": "DRAKE"
+    },
+    {
+      "hash": "014cf432",
+      "uk": "BURNA BOY"
+    },
+    {
+      "hash": "c53a340e",
+      "uk": "GENER8ION & YUNG LEAN"
+    },
+    {
+      "hash": "240e3467",
+      "uk": "I'm a Monster"
+    },
+    {
+      "hash": "81603452",
+      "uk": "Big Love"
+    },
+    {
+      "hash": "b9c07435",
+      "uk": "BILLY SQUIER"
+    },
+    {
+      "hash": "5aaa747c",
+      "uk": "Thieves Like Us"
+    },
+    {
+      "hash": "c6ecf42d",
+      "uk": "INFORMATION SOCIETY"
+    },
+    {
+      "hash": "7d9a343b",
+      "uk": "ABC"
+    },
+    {
+      "hash": "29e87424",
+      "uk": "Pavo Real"
+    },
+    {
+      "hash": "2abd7468",
+      "uk": "JAGGED EDGE FT. NELLY"
+    },
+    {
+      "hash": "3cebb43b",
+      "uk": "AKON FT. STYLES P"
+    },
+    {
+      "hash": "60c97423",
+      "uk": "Scrunch"
+    },
+    {
+      "hash": "24f7347d",
+      "uk": "Cool Kids"
+    },
+    {
+      "hash": "7efcf478",
+      "uk": "Angel Of The Morning"
+    },
+    {
+      "hash": "6f08f427",
+      "uk": "YUNG JOC FT. NITTI"
+    },
+    {
+      "hash": "ad1bf470",
+      "uk": "Chorrito Pa Las Animas"
+    },
+    {
+      "hash": "a85c74df",
+      "uk": "Do It"
+    },
+    {
+      "hash": "b869f4f5",
+      "uk": "Damn It Feels Good to Be a Gangsta"
+    },
+    {
+      "hash": "7ea174ff",
+      "uk": "KEITH SWEAT"
+    },
+    {
+      "hash": "0c5d74c9",
+      "uk": "Lazy"
+    },
+    {
+      "hash": "e6c5f4db",
+      "uk": "I Need a Freak"
+    },
+    {
+      "hash": "5b0574d3",
+      "uk": "YOUNG BUCK"
+    },
+    {
+      "hash": "fdb8349e",
+      "uk": "DAVID BANNER FT. LIL' FLIP"
+    },
+    {
+      "hash": "2614745b",
+      "uk": "Disco Hi-Life"
+    },
+    {
+      "hash": "9f04f480",
+      "uk": "Baby (Tony Romera Remix)"
+    },
+    {
+      "hash": "f28534ab",
+      "uk": "Don't Break My Heart"
+    },
+    {
+      "hash": "4f443459",
+      "uk": "JIMI JULES & BLACK COFFEE"
+    },
+    {
+      "hash": "334873a7",
+      "uk": "PIONAL"
+    },
+    {
+      "hash": "fd15f3d5",
+      "uk": "SIA"
+    },
+    {
+      "hash": "35de7420",
+      "uk": "CHLOÉ CAILLET & MYD"
+    },
+    {
+      "hash": "72afb455",
+      "uk": "TOVE LO"
+    },
+    {
+      "hash": "5ad774d1",
+      "uk": "MANDY MOORE"
+    },
+    {
+      "hash": "4d08f51a",
+      "uk": "Only One"
+    },
+    {
+      "hash": "29d4754f",
+      "uk": "CARIBOU"
+    },
+    {
+      "hash": "5b54f502",
+      "uk": "ALEWYA"
+    },
+    {
+      "hash": "d2d43523",
+      "uk": "NO ME BUSQUES"
+    },
+    {
+      "hash": "7a0bb550",
+      "uk": "LINDSEY BUCKINGHAM"
+    },
+    {
+      "hash": "adaf7517",
+      "uk": "Symphony No. 6 in A Minor \"Tragic\": I. Allegro energico, ma non troppo. Heftig, aber markig"
+    },
+    {
+      "hash": "319df57b",
+      "uk": "Feels Good"
+    },
+    {
+      "hash": "1d5ab519",
+      "uk": "B.B. KING"
+    },
+    {
+      "hash": "8b1e352b",
+      "uk": "I Wanna Be Your Slave"
+    },
+    {
+      "hash": "a188357f",
+      "uk": "Spinning Around"
+    },
+    {
+      "hash": "0e897399",
+      "uk": "Walk Softly On This Heart Of Mine"
+    },
+    {
+      "hash": "938234d7",
+      "uk": "JOHNNY HATES JAZZ"
+    },
+    {
+      "hash": "cfdef42e",
+      "uk": "Someday"
+    },
+    {
+      "hash": "fda0f4e2",
+      "uk": "XPANSIONS"
+    },
+    {
+      "hash": "0621b5d0",
+      "uk": "STORM I"
+    },
+    {
+      "hash": "176335d9",
+      "uk": "KING POSSE"
+    },
+    {
+      "hash": "ba51b596",
+      "uk": "ZZ TOP"
+    },
+    {
+      "hash": "fd9835bc",
+      "uk": "Sopa de Caracol"
+    },
+    {
+      "hash": "92a735d1",
+      "uk": "Nobel"
+    },
+    {
+      "hash": "31387587",
+      "uk": "Against All Odds (Take A Look At Me Now)"
+    },
+    {
+      "hash": "e72cf59d",
+      "uk": "EGYPTIAN LOVER"
+    },
+    {
+      "hash": "8b5b3589",
+      "uk": "MÅNESKIN"
+    },
+    {
+      "hash": "b5b5b582",
+      "uk": "You Can Have Her"
+    },
+    {
+      "hash": "a9a375ef",
+      "uk": "Accuse"
+    },
+    {
+      "hash": "3badf5c7",
+      "uk": "Sandunguea"
+    },
+    {
+      "hash": "b6877628",
+      "uk": "Безпечна пастка"
+    },
+    {
+      "hash": "a4aa3661",
+      "uk": "Бухі королі"
+    },
+    {
+      "hash": "8d1df629",
+      "uk": "CLOUD ONE"
+    },
+    {
+      "hash": "88a6361d",
+      "uk": "MICHAEL MCDONALD"
+    },
+    {
+      "hash": "9f467672",
+      "uk": "GERRY RAFFERTY"
+    },
+    {
+      "hash": "9710b630",
+      "uk": "Alive and Kicking"
+    },
+    {
+      "hash": "d102b61a",
+      "uk": "EL GRAN COMBO DE PUERTO RICO"
+    },
+    {
+      "hash": "9b39f64e",
+      "uk": "TOM BROWNE"
+    },
+    {
+      "hash": "f71c3679",
+      "uk": "Mystery"
+    },
+    {
+      "hash": "720eb603",
+      "uk": "North American Scum"
+    },
+    {
+      "hash": "c202b615",
+      "uk": "DRAKE FT. MAJID JORDAN"
+    },
+    {
+      "hash": "a6ad3677",
+      "uk": "JENNIE"
+    },
+    {
+      "hash": "e894f67d",
+      "uk": "Where Dem Dollas At"
+    },
+    {
+      "hash": "9fc17654",
+      "uk": "KEY GLOCK"
+    },
+    {
+      "hash": "e6843634",
+      "uk": "ATL JACOB, BIG BOSS VETTE & RUSHDEE"
+    },
+    {
+      "hash": "bda9765f",
+      "uk": "You Move Me"
+    },
+    {
+      "hash": "02a9f6f0",
+      "uk": "Bigger"
+    },
+    {
+      "hash": "b64076b3",
+      "uk": "Kiss And Tell"
+    },
+    {
+      "hash": "1dadb6dc",
+      "uk": "TEARS FOR FEARS"
+    },
+    {
+      "hash": "f46536d8",
+      "uk": "CHARLIE PALMIERI"
+    },
+    {
+      "hash": "2f5176e9",
+      "uk": "BARRY WHITE"
+    },
+    {
+      "hash": "f1d976bb",
+      "uk": "ZHANÉ"
+    },
+    {
+      "hash": "1e6636e8",
+      "uk": "Girls"
+    },
+    {
+      "hash": "4c2bb6d5",
+      "uk": "GORILLA ZOE FT. GUCCI MANE & OJ DA JUICEMAN"
+    },
+    {
+      "hash": "2e57f6be",
+      "uk": "FEID"
+    },
+    {
+      "hash": "e7be76d3",
+      "uk": "JUDAS PRIEST"
+    },
+    {
+      "hash": "74277655",
+      "uk": "Love On Your Side"
+    },
+    {
+      "hash": "ce30f659",
+      "uk": "TONY JOE WHITE"
+    },
+    {
+      "hash": "3d68f6b1",
+      "uk": "JUSTICE"
+    },
+    {
+      "hash": "20be369c",
+      "uk": "PROSPA & HALSEY"
+    },
+    {
+      "hash": "a459777f",
+      "uk": "Gye Wani"
+    },
+    {
+      "hash": "455f7701",
+      "uk": "ATL JACOB"
+    },
+    {
+      "hash": "43abb76a",
+      "uk": "Bad Love"
+    },
+    {
+      "hash": "c33bf709",
+      "uk": "You Might Think"
+    },
+    {
+      "hash": "bf373708",
+      "uk": "White Horse"
+    },
+    {
+      "hash": "1093773c",
+      "uk": "Name And Number"
+    },
+    {
+      "hash": "be4ab763",
+      "uk": "REAL BOSTON RICHEY"
+    },
+    {
+      "hash": "a4efb70f",
+      "uk": "SEPULTURA"
+    },
+    {
+      "hash": "0a94375b",
+      "uk": "DIO"
+    },
+    {
+      "hash": "3e58b719",
+      "uk": "Locked Up"
+    },
+    {
+      "hash": "c7e7f708",
+      "uk": "Run Away With Me"
+    },
+    {
+      "hash": "5ea4f725",
+      "uk": "CHICAGO"
+    },
+    {
+      "hash": "0c743763",
+      "uk": "Helluvalife"
+    },
+    {
+      "hash": "9a7bf725",
+      "uk": "FREDDIE KING"
+    },
+    {
+      "hash": "bf6a373a",
+      "uk": "Simple Times"
+    },
+    {
+      "hash": "aa30770d",
+      "uk": "ALASKA"
+    },
+    {
+      "hash": "089df7d7",
+      "uk": "Випуск №404 — DWNPLY"
+    },
+    {
+      "hash": "2ba4f7f3",
+      "uk": "ALINE UMBER & MAXIME DB FT. ANDRÉ BAUM"
+    },
+    {
+      "hash": "551e379a",
+      "uk": "Flesh For Fantasy"
+    },
+    {
+      "hash": "0ab3379d",
+      "uk": "We Rock"
+    },
+    {
+      "hash": "82e3b785",
+      "uk": "Mi Tierra"
+    },
+    {
+      "hash": "3646778d",
+      "uk": "Kumbia Queers"
+    },
+    {
+      "hash": "1a287782",
+      "uk": "Time Limit"
+    },
+    {
+      "hash": "3ff2b7c1",
+      "uk": "Betcha Don't Know"
+    },
+    {
+      "hash": "f7db37fb",
+      "uk": "MILES DAVIS"
+    },
+    {
+      "hash": "295bf7c5",
+      "uk": "MARCUS MILLER"
+    },
+    {
+      "hash": "80bb77e9",
+      "uk": "JUICE NEWTON"
+    },
+    {
+      "hash": "c26237b5",
+      "uk": "WAYLON JENNINGS & WILLIE NELSON"
+    },
+    {
+      "hash": "b3f5b799",
+      "uk": "JIMI JULES"
+    },
+    {
+      "hash": "941277ea",
+      "uk": "FUTURE & YOUNG THUG"
+    },
+    {
+      "hash": "66f0f7c6",
+      "uk": "PROSPA & MURDA BEATZ"
+    },
+    {
+      "hash": "bd3977e8",
+      "uk": "RAUW ALEJANDRO"
+    },
+    {
+      "hash": "953df830",
+      "uk": "Guantanamera"
+    },
+    {
+      "hash": "fd75b842",
+      "uk": "KLEEER"
+    },
+    {
+      "hash": "26d6f820",
+      "uk": "Lion"
+    },
+    {
+      "hash": "6b1a782a",
+      "uk": "Money For Nothing"
+    },
+    {
+      "hash": "c8567835",
+      "uk": "Abusadora"
+    },
+    {
+      "hash": "38a4f82d",
+      "uk": "JODECI"
+    },
+    {
+      "hash": "592b3875",
+      "uk": "GROVER WASHINGTON, JR."
+    },
+    {
+      "hash": "d616f82a",
+      "uk": "Be Her"
+    },
+    {
+      "hash": "02aeb82c",
+      "uk": "AXEL RULAY FT. FARRUKO & EL ALFA"
+    },
+    {
+      "hash": "1ef9b877",
+      "uk": "Chains And Things"
+    },
+    {
+      "hash": "9da6b85c",
+      "uk": "Emotional Rescue"
+    },
+    {
+      "hash": "dda6384e",
+      "uk": "THE ROLLING STONES"
+    },
+    {
+      "hash": "772477df",
+      "uk": "JOE ARMON-JONES"
+    },
+    {
+      "hash": "2a2d777b",
+      "uk": "OVERMONO"
+    },
+    {
+      "hash": "a3fab7fa",
+      "uk": "JISOO"
+    },
+    {
+      "hash": "e203b882",
+      "uk": "Money's Too Tight (To Mention)"
+    },
+    {
+      "hash": "89dfb8d7",
+      "uk": "SYSTEM OF A DOWN"
+    },
+    {
+      "hash": "50a138ac",
+      "uk": "FRANZ LISZT"
+    },
+    {
+      "hash": "e45978de",
+      "uk": "CLAUDE DEBUSSY"
+    },
+    {
+      "hash": "de52b891",
+      "uk": "ORQUESTA HARLOW & LARRY HARLOW FT. JUNIOR GONZALEZ"
+    },
+    {
+      "hash": "f2de78e9",
+      "uk": "Kuku-Cha Ku-Cha"
+    },
+    {
+      "hash": "2b2eb8bd",
+      "uk": "RONNIE MILSAP"
+    },
+    {
+      "hash": "9d5cf881",
+      "uk": "What's Happenin!"
+    },
+    {
+      "hash": "aad7f8c4",
+      "uk": "JEEZY FT. JAŸ-Z"
+    },
+    {
+      "hash": "7066f8e3",
+      "uk": "ANUEL AA & HAZE"
+    },
+    {
+      "hash": "384e78c7",
+      "uk": "Is There Any Way (You'd Stay Forever)"
+    },
+    {
+      "hash": "de93789d",
+      "uk": "FUTURE & METRO BOOMIN"
+    },
+    {
+      "hash": "24ae3975",
+      "uk": "No Discrimination"
+    },
+    {
+      "hash": "01fbb92d",
+      "uk": "The Damage You've Done"
+    },
+    {
+      "hash": "43a77914",
+      "uk": "Take The Money And Run"
+    },
+    {
+      "hash": "2cf9b97c",
+      "uk": "Land Of Confusion"
+    },
+    {
+      "hash": "52c0f922",
+      "uk": "ECHO & THE BUNNYMEN"
+    },
+    {
+      "hash": "b1c63915",
+      "uk": "FUTURE"
+    },
+    {
+      "hash": "ef6cf969",
+      "uk": "Erlkönig, Op. 1, D. 328"
+    },
+    {
+      "hash": "d9e9f953",
+      "uk": "KEN BOOTHE"
+    },
+    {
+      "hash": "981eb900",
+      "uk": "WIM DAMRI"
+    },
+    {
+      "hash": "fd6f7934",
+      "uk": "Push It"
+    },
+    {
+      "hash": "fd7e7956",
+      "uk": "RICK ROSS"
+    },
+    {
+      "hash": "cfe8f918",
+      "uk": "Giza"
+    },
+    {
+      "hash": "341ef92b",
+      "uk": "Nothing But You (DJ Tennis Remix)"
+    },
+    {
+      "hash": "717b3978",
+      "uk": "GLORILLA"
+    },
+    {
+      "hash": "e2fef918",
+      "uk": "BOSSMAN DLOW"
+    },
+    {
+      "hash": "48b63982",
+      "uk": "Playa Rosa"
+    },
+    {
+      "hash": "7d3739d2",
+      "uk": "D'ANGELO"
+    },
+    {
+      "hash": "361079bd",
+      "uk": "Moral Tem Hora (Ray Mang Edit)"
+    },
+    {
+      "hash": "c134b9dc",
+      "uk": "Jack & Diane"
+    },
+    {
+      "hash": "0250b9d3",
+      "uk": "TOM PETTY AND THE HEARTBREAKERS"
+    },
+    {
+      "hash": "fb99b9cc",
+      "uk": "Shooting Shark"
+    },
+    {
+      "hash": "da79b999",
+      "uk": "A BOOGIE WIT DA HOODIE FT. ELKAN"
+    },
+    {
+      "hash": "e8577992",
+      "uk": "Hammerhead"
+    },
+    {
+      "hash": "9de6f986",
+      "uk": "WOLFGANG AMADEUS MOZART"
+    },
+    {
+      "hash": "63b679da",
+      "uk": "Hold On, We're Going Home"
+    },
+    {
+      "hash": "4a7979d9",
+      "uk": "OVERMONO & KINDORA"
+    },
+    {
+      "hash": "b243f990",
+      "uk": "Still Ballin' (Nitty Remix)"
+    },
+    {
+      "hash": "19e639b9",
+      "uk": "Skrilla"
+    },
+    {
+      "hash": "0245b993",
+      "uk": "WAYLON JENNINGS"
+    },
+    {
+      "hash": "bcd9f9b1",
+      "uk": "Choppa Style"
+    },
+    {
+      "hash": "5390f903",
+      "uk": "ZARA LARSSON"
+    },
+    {
+      "hash": "15a57a31",
+      "uk": "DJAKOUT #1"
+    },
+    {
+      "hash": "a928ba4a",
+      "uk": "Handcuffs"
+    },
+    {
+      "hash": "18faba54",
+      "uk": "If There Are Health Food Stores, Then What Is Everything Else?"
+    },
+    {
+      "hash": "548c7a50",
+      "uk": "Dr. Beat"
+    },
+    {
+      "hash": "ec5a7a6b",
+      "uk": "Lucretia My Reflection"
+    },
+    {
+      "hash": "c013fa3d",
+      "uk": "THE MOTELS"
+    },
+    {
+      "hash": "b467ba53",
+      "uk": "I Want A New Drug"
+    },
+    {
+      "hash": "3078fa78",
+      "uk": "TOOL"
+    },
+    {
+      "hash": "1bb5fa4a",
+      "uk": "Frontline Dub"
+    },
+    {
+      "hash": "fae9fa54",
+      "uk": "MARY J. BLIGE"
+    },
+    {
+      "hash": "ec32fa68",
+      "uk": "GROOVE THEORY"
+    },
+    {
+      "hash": "0d04fa2a",
+      "uk": "GARY WRIGHT"
+    },
+    {
+      "hash": "bae33a5c",
+      "uk": "CAJMERE FT. DAJAE"
+    },
+    {
+      "hash": "2fe5b91d",
+      "uk": "U2"
+    },
+    {
+      "hash": "1ca1f947",
+      "uk": "MGMT"
+    },
+    {
+      "hash": "e77e3910",
+      "uk": "CHARLI XCX"
+    },
+    {
+      "hash": "5d25bae1",
+      "uk": "Nightmare"
+    },
+    {
+      "hash": "0bc77ad6",
+      "uk": "KITTY CA$H, THUNDERCAT & JAMES FAUNTLEROY"
+    },
+    {
+      "hash": "3d3b3a88",
+      "uk": "Are You Ready"
+    },
+    {
+      "hash": "c19fbabe",
+      "uk": "John Mellencamp"
+    },
+    {
+      "hash": "2a063aaf",
+      "uk": "Soy Guajiro"
+    },
+    {
+      "hash": "18c5fa84",
+      "uk": "Dance With Me"
+    },
+    {
+      "hash": "c4b2bac3",
+      "uk": "GWEN STEFANI"
+    },
+    {
+      "hash": "2f27bae5",
+      "uk": "DAFT PUNK"
+    },
+    {
+      "hash": "ed923acf",
+      "uk": "When You're Hot, You're Hot"
+    },
+    {
+      "hash": "e4e93adb",
+      "uk": "JIMMY ROGERS"
+    },
+    {
+      "hash": "6c3cfa8b",
+      "uk": "Run No More (A Vuo Mo)"
+    },
+    {
+      "hash": "9e087af3",
+      "uk": "Ye Ye"
+    },
+    {
+      "hash": "4bc63ad2",
+      "uk": "From London To Lagos (Bayaka Remix)"
+    },
+    {
+      "hash": "c2baba3c",
+      "uk": "1901"
+    },
+    {
+      "hash": "e2d3bb06",
+      "uk": "TRAVIS SCOTT"
+    },
+    {
+      "hash": "cd073b5e",
+      "uk": "Assanssan"
+    },
+    {
+      "hash": "bcfc3b3c",
+      "uk": "BARIKAD CREW"
+    },
+    {
+      "hash": "d8a6fb14",
+      "uk": "MICHAËL BRUN FT. J BALVIN, SAINT JHN, CHARLY BLACK & J PERRY"
+    },
+    {
+      "hash": "d8aefb12",
+      "uk": "QUEEN YAHNA"
+    },
+    {
+      "hash": "19bcbb02",
+      "uk": "Smile"
+    },
+    {
+      "hash": "51f93b53",
+      "uk": "Dogs On The Run"
+    },
+    {
+      "hash": "8931fb50",
+      "uk": "HOWARD JONES"
+    },
+    {
+      "hash": "93e07b70",
+      "uk": "Lips Like Sugar"
+    },
+    {
+      "hash": "74dd7b5d",
+      "uk": "Freak On A Leash"
+    },
+    {
+      "hash": "97bcbb3b",
+      "uk": "MEGADETH"
+    },
+    {
+      "hash": "11fb3b09",
+      "uk": "Les préludes, S. 97"
+    },
+    {
+      "hash": "5a6dfb7d",
+      "uk": "Under Me Sleng Teng Version"
+    },
+    {
+      "hash": "e0a93b7b",
+      "uk": "TSHA FT. ROSE GRAY"
+    },
+    {
+      "hash": "ad463b7c",
+      "uk": "Show Me Love"
+    },
+    {
+      "hash": "90187b5f",
+      "uk": "FOSTER THE PEOPLE"
+    },
+    {
+      "hash": "b7527bd0",
+      "uk": "Fanga"
+    },
+    {
+      "hash": "b0003bed",
+      "uk": "Atmosphere Strut"
+    },
+    {
+      "hash": "c1da3ba9",
+      "uk": "Get It Right Next Time"
+    },
+    {
+      "hash": "03d4bb81",
+      "uk": "Urgent"
+    },
+    {
+      "hash": "fa937b93",
+      "uk": "Payback"
+    },
+    {
+      "hash": "81f83bb4",
+      "uk": "Lady"
+    },
+    {
+      "hash": "eb45fb96",
+      "uk": "Power"
+    },
+    {
+      "hash": "2f513b34",
+      "uk": "Around The World"
+    },
+    {
+      "hash": "3d23fbfb",
+      "uk": "Fool (If You Think It's Over)"
+    },
+    {
+      "hash": "1cb3bb7b",
+      "uk": "Rubber Band Man"
+    },
+    {
+      "hash": "891b3bba",
+      "uk": "Boogie Chillen'"
+    },
+    {
+      "hash": "8920fb7f",
+      "uk": "Boss Shit"
+    },
+    {
+      "hash": "d482bbf9",
+      "uk": "Let it Go"
+    },
+    {
+      "hash": "00dcfb2b",
+      "uk": "Jaded"
+    },
+    {
+      "hash": "0de03b85",
+      "uk": "One Night/All Night"
+    },
+    {
+      "hash": "35ba7c0e",
+      "uk": "Militant Don"
+    },
+    {
+      "hash": "f3193c39",
+      "uk": "Dancing On The Ceiling"
+    },
+    {
+      "hash": "e1f27c6a",
+      "uk": "LAID BACK"
+    },
+    {
+      "hash": "197cfc44",
+      "uk": "Who Found Who"
+    },
+    {
+      "hash": "a9ebbc73",
+      "uk": "Cooties (Remix)"
+    },
+    {
+      "hash": "83653c2d",
+      "uk": "CONTEST"
+    },
+    {
+      "hash": "dbf9bc35",
+      "uk": "MIGOS"
+    },
+    {
+      "hash": "3f73fc14",
+      "uk": "HORACE ANDY"
+    },
+    {
+      "hash": "e9c13c6a",
+      "uk": "ROBERTO TORRES"
+    },
+    {
+      "hash": "9b7d3c48",
+      "uk": "THE KOUNT & CARRTOONS"
+    },
+    {
+      "hash": "db22bc17",
+      "uk": "KODAK BLACK"
+    },
+    {
+      "hash": "59c9fc5f",
+      "uk": "Pick Up The Phone"
+    },
+    {
+      "hash": "b09ffc77",
+      "uk": "Personal"
+    },
+    {
+      "hash": "b2107c24",
+      "uk": "SKREAM & FLETCH"
+    },
+    {
+      "hash": "53537c4d",
+      "uk": "GLORILLA FT. SEXYY RED"
+    },
+    {
+      "hash": "c84c7c05",
+      "uk": "Go Go Go"
+    },
+    {
+      "hash": "58407cca",
+      "uk": "KODAK BLACK"
+    },
+    {
+      "hash": "1d167c8b",
+      "uk": "Tèt Kale Bobis"
+    },
+    {
+      "hash": "7453bcdb",
+      "uk": "Imma Zoe"
+    },
+    {
+      "hash": "16123c9f",
+      "uk": "Love From The Sun (Louie Vega's We Out Here Edit)"
+    },
+    {
+      "hash": "4be43c8e",
+      "uk": "I Gotta Try"
+    },
+    {
+      "hash": "e4e43cad",
+      "uk": "Suddenly Last Summer"
+    },
+    {
+      "hash": "3a607c89",
+      "uk": "SIMPLE MINDS"
+    },
+    {
+      "hash": "b32ffcf9",
+      "uk": "SOUNDS OF BLACKNESS"
+    },
+    {
+      "hash": "88167ca5",
+      "uk": "PORTRAIT"
+    },
+    {
+      "hash": "1af63ca0",
+      "uk": "Silk"
+    },
+    {
+      "hash": "0e8f3cdd",
+      "uk": "Whatup"
+    },
+    {
+      "hash": "92c3fcaf",
+      "uk": "BALCONY MIX AFRICA FT. MAJOR LEAGUE DJZ, FOCALISTIC, LADY DU, LUUDADEEJAY & AUNTY GELATO"
+    },
+    {
+      "hash": "f5763cca",
+      "uk": "JOE DIFFIE"
+    },
+    {
+      "hash": "a9a93c70",
+      "uk": "Freaky Girl"
+    },
+    {
+      "hash": "cfdfbcbe",
+      "uk": "Drive"
+    },
+    {
+      "hash": "41907cc3",
+      "uk": "CELOS"
+    },
+    {
+      "hash": "03c17d29",
+      "uk": "Rhyno"
+    },
+    {
+      "hash": "2aec3d6b",
+      "uk": "PARLIAMENT"
+    },
+    {
+      "hash": "048c3d37",
+      "uk": "Georgy Porgy"
+    },
+    {
+      "hash": "8068fd19",
+      "uk": "VENOM"
+    },
+    {
+      "hash": "9e227d09",
+      "uk": "JOHANN SEBASTIAN BACH"
+    },
+    {
+      "hash": "1b9a3d2d",
+      "uk": "FREDDIE MCGREGOR"
+    },
+    {
+      "hash": "5ebb7d23",
+      "uk": "Maputo"
+    },
+    {
+      "hash": "0b917d2a",
+      "uk": "LORDE"
+    },
+    {
+      "hash": "69623d4e",
+      "uk": "ECHOSMITH"
+    },
+    {
+      "hash": "a6aebd37",
+      "uk": "No Lie"
+    },
+    {
+      "hash": "1eb27d4e",
+      "uk": "TRINA"
+    },
+    {
+      "hash": "dd763d69",
+      "uk": "T.I."
+    },
+    {
+      "hash": "6a82fd3f",
+      "uk": "ORLANDO JULIUS"
+    },
+    {
+      "hash": "f5f27d78",
+      "uk": "Bickering (Max Dean Remix)"
+    },
+    {
+      "hash": "94b13cba",
+      "uk": "Rock the Casbah"
+    },
+    {
+      "hash": "582a3df0",
+      "uk": "CRISTINA CAMARGO"
+    },
+    {
+      "hash": "23c7fd81",
+      "uk": "THE WHO"
+    },
+    {
+      "hash": "a270fdf0",
+      "uk": "Vanity Kills"
+    },
+    {
+      "hash": "bfab3d9a",
+      "uk": "CARROLL THOMPSON"
+    },
+    {
+      "hash": "b3857da8",
+      "uk": "Optimistic"
+    },
+    {
+      "hash": "504e3d9a",
+      "uk": "On The Hotline"
+    },
+    {
+      "hash": "5bc8bdac",
+      "uk": "Mister Magic"
+    },
+    {
+      "hash": "915dfdd4",
+      "uk": "Break Free"
+    },
+    {
+      "hash": "ff763d96",
+      "uk": "BIG TYMERS FT. JUVENILE & LIL WAYNE"
+    },
+    {
+      "hash": "ebd13db1",
+      "uk": "The Conversation"
+    },
+    {
+      "hash": "fa54bd96",
+      "uk": "NAKED EYES"
+    },
+    {
+      "hash": "f71abddd",
+      "uk": "Brokey"
+    },
+    {
+      "hash": "c93d7de3",
+      "uk": "BUNNAB"
+    },
+    {
+      "hash": "0096bdff",
+      "uk": "SHYGIRL, EMPRESS OF & KINGDOM"
+    },
+    {
+      "hash": "5fafbe01",
+      "uk": "ПРИ АКТИВАХ"
+    },
+    {
+      "hash": "94a23e68",
+      "uk": "Wildflowers"
+    },
+    {
+      "hash": "ee1a7e28",
+      "uk": "DIRE STRAITS"
+    },
+    {
+      "hash": "b087fe00",
+      "uk": "PRETTY RICKY"
+    },
+    {
+      "hash": "4cc0fe7b",
+      "uk": "BRITTANY HOWARD"
+    },
+    {
+      "hash": "5d9cfe7f",
+      "uk": "LINDSEY BUCKINGHAM"
+    },
+    {
+      "hash": "e0d07e3c",
+      "uk": "CLIFF RICHARD"
+    },
+    {
+      "hash": "e54bfe66",
+      "uk": "THREE 6 MAFIA"
+    },
+    {
+      "hash": "756f7e3c",
+      "uk": "BAD BUNNY"
+    },
+    {
+      "hash": "e151be2c",
+      "uk": "Ice Pick"
+    },
+    {
+      "hash": "22397e40",
+      "uk": "CARDI B"
+    },
+    {
+      "hash": "18093e15",
+      "uk": "BB TRICKZ"
+    },
+    {
+      "hash": "5b583ebc",
+      "uk": "DE MOGUL SA FT. MS MO & MAKHENSA"
+    },
+    {
+      "hash": "8b3fbe90",
+      "uk": "ALEX FRANKEL"
+    },
+    {
+      "hash": "8bed3e9f",
+      "uk": "No Stress"
+    },
+    {
+      "hash": "3f8e7eb0",
+      "uk": "RAINAO & EL LABERINTO DEL COCO"
+    },
+    {
+      "hash": "94c33eae",
+      "uk": "TOM PETTY"
+    },
+    {
+      "hash": "e7f2feab",
+      "uk": "Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace"
+    },
+    {
+      "hash": "2a5dfea2",
+      "uk": "WILLIE COLÓN & RUBÉN BLADES"
+    },
+    {
+      "hash": "cf923ee0",
+      "uk": "DOMI & JD BECK"
+    },
+    {
+      "hash": "f91cfed6",
+      "uk": "Yawa"
+    },
+    {
+      "hash": "7d1e3ec7",
+      "uk": "Brighter Days (Marco Lys Remix)"
+    },
+    {
+      "hash": "a60afebc",
+      "uk": "MYKE TOWERS"
+    },
+    {
+      "hash": "f1a67ef3",
+      "uk": "When You're in Love With a Beautiful Woman"
+    },
+    {
+      "hash": "755cfe8f",
+      "uk": "LATTO FT. FLO MILLI"
+    },
+    {
+      "hash": "7eacff4b",
+      "uk": "FRED JESSE"
+    },
+    {
+      "hash": "abfabf1a",
+      "uk": "Don't Send Me Away"
+    },
+    {
+      "hash": "c2a6bf34",
+      "uk": "WARREN ZEVON"
+    },
+    {
+      "hash": "04db7f6d",
+      "uk": "FINE YOUNG CANNIBALS"
+    },
+    {
+      "hash": "c6647f04",
+      "uk": "Heartbeat"
+    },
+    {
+      "hash": "b4bf3f73",
+      "uk": "XANNY FAMILY"
+    },
+    {
+      "hash": "07ba3f3f",
+      "uk": "JODY WATLEY"
+    },
+    {
+      "hash": "39633f67",
+      "uk": "FAITH EVANS"
+    },
+    {
+      "hash": "e3c57f42",
+      "uk": "Motivation"
+    },
+    {
+      "hash": "3c44bf65",
+      "uk": "Different Side"
+    },
+    {
+      "hash": "dd7fff31",
+      "uk": "Shake You Down"
+    },
+    {
+      "hash": "1f9aff45",
+      "uk": "Electric Feel"
+    },
+    {
+      "hash": "4fbfff04",
+      "uk": "Working With Fire And Steel"
+    },
+    {
+      "hash": "5fb57f26",
+      "uk": "Talk Talk"
+    },
+    {
+      "hash": "1fc1ff34",
+      "uk": "TALK TALK"
+    },
+    {
+      "hash": "48b97f0d",
+      "uk": "Oyster"
+    },
+    {
+      "hash": "401bffc2",
+      "uk": "ЗАПИТАЙТЕ ДОКТОРКУ НІТУ"
+    },
+    {
+      "hash": "2a967fab",
+      "uk": "LITTLE SIMZ FT. OBONGJAYAR"
+    },
+    {
+      "hash": "03f9bfa6",
+      "uk": "TOM PETTY AND THE HEARTBREAKERS"
+    },
+    {
+      "hash": "d41b3fb1",
+      "uk": "TOM PETTY AND THE HEARTBREAKERS"
+    },
+    {
+      "hash": "d6533fb2",
+      "uk": "Searching"
+    },
+    {
+      "hash": "eb707fd0",
+      "uk": "FLOTSAM & JETSAM"
+    },
+    {
+      "hash": "e873ffa9",
+      "uk": "PYOTR IL'YICH TCHAIKOVSKY"
+    },
+    {
+      "hash": "5ee97f86",
+      "uk": "I Guess That's Why They Call It The Blues"
+    },
+    {
+      "hash": "7b6bffbe",
+      "uk": "Se Me Nota (Agarrame)"
+    },
+    {
+      "hash": "d4697fd9",
+      "uk": "Government"
+    },
+    {
+      "hash": "bad6bf9b",
+      "uk": "JUNIOR JACK & TUBE & BERGER"
+    },
+    {
+      "hash": "f0c6bfec",
+      "uk": "Need a Little Time Off for Bad Behavior"
+    },
+    {
+      "hash": "0183bfdd",
+      "uk": "4EVA"
+    },
+    {
+      "hash": "9436bfac",
+      "uk": "Walking On The Moon"
+    },
+    {
+      "hash": "252e3f80",
+      "uk": "So Hot"
+    }
+  ]
+}

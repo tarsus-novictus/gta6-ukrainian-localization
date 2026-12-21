@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "1055_a8cb024885f0339a.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "d8da9d4bf680b4c3",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "9dbba47d",
+      "uk": "Сертифікований"
+    },
+    {
+      "hash": "8ec9422c",
+      "uk": "Перемога?"
+    },
+    {
+      "hash": "0ab3b2bd",
+      "uk": "Гидота"
+    },
+    {
+      "hash": "e0360efe",
+      "uk": "Вийти"
+    }
+  ]
+}

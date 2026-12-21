@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0723_5ca947408b8495c1.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "cc95efbbffdb8a18",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "e78ca271",
+      "uk": "Залиште територію"
+    },
+    {
+      "hash": "6e31de0e",
+      "uk": "Огляньте ~o~територію~s~ в пошуках пакунків"
+    }
+  ]
+}

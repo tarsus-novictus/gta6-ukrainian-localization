@@ -1,0 +1,37 @@
+{
+  "source": "core",
+  "file": "0667_47553fba81a0dae8.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ddbe5c4d83de8045",
+  "entry_count": 7,
+  "entries": [
+    {
+      "hash": "40a2b255",
+      "uk": "Особливе вбрання"
+    },
+    {
+      "hash": "e9cd397b",
+      "uk": "Ти як?"
+    },
+    {
+      "hash": "77c7e22e",
+      "uk": "Як справи?"
+    },
+    {
+      "hash": "8f192c15",
+      "uk": "Як там Ґімп?"
+    },
+    {
+      "hash": "84efb43d",
+      "uk": "Як там Ронні?"
+    },
+    {
+      "hash": "e5a0c5a7",
+      "uk": "Як воно?"
+    },
+    {
+      "hash": "1c93ca86",
+      "uk": "Де Ґімп?"
+    }
+  ]
+}

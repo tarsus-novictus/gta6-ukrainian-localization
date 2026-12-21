@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0655_f6791bb81d1b4fd3.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "5fd178a90b27b477",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "313dea18",
+      "uk": "Підняти телефон"
+    },
+    {
+      "hash": "e270e9d8",
+      "uk": "Обшукати ящик"
+    }
+  ]
+}

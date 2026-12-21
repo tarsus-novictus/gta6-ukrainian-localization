@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0710_e311ff3d66023c3c.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "edf3c31966ca56db",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "4972db60",
+      "uk": "Доктор Мерл..."
+    },
+    {
+      "hash": "bc247813",
+      "uk": "Доктор Мерл?"
+    },
+    {
+      "hash": "fca1f899",
+      "uk": "Справді?"
+    },
+    {
+      "hash": "e3c0c6d7",
+      "uk": "Ендрю Ноуд?"
+    },
+    {
+      "hash": "d12521a0",
+      "uk": "Я тебе змив?"
+    }
+  ]
+}

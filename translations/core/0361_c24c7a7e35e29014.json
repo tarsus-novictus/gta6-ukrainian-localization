@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0361_c24c7a7e35e29014.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "fe18be1af4464923",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "4d8797f7",
+      "uk": "Обшукати"
+    },
+    {
+      "hash": "445cb6f3",
+      "uk": "Водій"
+    },
+    {
+      "hash": "92cdbeeb",
+      "uk": "Грабіжник"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0168_41a24903298f3cb0.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ddee86da439c7c09",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "255de63c",
+      "uk": "Зачіски та татуювання Ultimate Edition тепер доступні в салонах."
+    },
+    {
+      "hash": "c0c79d11",
+      "uk": "Ваш баггі Vapid Dominator тепер доступний як особистий транспортний засіб у додатку Scooter Bros."
+    },
+    {
+      "hash": "cf3d39fc",
+      "uk": "Ваші вбрання Ultimate Edition можна знайти в гардеробі у вашому сховищі."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0704_5ab1c3a714dae58b.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "a8cd714da08b707d",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "0fa6b575",
+      "uk": "Я без грошей"
+    },
+    {
+      "hash": "41831a7f",
+      "uk": "Що як"
+    },
+    {
+      "hash": "15e35b26",
+      "uk": "Дати грошей (~1$~)"
+    },
+    {
+      "hash": "8ddf2cd1",
+      "uk": "Купити щось гарне"
+    },
+    {
+      "hash": "4bd77ed5",
+      "uk": "Відшити"
+    },
+    {
+      "hash": "7941f3b6",
+      "uk": "Дати грошей"
+    }
+  ]
+}

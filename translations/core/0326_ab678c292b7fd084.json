@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0326_ab678c292b7fd084.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "2f0ef1ddc91b508b",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "41007225",
+      "uk": "Нахилити"
+    },
+    {
+      "hash": "6de21f4c",
+      "uk": "Взаємодіяти"
+    },
+    {
+      "hash": "24a5b28c",
+      "uk": "Натиснути"
+    },
+    {
+      "hash": "c24be59f",
+      "uk": "Вийти"
+    }
+  ]
+}

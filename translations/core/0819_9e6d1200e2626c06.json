@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0819_9e6d1200e2626c06.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "d200b7d90845e2a9",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "6f6bbe54",
+      "uk": "Прийняти"
+    },
+    {
+      "hash": "5b690992",
+      "uk": "Відмовити"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0588_83c0fbfe2e14cb27.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "55ceb81e06e0f6fe",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "072a3e14",
+      "uk": "Зламати замок"
+    },
+    {
+      "hash": "d0f36d23",
+      "uk": "Відчинити двері"
+    },
+    {
+      "hash": "c8ded73c",
+      "uk": "Геть із дороги!"
+    },
+    {
+      "hash": "33e489d1",
+      "uk": "Відмовитися"
+    },
+    {
+      "hash": "85cbb9db",
+      "uk": "Переїхати їх"
+    },
+    {
+      "hash": "9a63e49c",
+      "uk": "Змусити водія це зробити?"
+    }
+  ]
+}

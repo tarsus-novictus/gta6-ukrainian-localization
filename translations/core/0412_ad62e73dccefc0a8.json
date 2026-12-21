@@ -1,0 +1,45 @@
+{
+  "source": "core",
+  "file": "0412_ad62e73dccefc0a8.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "bd5316ef1009a5d1",
+  "entry_count": 9,
+  "entries": [
+    {
+      "hash": "396f1939",
+      "uk": "Гаманець"
+    },
+    {
+      "hash": "95bffb5e",
+      "uk": "Ящик"
+    },
+    {
+      "hash": "40ef866b",
+      "uk": "Велика сумка"
+    },
+    {
+      "hash": "8c703474",
+      "uk": "Спортивна сумка"
+    },
+    {
+      "hash": "ee36f420",
+      "uk": "Валіза"
+    },
+    {
+      "hash": "2ee67ffc",
+      "uk": "Рюкзак"
+    },
+    {
+      "hash": "65bbf8fb",
+      "uk": "Сумка"
+    },
+    {
+      "hash": "6d43d8e2",
+      "uk": "Термосумка"
+    },
+    {
+      "hash": "07152eae",
+      "uk": "Сумка з вибухівкою"
+    }
+  ]
+}

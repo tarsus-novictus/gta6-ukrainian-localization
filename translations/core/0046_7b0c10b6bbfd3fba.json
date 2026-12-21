@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0046_7b0c10b6bbfd3fba.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ba992c5f37d23515",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "230fad2f",
+      "uk": "План Б?"
+    },
+    {
+      "hash": "8314bb5f",
+      "uk": "Поліція!"
+    },
+    {
+      "hash": "db7933bc",
+      "uk": "Ти відстій"
+    },
+    {
+      "hash": "3cd758f2",
+      "uk": "Здавайся"
+    },
+    {
+      "hash": "6bf25bb5",
+      "uk": "Наступного разу"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0389_48286b3b96938d26.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "f4ebf9c8258d554d",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "ef402b4d",
+      "uk": "Заплатити (50 $)"
+    },
+    {
+      "hash": "f6a9b4e4",
+      "uk": "Ти в порядку...?"
+    },
+    {
+      "hash": "4a2902d2",
+      "uk": "Розбудити"
+    },
+    {
+      "hash": "d6a377c1",
+      "uk": "Можеш прийти за пару ночей на ще одне ворожіння."
+    },
+    {
+      "hash": "dfeaf8d1",
+      "uk": "BuckMe?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "story000",
+  "file": "0571_902beb9392c08494.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "f468dfa26bd661f8",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "3bbb3325",
+      "uk": "Ви ніколи не підете"
+    },
+    {
+      "hash": "ba1ff25f",
+      "uk": "Схоже на те..."
+    },
+    {
+      "hash": "c7c60dab",
+      "uk": "Усі хочуть звалити"
+    },
+    {
+      "hash": "75f52798",
+      "uk": "Авжеж..."
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "source": "core",
+  "file": "0203_9f22abe884ba9eeb.yldb",
+  "ngroups": 32,
+  "table_fingerprint": "b13d4204687d007d",
+  "entry_count": 244,
+  "entries": [
+    {
+      "hash": "13fb507e",
+      "uk": "Я сказала, йди!"
+    },
+    {
+      "hash": "bc94c017",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Має бути десь тут..."
+    },
+    {
+      "hash": "27c3901e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Вони потусити пішли чи що?"
+    },
+    {
+      "hash": "f9758044",
+      "uk": "Я сміюся. Бачиш? А тепер іди нахуй."
+    },
+    {
+      "hash": "67ac90ec",
+      "uk": "Хочеш по-серйозному?"
+    },
+    {
+      "hash": "740980e2",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Іди нахуй!"
+    },
+    {
+      "hash": "82bb911b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Мій півень, блядь, це мій півень."
+    },
+    {
+      "hash": "d79ae10f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Гівнюки, ви ще не вбили цю суку?"
+    },
+    {
+      "hash": "f2658113",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Нікого з них не бачу! Здається, все скінчилося."
+    },
+    {
+      "hash": "99c23132",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[іспанською] Хочу їх живими чи мертвими!"
+    },
+    {
+      "hash": "c68b7169",
+      "uk": "Усміхнись мені..."
+    },
+    {
+      "hash": "e0f8011e",
+      "uk": "~sl:0.8~Аг! Їбав твою матір!"
+    },
+    {
+      "hash": "3446915d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Сюди!"
+    },
+    {
+      "hash": "5d499157",
+      "uk": "Іди вже! Іди!"
+    },
+    {
+      "hash": "c6851120",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] У чому проблема?"
+    },
+    {
+      "hash": "618d012a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Забудь, хибна тривога."
+    },
+    {
+      "hash": "cd1f9128",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Чувак, тобі подобається цей мудак чи як?"
+    },
+    {
+      "hash": "515be157",
+      "uk": "Думаєш, це смішно, чи що?"
+    },
+    {
+      "hash": "6410e11c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ей, обережно!"
+    },
+    {
+      "hash": "7d45d194",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Де ти, сучий сину?!"
+    },
+    {
+      "hash": "c824e1fc",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Чужі!"
+    },
+    {
+      "hash": "86f0d1fb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ти подобаєшся моєму псу!"
+    },
+    {
+      "hash": "715031ac",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Уже час?"
+    },
+    {
+      "hash": "448b41b7",
+      "uk": "Ей, якщо ти цього хочеш..."
+    },
+    {
+      "hash": "4c3221af",
+      "uk": "Легкий вибір..."
+    },
+    {
+      "hash": "954341f1",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Гівнюк довбаний."
+    },
+    {
+      "hash": "2752720a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Цей мудак коп чи що?"
+    },
+    {
+      "hash": "50f6a25b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Нумо, швидше!"
+    },
+    {
+      "hash": "17b07267",
+      "uk": "Гаразд. Я скінчив..."
+    },
+    {
+      "hash": "bdcf1249",
+      "uk": "Тобі хтось казав зупинятися?!"
+    },
+    {
+      "hash": "da44421a",
+      "uk": "Усі геть!"
+    },
+    {
+      "hash": "1811d235",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] А тепер плач."
+    },
+    {
+      "hash": "4686c277",
+      "uk": "Ой. Що ти тут робиш?"
+    },
+    {
+      "hash": "ff31522f",
+      "uk": "Наступного разу не стримуватимусь!"
+    },
+    {
+      "hash": "b2350274",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] У матері кради, довбню!"
+    },
+    {
+      "hash": "7074f25a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що з тобою не так, невдахо?"
+    },
+    {
+      "hash": "202422fd",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Чисто!"
+    },
+    {
+      "hash": "784b72aa",
+      "uk": "Ей! Ти, друже, явно не туди забрів!"
+    },
+    {
+      "hash": "c2aa72a4",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] І куди тепер підеш, мудаче?!"
+    },
+    {
+      "hash": "13c5f28a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] І все це даремно."
+    },
+    {
+      "hash": "610b02a9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] В атаку!"
+    },
+    {
+      "hash": "f3d1028f",
+      "uk": "Ти це розумієш?"
+    },
+    {
+      "hash": "6dc9d303",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Годі вже валяти дурня."
+    },
+    {
+      "hash": "b8bdc344",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ми на долари граємо чи на песо?"
+    },
+    {
+      "hash": "99d8b34b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Це все через тебе, сучий сину!"
+    },
+    {
+      "hash": "53e9636b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ой, тільки не смій!!"
+    },
+    {
+      "hash": "ac0ef315",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ай, іди на хуй, довбешко."
+    },
+    {
+      "hash": "8e0d533f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Сюди!"
+    },
+    {
+      "hash": "a1b3832c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Годі гаяти час."
+    },
+    {
+      "hash": "3e69a30c",
+      "uk": "Що, думаєш, тепер усе гаразд?"
+    },
+    {
+      "hash": "8fab432a",
+      "uk": "~sl:0.6~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ви облажалися, невдахи!"
+    },
+    {
+      "hash": "2e6e73a1",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Я готовий."
+    },
+    {
+      "hash": "f10a1396",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Заходжу збоку!"
+    },
+    {
+      "hash": "d80c33ed",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ох, чорт... Пес здох!"
+    },
+    {
+      "hash": "9383b3ab",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Нас пограбували!"
+    },
+    {
+      "hash": "03df439b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що тобі треба? Іди на хуй!"
+    },
+    {
+      "hash": "f8719449",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] На гульки гроші є, а щоб борг нам віддати — нема."
+    },
+    {
+      "hash": "1d1ca45d",
+      "uk": "Наступного разу тобі кінець."
+    },
+    {
+      "hash": "d277244a",
+      "uk": "Легко виправити..."
+    },
+    {
+      "hash": "cf63141e",
+      "uk": "Не розумієш? Можу показати..."
+    },
+    {
+      "hash": "015d140f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ні, щось тут мутно... Обережно!"
+    },
+    {
+      "hash": "be6fb463",
+      "uk": "Дуже вдалий вибір... Адіос."
+    },
+    {
+      "hash": "9abcc467",
+      "uk": "Ні, не сьогодні. Просто йди."
+    },
+    {
+      "hash": "70d19442",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, усе пішло по пизді."
+    },
+    {
+      "hash": "0c4bf47e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] І більше не повертайся!"
+    },
+    {
+      "hash": "a27e7478",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що з тобою таке, га?"
+    },
+    {
+      "hash": "da5e2483",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] В укриття! Негайно!"
+    },
+    {
+      "hash": "36bb6490",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Цей вилупок повернувся!"
+    },
+    {
+      "hash": "3b4d3497",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Де вони?"
+    },
+    {
+      "hash": "b1f004f6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Щоб і муха не вилетіла!"
+    },
+    {
+      "hash": "cece648a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ніхто нічого не бачить, ніхто нічого не каже..."
+    },
+    {
+      "hash": "a7f5e4dd",
+      "uk": "Ей! Припини!"
+    },
+    {
+      "hash": "474284e3",
+      "uk": "Стривай, стривай... Чого ти до мене говориш?"
+    },
+    {
+      "hash": "90dbd54d",
+      "uk": "Не треба! Ні! Припини!"
+    },
+    {
+      "hash": "7228a573",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Гаразд, довбню."
+    },
+    {
+      "hash": "28526514",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Давай, давай."
+    },
+    {
+      "hash": "f1fb7575",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ось тут!"
+    },
+    {
+      "hash": "a7cff55e",
+      "uk": "Гаразд, чудій у себе вдома, добре? Так безпечніше..."
+    },
+    {
+      "hash": "67b89531",
+      "uk": "Тс-с! І так уже досить часу змарнував..."
+    },
+    {
+      "hash": "b4fd759e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ні, ні, ні, мудаче, вирішуй це з Монтероссою."
+    },
+    {
+      "hash": "022cb5db",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Заходжу збоку!"
+    },
+    {
+      "hash": "a38cd5be",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ні, пішов ти, відчепися від мене, мудаче."
+    },
+    {
+      "hash": "d00f65d6",
+      "uk": "Слухай! Це наказ!"
+    },
+    {
+      "hash": "712ae5ca",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Де цей чоловік?"
+    },
+    {
+      "hash": "ddf585d6",
+      "uk": "Ага, навряд чи..."
+    },
+    {
+      "hash": "f82e35cf",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Виходь сюди! Нумо!"
+    },
+    {
+      "hash": "e94c063e",
+      "uk": "Ми ще не закінчили!"
+    },
+    {
+      "hash": "83d96644",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Прикриваю!"
+    },
+    {
+      "hash": "7430c64d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Лайно."
+    },
+    {
+      "hash": "aaee1642",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Давай!"
+    },
+    {
+      "hash": "ba43a626",
+      "uk": "Думаєш, гармата тебе захистить?"
+    },
+    {
+      "hash": "7ff88625",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ти не бачиш, чи що?"
+    },
+    {
+      "hash": "50acc610",
+      "uk": "Ей! Я до тебе говорю!"
+    },
+    {
+      "hash": "2f5c1630",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] У мене нема часу на цю херню..."
+    },
+    {
+      "hash": "e70ee6b7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, на нас напали!"
+    },
+    {
+      "hash": "91cb46fe",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ці мудаки це серйозно?"
+    },
+    {
+      "hash": "02eeb6e0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Блядь! Вони зникли!"
+    },
+    {
+      "hash": "18ce86c5",
+      "uk": "Іди. Негайно."
+    },
+    {
+      "hash": "b42a96f3",
+      "uk": "Стій! Не рухайся!"
+    },
+    {
+      "hash": "f1c4a6e6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Іди сюди!"
+    },
+    {
+      "hash": "8d2b4699",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Тс-с! Бля!"
+    },
+    {
+      "hash": "1f6076d3",
+      "uk": "Де ти тепер? Уже не в Леоніді..."
+    },
+    {
+      "hash": "5099d728",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Не дають мені рухатися!"
+    },
+    {
+      "hash": "4ab9471b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Пф. На тебе й кулі шкода."
+    },
+    {
+      "hash": "7396277a",
+      "uk": "Не вперше й не востаннє..."
+    },
+    {
+      "hash": "e9e7377d",
+      "uk": "Рухайся далі!"
+    },
+    {
+      "hash": "e6d14755",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Там хтось є?"
+    },
+    {
+      "hash": "a0ba9761",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Заспокойся, бачу."
+    },
+    {
+      "hash": "216d772a",
+      "uk": "Ну, от і все..."
+    },
+    {
+      "hash": "ab0427d1",
+      "uk": "~sl:0.0:4.0~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ти досі після минулого разу плачеш..."
+    },
+    {
+      "hash": "c35557d3",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] ~s~Бля! Що? Чого ти за мною женешся?"
+    },
+    {
+      "hash": "8c0517a4",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Хочеш битися? Іди сюди!"
+    },
+    {
+      "hash": "3e8bb788",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] ~s~Сука! Цього разу тобі кінець!"
+    },
+    {
+      "hash": "955aa7cb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Швидше!"
+    },
+    {
+      "hash": "cf2d57a8",
+      "uk": "Ти просто тут гуляєш, га?"
+    },
+    {
+      "hash": "84a8e7a8",
+      "uk": "Усі ви... Тут ошиваєтесь? Отак?"
+    },
+    {
+      "hash": "e636d810",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Уперед, мудаче, уперед!"
+    },
+    {
+      "hash": "8259d830",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Тримай голову нижче."
+    },
+    {
+      "hash": "07b6a81f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ще одного знайшов!"
+    },
+    {
+      "hash": "745b6849",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ніхто з вас звідси живим не вийде, довбні."
+    },
+    {
+      "hash": "7c988861",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Це пастка!"
+    },
+    {
+      "hash": "fa32f844",
+      "uk": "Ви до нас готові?"
+    },
+    {
+      "hash": "3f606806",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Тепер зрозуміло? Бувай назавжди..."
+    },
+    {
+      "hash": "0ca3084c",
+      "uk": "Ай! Ні! Іди на хуй!"
+    },
+    {
+      "hash": "485dc865",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, тут хтось є!"
+    },
+    {
+      "hash": "41ba5849",
+      "uk": "Ні! Розвернися, негайно!"
+    },
+    {
+      "hash": "84393873",
+      "uk": "Що? Як ти сюди потрапив?"
+    },
+    {
+      "hash": "c0fce831",
+      "uk": "Жити хочеш? Тоді, бля, йди..."
+    },
+    {
+      "hash": "699af853",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Молися, сучий сину."
+    },
+    {
+      "hash": "5c3888e7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Зараз, швидко!"
+    },
+    {
+      "hash": "d2b248cb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Добийте цих сучих синів."
+    },
+    {
+      "hash": "45b8e8ed",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Вони від'їжджають!"
+    },
+    {
+      "hash": "3e54c8cb",
+      "uk": "Ви там аж надто полегшуєте нам роботу!"
+    },
+    {
+      "hash": "523628a9",
+      "uk": "Ти повертайся, спокійно."
+    },
+    {
+      "hash": "576658ec",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля."
+    },
+    {
+      "hash": "d73eb8ed",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Дурні... У них у головах порожньо..."
+    },
+    {
+      "hash": "40ff9894",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] То йди трахни крокодила."
+    },
+    {
+      "hash": "53e2b8e5",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Довбешко їбана!"
+    },
+    {
+      "hash": "6b171898",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Цікаво, що то було..."
+    },
+    {
+      "hash": "eff1f962",
+      "uk": "Думаєш, ти перший сюди забрів?"
+    },
+    {
+      "hash": "d1c3e945",
+      "uk": "Час спливає..."
+    },
+    {
+      "hash": "6dd79935",
+      "uk": "Як ви всі сюди потрапили?"
+    },
+    {
+      "hash": "adf9096b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Здається, щось ворухнулося..."
+    },
+    {
+      "hash": "cdcaf94a",
+      "uk": "Ти взагалі чим думаєш?"
+    },
+    {
+      "hash": "365ae921",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що це?"
+    },
+    {
+      "hash": "50d07937",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ай, сучий сину, я ж щойно це вкрав!"
+    },
+    {
+      "hash": "106289df",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Більше не побачимось!"
+    },
+    {
+      "hash": "676b59a7",
+      "uk": "Хочеш перевірити, чи я серйозно?"
+    },
+    {
+      "hash": "5886699e",
+      "uk": "Ти й справді тупий, га?"
+    },
+    {
+      "hash": "1fb1e9a8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Чоловіче... Американські чоловіки..."
+    },
+    {
+      "hash": "1a3e79d0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Покажіть їм, як латиноси пресують."
+    },
+    {
+      "hash": "e7389a3a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Не проїби все!"
+    },
+    {
+      "hash": "d1327a4d",
+      "uk": "Досить тобі? Га?"
+    },
+    {
+      "hash": "7b0e2a58",
+      "uk": "Біжи, поки твої худі ніжки несуть!"
+    },
+    {
+      "hash": "3afeaa2d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Та бляха ж!"
+    },
+    {
+      "hash": "bdb79a43",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Нумо, чувак, до роботи!"
+    },
+    {
+      "hash": "a4d5aa1d",
+      "uk": "Ладно."
+    },
+    {
+      "hash": "324d1ae8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ні, ще ні!"
+    },
+    {
+      "hash": "5ac64aef",
+      "uk": "Довго не сховаєшся!"
+    },
+    {
+      "hash": "e2cdcae8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Не дайте їм нічого знайти!"
+    },
+    {
+      "hash": "b94f6a8e",
+      "uk": "Вдалий вибір."
+    },
+    {
+      "hash": "825edaa5",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ця сука все на мене скидає."
+    },
+    {
+      "hash": "6950caec",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бла-бла-бла! Довбані американці так багато базікають..."
+    },
+    {
+      "hash": "39119b65",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Прикрий мене."
+    },
+    {
+      "hash": "86a36b17",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Аг! Підло б'єш..."
+    },
+    {
+      "hash": "00cb2b03",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Вона як чихуахуа..."
+    },
+    {
+      "hash": "3ec96b82",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, втік."
+    },
+    {
+      "hash": "e406eb84",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, не втрачай пильності."
+    },
+    {
+      "hash": "5be63bfc",
+      "uk": "Ти цього не обдумав."
+    },
+    {
+      "hash": "6b1a3bc6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] ~s~Знову ти, мудаче? Жити набридло?"
+    },
+    {
+      "hash": "94255bd8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] ~s~Серйозно? Ну ти й дурень..."
+    },
+    {
+      "hash": "8419fbef",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Усі за мною!"
+    },
+    {
+      "hash": "b64d5ba9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Розосередьтеся й знайдіть того гівнюка!"
+    },
+    {
+      "hash": "b94d6bcd",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Дами вперед..."
+    },
+    {
+      "hash": "0b9a4b84",
+      "uk": "Та слухай, можемо зробити по-твоєму."
+    },
+    {
+      "hash": "77152bfc",
+      "uk": "Пф. Колись тобі дістанеться..."
+    },
+    {
+      "hash": "6446dc03",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Я втомився балакати..."
+    },
+    {
+      "hash": "1ab60c76",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Мені мають доплатити за цю херню."
+    },
+    {
+      "hash": "29e89c0e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, без мене ви б здохли."
+    },
+    {
+      "hash": "94086c5c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Замовкни, хлопче."
+    },
+    {
+      "hash": "1cc55c07",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ці невдахи... Їм повний пиздець."
+    },
+    {
+      "hash": "73f29c1f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ти як зараза!"
+    },
+    {
+      "hash": "85a49c68",
+      "uk": "Іди матір свою трахни!"
+    },
+    {
+      "hash": "41f88c40",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що ти робиш, мудаче?"
+    },
+    {
+      "hash": "3030bc25",
+      "uk": "Ей!"
+    },
+    {
+      "hash": "f2fafc58",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Лягай, довбешко!"
+    },
+    {
+      "hash": "c0513cfc",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Таке життя, довбню!"
+    },
+    {
+      "hash": "9870bc85",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Бля, в того крило зламане!"
+    },
+    {
+      "hash": "3533dcef",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Тут труп!"
+    },
+    {
+      "hash": "0567bc83",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Давай, я готовий..."
+    },
+    {
+      "hash": "fd5a0cdb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Нікчеми..."
+    },
+    {
+      "hash": "66c94d25",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Хрінова вечірка."
+    },
+    {
+      "hash": "fadd3d7d",
+      "uk": "Дечого ти сьогодні навчився!"
+    },
+    {
+      "hash": "04d91d3c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] До нас гості."
+    },
+    {
+      "hash": "17a27d2e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] До шиї, давай, давай!"
+    },
+    {
+      "hash": "fc0c1d40",
+      "uk": "Аг! Велика помилка!"
+    },
+    {
+      "hash": "f6489dbd",
+      "uk": "Згинь!"
+    },
+    {
+      "hash": "312a6dfa",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Віддай, що винен, падлюко."
+    },
+    {
+      "hash": "1d185d96",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Як гадаєш, скільки за них дадуть?"
+    },
+    {
+      "hash": "a65f2db9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Тоді здихай, бля!"
+    },
+    {
+      "hash": "c1263da6",
+      "uk": "Кулі захотів?"
+    },
+    {
+      "hash": "9c10cdd2",
+      "uk": "Ей! Ти що, бля, робиш?"
+    },
+    {
+      "hash": "a5e39d84",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ей, іди сюди!"
+    },
+    {
+      "hash": "4c381db8",
+      "uk": "Що ти тут, нахрін, робиш?"
+    },
+    {
+      "hash": "55c7dde0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Гаразд, куди?"
+    },
+    {
+      "hash": "860c3dca",
+      "uk": "Тепер нічого сказати?"
+    },
+    {
+      "hash": "62c6cdac",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Обережно з цим..."
+    },
+    {
+      "hash": "d64cddb3",
+      "uk": "Ні... Мені треба мати справу із серйозними людьми."
+    },
+    {
+      "hash": "02471d8a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ай, що сталося?"
+    },
+    {
+      "hash": "20058dd3",
+      "uk": "Ти що, малюк? Удаєш, що не чуєш?"
+    },
+    {
+      "hash": "6b846d96",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Як знаєш..."
+    },
+    {
+      "hash": "dc773e3f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Куди вони поділися?"
+    },
+    {
+      "hash": "9f703e72",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Віддавай борги, і такого не станеться."
+    },
+    {
+      "hash": "f2511e16",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] У нас тут ситуація."
+    },
+    {
+      "hash": "ab1c0e24",
+      "uk": "Чого ти такий повільний?"
+    },
+    {
+      "hash": "fe88ae60",
+      "uk": "Не підеш? Ще простіше."
+    },
+    {
+      "hash": "daa64e77",
+      "uk": "Ти чув!"
+    },
+    {
+      "hash": "a573ce08",
+      "uk": "Ти знаєш, що я сказав..."
+    },
+    {
+      "hash": "f5f12e23",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] І що ти з цим робитимеш?"
+    },
+    {
+      "hash": "fa907e3a",
+      "uk": "Чого ти, бля, досі тут?"
+    },
+    {
+      "hash": "7c35cef9",
+      "uk": "Бувай, сучий сину."
+    },
+    {
+      "hash": "c010cec0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ага, готовий."
+    },
+    {
+      "hash": "2e061ed9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Зупини того гівнюка!"
+    },
+    {
+      "hash": "9ba46e92",
+      "uk": "Геть! Іди!"
+    },
+    {
+      "hash": "479a2e84",
+      "uk": "Як ти знайшов це місце? Хтось підказав?"
+    },
+    {
+      "hash": "b02bdeb5",
+      "uk": "Отож!"
+    },
+    {
+      "hash": "772d3ef4",
+      "uk": "Що? Чого тобі треба?"
+    },
+    {
+      "hash": "65fdbf62",
+      "uk": "Тобі скоро доведеться вийти. Нащо всім час марнувати?"
+    },
+    {
+      "hash": "f8a04f62",
+      "uk": "Ну покажися ще раз!"
+    },
+    {
+      "hash": "1a98df57",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Іди-но сюди на хвильку..."
+    },
+    {
+      "hash": "e036ef1a",
+      "uk": "Ай! Бачу тебе!"
+    },
+    {
+      "hash": "7ec02f6f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ей, якщо пішов по емпанади, купи й мені!"
+    },
+    {
+      "hash": "d766ef5f",
+      "uk": "Це твій шанс, ясно? Просто зараз. Піти."
+    },
+    {
+      "hash": "3d931f7b",
+      "uk": "Мене влаштовує."
+    },
+    {
+      "hash": "ff53ff1a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] ~s~Ні, довбню. Цього не буде."
+    },
+    {
+      "hash": "92f44f5a",
+      "uk": "Чого ви сюди прийшли?"
+    },
+    {
+      "hash": "76632f40",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Що сталося?"
+    },
+    {
+      "hash": "e9e05ffb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ще й другої цієї зарази бракувало!"
+    },
+    {
+      "hash": "d6b93fc6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Сюди!"
+    },
+    {
+      "hash": "78a87f91",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Покажіть їм, що до чого."
+    },
+    {
+      "hash": "85ab3f90",
+      "uk": "Соси хуй!"
+    },
+    {
+      "hash": "6c0f3fa9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Ай! Повільніше! Обережно!"
+    },
+    {
+      "hash": "e6be6f92",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[Іспанською] Боже мій..."
+    },
+    {
+      "hash": "c04d0f90",
+      "uk": "Ей, тут небезпечно. Ти тут не в безпеці..."
+    }
+  ]
+}

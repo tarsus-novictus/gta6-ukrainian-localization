@@ -1,0 +1,67 @@
+name: Build Localization
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build GTA6 Localization.dll
+        shell: cmd
+        run: mod\build.cmd
+
+      - name: Build uk_UA.locdb
+        shell: cmd
+        run: python build_locdb.py --allow-empty
+
+      - name: Verify release artifacts
+        shell: pwsh
+        run: |
+          $required = @(
+            "release/GTA6 Localization.dll",
+            "release/uk_UA.locdb",
+            "release/README.txt"
+          )
+          foreach ($f in $required) {
+            if (-not (Test-Path $f)) {
+              throw "Missing build artifact: $f"
+            }
+          }
+          Get-ChildItem release | Format-Table Name, Length
+
+      - name: Package release zip
+        shell: pwsh
+        run: Compress-Archive -Path "release/*" -DestinationPath "gta6-ukrainian-localization.zip" -Force
+
+      - name: Upload release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gta6-ukrainian-localization
+          path: release/
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            gta6-ukrainian-localization.zip
+            release/GTA6 Localization.dll
+            release/uk_UA.locdb
+            release/README.txt

@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0316_ab9126f4e090e12a.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "f7ef63a2f43e3aec",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "e7fe3e21",
+      "uk": "Взяти камінь"
+    },
+    {
+      "hash": "670ae95a",
+      "uk": "Взяти метеорит"
+    }
+  ]
+}

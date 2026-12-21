@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0399_39a4e1b7e48700d0.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "04349729e4be70c8",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "edca5532",
+      "uk": "Вилізти"
+    },
+    {
+      "hash": "62b4647d",
+      "uk": "Розбити вікно"
+    }
+  ]
+}

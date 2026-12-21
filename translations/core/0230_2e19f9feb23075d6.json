@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0230_2e19f9feb23075d6.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "5fa7e705b5575b32",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "d08fad5c",
+      "uk": "Підійдіть до будь-кого в мотелі й утримуйте ~INPUT_INTERACT_LOCKON~, щоб запитати про знеболюючі."
+    },
+    {
+      "hash": "583f7049",
+      "uk": "Розпитайте в ~o~мотелі~s~ про знеболювальні для Джейсона"
+    }
+  ]
+}

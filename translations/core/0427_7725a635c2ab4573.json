@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0427_7725a635c2ab4573.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "69cc33c71e24283f",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "c13c4999",
+      "uk": "Втрутитись"
+    },
+    {
+      "hash": "d8396880",
+      "uk": "Попередити"
+    },
+    {
+      "hash": "336ef2fe",
+      "uk": "Ти як?"
+    }
+  ]
+}

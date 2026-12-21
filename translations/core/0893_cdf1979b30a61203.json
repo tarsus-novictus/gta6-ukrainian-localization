@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0893_cdf1979b30a61203.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "dfabdb3aefab7a15",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "1be75a02",
+      "uk": "~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Ланцюжок «Ковґарі»"
+    },
+    {
+      "hash": "e25e7731",
+      "uk": "Спробуй у наступній ювелірній крамниці"
+    },
+    {
+      "hash": "63ba4324",
+      "uk": "Знайди ланцюжок у сейфі"
+    },
+    {
+      "hash": "279608d6",
+      "uk": "Укради ~COLOR_MISSION_SIDE~ланцюжок~s~"
+    },
+    {
+      "hash": "ce09c295",
+      "uk": "Обшукай ювелірні крамниці в цій ~COLOR_MISSION_SIDE~місцевості~s~"
+    },
+    {
+      "hash": "22f3d4a2",
+      "uk": "Прибережний ринок"
+    }
+  ]
+}

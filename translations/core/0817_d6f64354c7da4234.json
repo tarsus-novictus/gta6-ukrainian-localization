@@ -1,0 +1,45 @@
+{
+  "source": "core",
+  "file": "0817_d6f64354c7da4234.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "9ffe607061c50add",
+  "entry_count": 9,
+  "entries": [
+    {
+      "hash": "3ff47a4b",
+      "uk": "Затисни ~INPUT_SCRIPT_LT~ і ~INPUT_SCRIPT_RT~, щоб підняти диван."
+    },
+    {
+      "hash": "4d136048",
+      "uk": "Дражнити"
+    },
+    {
+      "hash": "01c0cc72",
+      "uk": "Кинути виклик"
+    },
+    {
+      "hash": "683cbe40",
+      "uk": "Схопити"
+    },
+    {
+      "hash": "58c288b0",
+      "uk": "Підняти ~o~диван~s~"
+    },
+    {
+      "hash": "79c1b58e",
+      "uk": "Боротися"
+    },
+    {
+      "hash": "b56a65db",
+      "uk": "Штовхати"
+    },
+    {
+      "hash": "5f4657a6",
+      "uk": "Підняти"
+    },
+    {
+      "hash": "fa4a6ef5",
+      "uk": "Досі ні"
+    }
+  ]
+}

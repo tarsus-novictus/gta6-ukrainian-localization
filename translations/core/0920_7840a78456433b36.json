@@ -1,0 +1,41 @@
+{
+  "source": "core",
+  "file": "0920_7840a78456433b36.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "7c52d48ab23412bc",
+  "entry_count": 8,
+  "entries": [
+    {
+      "hash": "8a338309",
+      "uk": "Твоя концентрація назавжди зросла ~BLIP_STYLE_PSI_SPECIAL_ABILITY~"
+    },
+    {
+      "hash": "c30b2f14",
+      "uk": "Відкрито новий комплект зброї на ранчо Роджерса ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    },
+    {
+      "hash": "25e7fa53",
+      "uk": "Відкрито новий ескіз татуювання, доступний у будь-якому салоні ~BLIP_STYLE_STORE_TATTOO~"
+    },
+    {
+      "hash": "93864fb5",
+      "uk": "Відкрито нову зброю, доступну в деяких магазинах «Аму-Нейшн» ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    },
+    {
+      "hash": "ca8021c1",
+      "uk": "Відкрито новий матеріал, який можна купити чи нанести в магазині тиру ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    },
+    {
+      "hash": "042f33a7",
+      "uk": "Відкрито нове комплект зброї для зброї в тирі «Гриффін» ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    },
+    {
+      "hash": "09ec97d2",
+      "uk": "Відкрито нове оздоблення для зброї в тирі «Гриффін» ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    },
+    {
+      "hash": "55a558ae",
+      "uk": "Відкрито нове оздоблення для зброї на ранчо Роджерса ~BLIP_STYLE_ACTIVITY_GUN_RANGE~"
+    }
+  ]
+}

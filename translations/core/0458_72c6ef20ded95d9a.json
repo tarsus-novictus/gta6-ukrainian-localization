@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0458_72c6ef20ded95d9a.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "65f963d8404f6b55",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "08e64595",
+      "uk": "НОВИЙ ПОЧАТОК?"
+    },
+    {
+      "hash": "b8e8a59b",
+      "uk": "ДАВНИМ-ДАВНО"
+    },
+    {
+      "hash": "b86eacaa",
+      "uk": "ВИЙТИ НА ПУБЛІКУ?"
+    },
+    {
+      "hash": "892ce4a3",
+      "uk": "РУССО?"
+    },
+    {
+      "hash": "140d20bc",
+      "uk": "Хосе?"
+    }
+  ]
+}

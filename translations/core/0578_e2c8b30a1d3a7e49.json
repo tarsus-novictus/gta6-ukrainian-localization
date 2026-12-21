@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0578_e2c8b30a1d3a7e49.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "268310defa3bcd71",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "d60dae47",
+      "uk": "Спробуй наступну ювелірну крамницю"
+    },
+    {
+      "hash": "5ba3221f",
+      "uk": "Вкради ~COLOR_MISSION_SIDE~перстень~s~"
+    },
+    {
+      "hash": "1e9970d2",
+      "uk": "~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Перстень «Ванджеліко»"
+    },
+    {
+      "hash": "a5b2a4f8",
+      "uk": "Пошукай перстень у сейфі"
+    },
+    {
+      "hash": "24d6dadb",
+      "uk": "Обшукай ювелірні крамниці в цьому ~COLOR_MISSION_SIDE~районі~s~"
+    },
+    {
+      "hash": "3de0bec3",
+      "uk": "Вейнінґ-Сендс"
+    }
+  ]
+}

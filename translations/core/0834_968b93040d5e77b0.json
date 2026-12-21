@@ -1,0 +1,361 @@
+{
+  "source": "core",
+  "file": "0834_968b93040d5e77b0.yldb",
+  "ngroups": 8,
+  "table_fingerprint": "6e9561b4d5e15d18",
+  "entry_count": 88,
+  "entries": [
+    {
+      "hash": "e21f581f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Цей мій, бери іншого!"
+    },
+    {
+      "hash": "56320c49",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Підійди ближче!"
+    },
+    {
+      "hash": "e74bcc50",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Куди вони поділися?"
+    },
+    {
+      "hash": "d95fa436",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Тобі кінець!"
+    },
+    {
+      "hash": "d3ef985a",
+      "uk": "Ну все! Га?"
+    },
+    {
+      "hash": "46bd681f",
+      "uk": "Ні, ні! Геть звідси!"
+    },
+    {
+      "hash": "d864c442",
+      "uk": "Ага, забирайся!"
+    },
+    {
+      "hash": "bcae6c3d",
+      "uk": "Ей! Що ти тут робиш?"
+    },
+    {
+      "hash": "d0fd8809",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Та нічого! Все нормально!"
+    },
+    {
+      "hash": "fb5a045d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Чув це?"
+    },
+    {
+      "hash": "f7cc3801",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Хтось іде! У нього пістолет!"
+    },
+    {
+      "hash": "995e044c",
+      "uk": "~sl:0.3~Ти. Йди геть. Не розумієш мене?"
+    },
+    {
+      "hash": "900e70de",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Хто цей мудак? Що йому треба?"
+    },
+    {
+      "hash": "47d530aa",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Усе закрийте!"
+    },
+    {
+      "hash": "dafb10f2",
+      "uk": "Я тебе, блядь, уб'ю, чуєш?"
+    },
+    {
+      "hash": "bb04c0d7",
+      "uk": "Я сказав, іди звідси! То йди!"
+    },
+    {
+      "hash": "e282b4f8",
+      "uk": "Ну ж бо. Іди нахуй."
+    },
+    {
+      "hash": "aebc44da",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Треба підмогу!"
+    },
+    {
+      "hash": "e9b61cff",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ходи сюди! Ми цю тварюку провчимо!"
+    },
+    {
+      "hash": "139d34bb",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Хтось вдерся!"
+    },
+    {
+      "hash": "6132b8c2",
+      "uk": "Ергх!"
+    },
+    {
+      "hash": "742bb919",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Я ж казав, ми надто палилися!"
+    },
+    {
+      "hash": "7cb05170",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Попався!"
+    },
+    {
+      "hash": "106e3127",
+      "uk": "Ну гаразд!"
+    },
+    {
+      "hash": "0499ad34",
+      "uk": "Ти мене не розумієш?"
+    },
+    {
+      "hash": "0c53c93d",
+      "uk": "Не зли мене..."
+    },
+    {
+      "hash": "884a754b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ну що знову? Сам нічого не можеш?"
+    },
+    {
+      "hash": "0598fd1d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Сюди! Хтось вдерся!"
+    },
+    {
+      "hash": "80125119",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Усі сюди!"
+    },
+    {
+      "hash": "405a852f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Вони тут!"
+    },
+    {
+      "hash": "77dba965",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Де вони?"
+    },
+    {
+      "hash": "7a38211d",
+      "uk": "Тепер іди, зрозумів?"
+    },
+    {
+      "hash": "e772751a",
+      "uk": "Ей! Що ти тут робиш?"
+    },
+    {
+      "hash": "7173c969",
+      "uk": "Так чи інакше..."
+    },
+    {
+      "hash": "8c7c6de8",
+      "uk": "Тепер тобі нікуди дітися!"
+    },
+    {
+      "hash": "024b19e3",
+      "uk": "Годі ховатися, маля!"
+    },
+    {
+      "hash": "a7f731bb",
+      "uk": "Та йдіть ви всі до біса!"
+    },
+    {
+      "hash": "aabb6992",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Тут щось сталося!"
+    },
+    {
+      "hash": "76a7f9ab",
+      "uk": "Тепер ти мене розумієш?"
+    },
+    {
+      "hash": "83317987",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Що це?"
+    },
+    {
+      "hash": "a79285ca",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: О ні... Це кепсько..."
+    },
+    {
+      "hash": "c8ab6217",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Обережно! Хімікати! Лайно!"
+    },
+    {
+      "hash": "866baa2a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ще один ворог!"
+    },
+    {
+      "hash": "d8ff9607",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Хтось їх бачить? Здається, вони пішли."
+    },
+    {
+      "hash": "528cf211",
+      "uk": "Ну все, тобі кінець!"
+    },
+    {
+      "hash": "4ccb563c",
+      "uk": "Розумієш чи ні? Геть!"
+    },
+    {
+      "hash": "eac6b649",
+      "uk": "Ти дурний? Га?"
+    },
+    {
+      "hash": "5d172235",
+      "uk": "Ей! Тобі тут не можна!"
+    },
+    {
+      "hash": "acb8ee62",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Допоможи знайти цього злочинця!"
+    },
+    {
+      "hash": "6c6d7604",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Пильнуй... Щось тут коїться..."
+    },
+    {
+      "hash": "8ca21e31",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Що там?"
+    },
+    {
+      "hash": "36815260",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ходи, допоможи шукати!"
+    },
+    {
+      "hash": "cd46566d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Що?"
+    },
+    {
+      "hash": "ee8a6a23",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Тут хтось є!"
+    },
+    {
+      "hash": "8f46ce2b",
+      "uk": "~sl:0.5~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Пофіг."
+    },
+    {
+      "hash": "82e5d68d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Лайно! Це федерал?"
+    },
+    {
+      "hash": "294b52c1",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Доженіть тих людей!"
+    },
+    {
+      "hash": "f7988a95",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Хапай його!"
+    },
+    {
+      "hash": "23ee82c6",
+      "uk": "Не тікай! Я ще не закінчив!"
+    },
+    {
+      "hash": "372eaeac",
+      "uk": "Ей! Ні!"
+    },
+    {
+      "hash": "8850b2c3",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ей, он вони!"
+    },
+    {
+      "hash": "330baea6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Годі! Припиняємо пошуки, все!"
+    },
+    {
+      "hash": "88a44af6",
+      "uk": "Виходь!"
+    },
+    {
+      "hash": "63b04edc",
+      "uk": "Я не розумію твого дурного акценту. Іди далі."
+    },
+    {
+      "hash": "007b672f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Боже! Я їх загубив!"
+    },
+    {
+      "hash": "ad45ab4c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Лайно... Роккі щось казав?"
+    },
+    {
+      "hash": "4b32ab0b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Не дайте їм поїхати!"
+    },
+    {
+      "hash": "022e3f11",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Га? Я їх не бачу!"
+    },
+    {
+      "hash": "4415634a",
+      "uk": "Більше не повторюватимемо!"
+    },
+    {
+      "hash": "3181cb43",
+      "uk": "Вам усім краще піти, зрозуміли?"
+    },
+    {
+      "hash": "f4767332",
+      "uk": "Що? Ти хто?"
+    },
+    {
+      "hash": "9e458f31",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ходи глянь!"
+    },
+    {
+      "hash": "4d84e335",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ей, ти це бачив?"
+    },
+    {
+      "hash": "3aaa1334",
+      "uk": "Ей! Що ти тут робиш?"
+    },
+    {
+      "hash": "c1221fc1",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Відійди!"
+    },
+    {
+      "hash": "74eca7bc",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ні! Вони втекли!"
+    },
+    {
+      "hash": "1d398385",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Не дай їй утекти!"
+    },
+    {
+      "hash": "41ccc7d1",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: За ними!"
+    },
+    {
+      "hash": "25e18fac",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Я їх знайшов!"
+    },
+    {
+      "hash": "3b14d7be",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: От знайду їх..."
+    },
+    {
+      "hash": "66f89792",
+      "uk": "~sl:0.4~Ще один нарік!"
+    },
+    {
+      "hash": "aef847e7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Сюди! Мені потрібна допомога!"
+    },
+    {
+      "hash": "d24d1bac",
+      "uk": "Ти! Стій! Негайно!"
+    },
+    {
+      "hash": "20977bd4",
+      "uk": "Ей! Як ви всі сюди потрапили?"
+    },
+    {
+      "hash": "f548bff4",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Розійдіться й знайдіть їх!"
+    },
+    {
+      "hash": "2f34bf82",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Філіппінською: Ей! Сюди!"
+    },
+    {
+      "hash": "2df09bdf",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Що щойно сталося?"
+    },
+    {
+      "hash": "24e337cf",
+      "uk": "Або йдеш, або тобі дістанеться, ясно?"
+    }
+  ]
+}

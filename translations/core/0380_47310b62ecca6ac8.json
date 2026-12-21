@@ -1,0 +1,37 @@
+{
+  "source": "core",
+  "file": "0380_47310b62ecca6ac8.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ffa48ecca2db3565",
+  "entry_count": 7,
+  "entries": [
+    {
+      "hash": "51b6e028",
+      "uk": "Собаки"
+    },
+    {
+      "hash": "fb1ce04e",
+      "uk": "Погладити"
+    },
+    {
+      "hash": "b3dfed19",
+      "uk": "Крутий пес"
+    },
+    {
+      "hash": "ef65a79a",
+      "uk": "Запитати"
+    },
+    {
+      "hash": "fb8e58a6",
+      "uk": "Попрощатися"
+    },
+    {
+      "hash": "9ef5d4f1",
+      "uk": "Відмовитися"
+    },
+    {
+      "hash": "c9cb36c7",
+      "uk": "Підвезти?"
+    }
+  ]
+}

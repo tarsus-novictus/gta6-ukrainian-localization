@@ -1,0 +1,33 @@
+{
+  "source": "story000",
+  "file": "0624_a6eed75c7d8fa021.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ec8a17e0cbedca80",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "fe793c12",
+      "uk": "Вже все?"
+    },
+    {
+      "hash": "93822b57",
+      "uk": "Коли на діло?"
+    },
+    {
+      "hash": "e72f3b26",
+      "uk": "Що смішного?"
+    },
+    {
+      "hash": "40dbe082",
+      "uk": "Прийняв душ?"
+    },
+    {
+      "hash": "b397c8a4",
+      "uk": "Не напружуйся"
+    },
+    {
+      "hash": "811671f6",
+      "uk": "Не так уже й смішно"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0311_6bd7ba4358ef83bd.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ab12844b1aafd950",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "c68a91c1",
+      "uk": "Ти живий..."
+    },
+    {
+      "hash": "eb794ab9",
+      "uk": "Перегляди"
+    },
+    {
+      "hash": "d63b178c",
+      "uk": "Досі стрімиш?"
+    },
+    {
+      "hash": "316dc3f5",
+      "uk": "Ти в порядку?"
+    }
+  ]
+}

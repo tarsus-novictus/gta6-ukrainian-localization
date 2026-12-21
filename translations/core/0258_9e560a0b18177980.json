@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0258_9e560a0b18177980.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "d1f5ab2782001154",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "073e7810",
+      "uk": "Висміяти"
+    },
+    {
+      "hash": "49050bc2",
+      "uk": "Ти як?"
+    },
+    {
+      "hash": "d02b82be",
+      "uk": "Ти в порядку?"
+    }
+  ]
+}

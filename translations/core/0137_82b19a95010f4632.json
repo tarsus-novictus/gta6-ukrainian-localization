@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0137_82b19a95010f4632.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "cc6215fec96f1333",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "2ff34727",
+      "uk": "Дати грошей (~1$~)"
+    },
+    {
+      "hash": "36d6208b",
+      "uk": "Зробити комплімент"
+    }
+  ]
+}

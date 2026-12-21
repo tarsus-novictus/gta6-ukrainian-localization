@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0283_5856d27e856a9df3.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "5448b077f15fbfac",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "2196ae70",
+      "uk": "Дражнити"
+    },
+    {
+      "hash": "5294752f",
+      "uk": "Спокійна зміна?"
+    },
+    {
+      "hash": "5bb3c720",
+      "uk": "Можливо"
+    },
+    {
+      "hash": "90658872",
+      "uk": "Не треба"
+    }
+  ]
+}

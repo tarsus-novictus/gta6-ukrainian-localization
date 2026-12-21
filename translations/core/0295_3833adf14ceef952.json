@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0295_3833adf14ceef952.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "713c915a3d77c697",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "77a4c372",
+      "uk": "Піти в рехаб"
+    },
+    {
+      "hash": "8eddb111",
+      "uk": "Протверезіти"
+    },
+    {
+      "hash": "f952a15c",
+      "uk": "Дати гроші (~1$~)"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0009_589661bd9d35a06f.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "1c6beab494f22ff8",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "7b3a3f75",
+      "uk": "Пограбуйте ~o~сейфи~s~"
+    },
+    {
+      "hash": "69639bc8",
+      "uk": "Залиште ~o~особняк~s~"
+    },
+    {
+      "hash": "7bd840b1",
+      "uk": "Пограбуйте ~o~особняк~s~"
+    }
+  ]
+}

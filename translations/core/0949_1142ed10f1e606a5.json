@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0949_1142ed10f1e606a5.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ae73067dd9a43a7a",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "95d69061",
+      "uk": "Застосувати силу"
+    },
+    {
+      "hash": "4828ae28",
+      "uk": "Боротися"
+    },
+    {
+      "hash": "1e51cda4",
+      "uk": "Ніж"
+    },
+    {
+      "hash": "968c62df",
+      "uk": "Зброя"
+    },
+    {
+      "hash": "20db11ce",
+      "uk": "Стягнути"
+    }
+  ]
+}

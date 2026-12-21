@@ -1,0 +1,33 @@
+{
+  "source": "story000",
+  "file": "0249_183be75798688d49.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "58daacbfd765e8fc",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "3dc80c2a",
+      "uk": "Щасти"
+    },
+    {
+      "hash": "4c159355",
+      "uk": "Спокійніше"
+    },
+    {
+      "hash": "8e953365",
+      "uk": "Ми вже приїхали?"
+    },
+    {
+      "hash": "80d797ea",
+      "uk": "Ти бісиш"
+    },
+    {
+      "hash": "f340c8e1",
+      "uk": "Угу..."
+    },
+    {
+      "hash": "cfcf01fe",
+      "uk": "М-гм..."
+    }
+  ]
+}

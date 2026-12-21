@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0275_e7e0e9ed9a1e615e.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ba7099b4a8f0c5ce",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "73d41a4a",
+      "uk": "Продавець"
+    },
+    {
+      "hash": "f5dafaa7",
+      "uk": "На вигляд усе нормально"
+    },
+    {
+      "hash": "cacc82ac",
+      "uk": "Запропонувати допомогу"
+    },
+    {
+      "hash": "24a523ae",
+      "uk": "Злодій"
+    }
+  ]
+}

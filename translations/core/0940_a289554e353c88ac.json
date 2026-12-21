@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0940_a289554e353c88ac.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "05a5b4df2fd476fb",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "f9eb0d46",
+      "uk": "Підводні знахідки"
+    },
+    {
+      "hash": "2d9f1261",
+      "uk": "Пам'ятки WAiNK"
+    },
+    {
+      "hash": "87b1cd34",
+      "uk": "Дивовижі WAiNK"
+    },
+    {
+      "hash": "e6772fa7",
+      "uk": "Теги No Flusher"
+    },
+    {
+      "hash": "303195a5",
+      "uk": "Скульптури WAiNK"
+    },
+    {
+      "hash": "79f39fe1",
+      "uk": "Підводні дивовижі"
+    }
+  ]
+}

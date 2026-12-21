@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0129_cd945d10f27a7351.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "d19f99b8d9396e5c",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "79d6d320",
+      "uk": "Переключіться на Джейсона, щоб розпочати цю медитацію"
+    },
+    {
+      "hash": "d9d4916b",
+      "uk": "~BLIP_PICKER_JASON~ Медитувати"
+    }
+  ]
+}

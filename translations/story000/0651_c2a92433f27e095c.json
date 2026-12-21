@@ -1,0 +1,21 @@
+{
+  "source": "story000",
+  "file": "0651_c2a92433f27e095c.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "3ecbe141fe5ed21c",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "e6c93715",
+      "uk": "Йобана ти тварюка!"
+    },
+    {
+      "hash": "aeedc926",
+      "uk": "Йобана срань!"
+    },
+    {
+      "hash": "c1286d9b",
+      "uk": "Срань!"
+    }
+  ]
+}

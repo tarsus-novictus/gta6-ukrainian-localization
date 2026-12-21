@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0011_7e98784d0560588e.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "133405d5b41beb39",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "27373a1f",
+      "uk": "Постійний клієнт?"
+    },
+    {
+      "hash": "e4b4f46b",
+      "uk": "Треба сир"
+    },
+    {
+      "hash": "2faaf400",
+      "uk": "Замовити сир"
+    },
+    {
+      "hash": "2ee363ee",
+      "uk": "Приємний клієнт"
+    },
+    {
+      "hash": "1aa206cc",
+      "uk": "Образити"
+    },
+    {
+      "hash": "2a7047fc",
+      "uk": "Сир?"
+    }
+  ]
+}

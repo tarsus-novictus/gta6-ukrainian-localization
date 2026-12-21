@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0130_afe7d925806a294b.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "ddae200998718ef3",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "8b69836c",
+      "uk": "Бувай"
+    },
+    {
+      "hash": "d3ce6d00",
+      "uk": "Просто відео"
+    },
+    {
+      "hash": "05db2bc9",
+      "uk": "Замовкни"
+    },
+    {
+      "hash": "b7763da6",
+      "uk": "Нікому не цікаво"
+    },
+    {
+      "hash": "85b76dda",
+      "uk": "До біса твоє відео"
+    },
+    {
+      "hash": "c4d15699",
+      "uk": "Спокійно"
+    }
+  ]
+}

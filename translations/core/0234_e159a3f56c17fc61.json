@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0234_e159a3f56c17fc61.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "971605e7e4fafccb",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "2755e935",
+      "uk": "Ворота"
+    },
+    {
+      "hash": "1bf97ee9",
+      "uk": "Гаражні ворота"
+    }
+  ]
+}

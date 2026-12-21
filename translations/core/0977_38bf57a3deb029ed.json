@@ -1,0 +1,313 @@
+{
+  "source": "core",
+  "file": "0977_38bf57a3deb029ed.yldb",
+  "ngroups": 8,
+  "table_fingerprint": "85fb697614d3fb44",
+  "entry_count": 76,
+  "entries": [
+    {
+      "hash": "ed170c0e",
+      "uk": "~sl:0.7~Та роби вже, сцикуне!"
+    },
+    {
+      "hash": "4db2646e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не можу до них дістатися!"
+    },
+    {
+      "hash": "adc3a47c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ближче! Ближче!"
+    },
+    {
+      "hash": "d8aa9843",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Сучі діти..."
+    },
+    {
+      "hash": "6cbea870",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] До мене! До мене!"
+    },
+    {
+      "hash": "6ac9247d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Пильнуйте!"
+    },
+    {
+      "hash": "7f58ac2c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Беріть її зараз!"
+    },
+    {
+      "hash": "454b440a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Підмога потрібна?"
+    },
+    {
+      "hash": "d632ac7e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ну ж бо, покажись..."
+    },
+    {
+      "hash": "346ca0ae",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не випускайте того мужика з поля зору!"
+    },
+    {
+      "hash": "b51cd0ed",
+      "uk": "~sl:0.9~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Бля! Мене підстрелили!"
+    },
+    {
+      "hash": "3066c8d6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] А-а... Якого біса?"
+    },
+    {
+      "hash": "e119b8f5",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ану відійди!"
+    },
+    {
+      "hash": "b55c60e4",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не розумію! Як це, бля, відбувається?"
+    },
+    {
+      "hash": "83f14c87",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ціль у броні!"
+    },
+    {
+      "hash": "0403ccae",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] На цілі бронежилет!"
+    },
+    {
+      "hash": "5b9378e7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ось іще один!"
+    },
+    {
+      "hash": "4ef630e8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Сука! Надто швидко!"
+    },
+    {
+      "hash": "bef468ee",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Зупиніть ту довбану тачку!"
+    },
+    {
+      "hash": "f68198f4",
+      "uk": "Виходьте, виходьте!"
+    },
+    {
+      "hash": "751604d7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Пішли!"
+    },
+    {
+      "hash": "183de56b",
+      "uk": "Херня! Довбана херня!"
+    },
+    {
+      "hash": "2edf813c",
+      "uk": "~sl:0.4~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] От же бляха!"
+    },
+    {
+      "hash": "a10f9115",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Перекрийте там!"
+    },
+    {
+      "hash": "8f1ded26",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] За мною!"
+    },
+    {
+      "hash": "da5f1d4d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Де вони ховаються?"
+    },
+    {
+      "hash": "79dd4173",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Здохни!"
+    },
+    {
+      "hash": "0eae6d05",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ціль он там!"
+    },
+    {
+      "hash": "07ad1503",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Що відбувається?"
+    },
+    {
+      "hash": "3d29f950",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Хапайте їх!"
+    },
+    {
+      "hash": "de81f1f0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] А-а... Дурнувате, бля, місце для смерті..."
+    },
+    {
+      "hash": "737321ef",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Де я?"
+    },
+    {
+      "hash": "163e85da",
+      "uk": "Тікати нікуди! Здавайся!"
+    },
+    {
+      "hash": "440971f2",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не зупиняйтесь! Ще не все!"
+    },
+    {
+      "hash": "5b8485fc",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не дайте цьому мудаку зайти з тилу!"
+    },
+    {
+      "hash": "594a8180",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не спускайте очей із цілі!"
+    },
+    {
+      "hash": "d17c41be",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Беріть його!"
+    },
+    {
+      "hash": "387fe5ba",
+      "uk": "Здавайтеся вже, пані!"
+    },
+    {
+      "hash": "a2427e26",
+      "uk": "Бля, оця довбана дівка!"
+    },
+    {
+      "hash": "ca57b218",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Хтось бачить дівчину?"
+    },
+    {
+      "hash": "67a7ce4c",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Хтось бачить того мужика?"
+    },
+    {
+      "hash": "454a0e64",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Тобі кінець! Кінець!"
+    },
+    {
+      "hash": "3bbcc273",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Майже дістались! Ми вже близько!"
+    },
+    {
+      "hash": "eb983e1e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Вони всі там?"
+    },
+    {
+      "hash": "4ac00a69",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ніхто їх не бачить? Серйозно?"
+    },
+    {
+      "hash": "8c4d0e79",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Біжи до мамці!"
+    },
+    {
+      "hash": "3c5d0202",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Перекрийте все!"
+    },
+    {
+      "hash": "48744a8b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Живою брати не обов'язково!"
+    },
+    {
+      "hash": "c74fbac5",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Іди до біса!"
+    },
+    {
+      "hash": "9bbe56b5",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Тут я впораюсь, бери другого!"
+    },
+    {
+      "hash": "7ffa4ee7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Зараз! Рушай!"
+    },
+    {
+      "hash": "7be7c6ba",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ну ж бо, ну ж бо, ну ж бо!"
+    },
+    {
+      "hash": "62a12ad3",
+      "uk": "Вічно не ховатимешся!"
+    },
+    {
+      "hash": "2b55029e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Куди вони поділись?"
+    },
+    {
+      "hash": "3ffa5aa8",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Тоді здихай!"
+    },
+    {
+      "hash": "6017928f",
+      "uk": "~sl:1.6~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Що сталося?"
+    },
+    {
+      "hash": "89061eb8",
+      "uk": "~sl:0.5~Відчуваєш?"
+    },
+    {
+      "hash": "81ae3b34",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Той мужик уміє стріляти... Обережно!"
+    },
+    {
+      "hash": "93c95346",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ні!"
+    },
+    {
+      "hash": "55d0f37b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Загубив з очей! Де другий?"
+    },
+    {
+      "hash": "843e4b4f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] За ними!"
+    },
+    {
+      "hash": "99861328",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Іди нахрін!"
+    },
+    {
+      "hash": "762ac338",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Ви всі наступні!"
+    },
+    {
+      "hash": "0d50cf3e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Покажи їм, хто ти!"
+    },
+    {
+      "hash": "1991fb3a",
+      "uk": "А-а! Сука!"
+    },
+    {
+      "hash": "3ed09fde",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Допоможіть хто-небудь!"
+    },
+    {
+      "hash": "2cc313e0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Приберіть їх! Уперед!"
+    },
+    {
+      "hash": "2e27a7e3",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Бля! Я промахнувся!"
+    },
+    {
+      "hash": "e8559fa0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Тримайтесь купи!"
+    },
+    {
+      "hash": "dccdb7f6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Не дайте їм утекти!"
+    },
+    {
+      "hash": "9ff1d3b5",
+      "uk": "Чувак, тобі пиздець!"
+    },
+    {
+      "hash": "fc0abfda",
+      "uk": "Готовий здохнути?"
+    },
+    {
+      "hash": "5c114ff3",
+      "uk": "~sl:0.5~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Тобі пиздець!"
+    },
+    {
+      "hash": "1292b3ea",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Я всередині!"
+    },
+    {
+      "hash": "58adcfb9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Сюди! Сюди!"
+    },
+    {
+      "hash": "1b2e5fc2",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~[невідомою мовою] Бачу ціль!"
+    }
+  ]
+}

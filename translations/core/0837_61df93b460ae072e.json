@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0837_61df93b460ae072e.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "5f9c8ab81d485834",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "e0d40764",
+      "uk": "Crawler був покинутий."
+    },
+    {
+      "hash": "926155c7",
+      "uk": "Crawler було знищено."
+    }
+  ]
+}

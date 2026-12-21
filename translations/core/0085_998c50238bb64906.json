@@ -1,0 +1,41 @@
+{
+  "source": "core",
+  "file": "0085_998c50238bb64906.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "c66e3bb5acbe5bd5",
+  "entry_count": 8,
+  "entries": [
+    {
+      "hash": "1da7cf00",
+      "uk": "Вирватися"
+    },
+    {
+      "hash": "c2d32e52",
+      "uk": "Ні, дякую"
+    },
+    {
+      "hash": "4ea07f02",
+      "uk": "Нічого"
+    },
+    {
+      "hash": "065bd661",
+      "uk": "Заздриш?"
+    },
+    {
+      "hash": "4e558089",
+      "uk": "Коментар"
+    },
+    {
+      "hash": "26c358e3",
+      "uk": "Робот"
+    },
+    {
+      "hash": "bdc4ca9d",
+      "uk": "Без поняття"
+    },
+    {
+      "hash": "ebc0d1ce",
+      "uk": "Повіриш?"
+    }
+  ]
+}

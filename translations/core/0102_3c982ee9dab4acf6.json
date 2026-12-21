@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0102_3c982ee9dab4acf6.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "a344bc71b8646991",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "05b83d00",
+      "uk": "Заздриш?"
+    },
+    {
+      "hash": "0187caa7",
+      "uk": "Як я виглядаю?"
+    },
+    {
+      "hash": "cf0211b6",
+      "uk": "Збрати приз"
+    }
+  ]
+}

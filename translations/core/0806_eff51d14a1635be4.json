@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0806_eff51d14a1635be4.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "a18733bf32ee0d81",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "fe75e5fe",
+      "uk": "Хороший банк..."
+    },
+    {
+      "hash": "734d0dea",
+      "uk": "Грабіжники..."
+    },
+    {
+      "hash": "0f9588b5",
+      "uk": "Гарний банк..."
+    }
+  ]
+}

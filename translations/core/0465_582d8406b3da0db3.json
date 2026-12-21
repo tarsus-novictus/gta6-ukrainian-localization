@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0465_582d8406b3da0db3.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "8e25a2199d4b88c5",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "9786f347",
+      "uk": "Повернути гаманець"
+    },
+    {
+      "hash": "e9f34fbf",
+      "uk": "Дати гроші"
+    },
+    {
+      "hash": "14cd8f8e",
+      "uk": "Дати грошей (~1$~)"
+    },
+    {
+      "hash": "4f1387b2",
+      "uk": "Вимагати гаманець"
+    }
+  ]
+}

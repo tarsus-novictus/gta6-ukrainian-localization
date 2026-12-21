@@ -1,0 +1,25 @@
+{
+  "source": "story000",
+  "file": "0101_f6fa617b70b3b67c.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "3d1dfc137ae8821e",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "24ef3d35",
+      "uk": "Мутована полуниця"
+    },
+    {
+      "hash": "65f8d66f",
+      "uk": "Газованка Médaillon"
+    },
+    {
+      "hash": "f4fb87a5",
+      "uk": "Сире м'ясо"
+    },
+    {
+      "hash": "b1162090",
+      "uk": "Капучино"
+    }
+  ]
+}

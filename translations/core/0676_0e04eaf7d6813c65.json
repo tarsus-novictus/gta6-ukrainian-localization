@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0676_0e04eaf7d6813c65.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "fd0b48947a6a2c5d",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "de6d0254",
+      "uk": "~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~Годинник Кроукс"
+    },
+    {
+      "hash": "c7846943",
+      "uk": "Спробуйте наступну ювелірну крамницю"
+    },
+    {
+      "hash": "ebb5b909",
+      "uk": "Вкрадіть ~COLOR_MISSION_SIDE~годинник~s~"
+    },
+    {
+      "hash": "5dacb247",
+      "uk": "Обшукайте ювелірні крамниці в цій ~COLOR_MISSION_SIDE~місцевості~s~"
+    },
+    {
+      "hash": "7ecf094e",
+      "uk": "Район декору"
+    },
+    {
+      "hash": "568497b9",
+      "uk": "Пошукайте годинник у сейфі"
+    }
+  ]
+}

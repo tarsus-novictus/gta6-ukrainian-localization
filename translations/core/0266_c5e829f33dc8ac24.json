@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0266_c5e829f33dc8ac24.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "d144010e731a638d",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "3ca02f11",
+      "uk": "Сейф"
+    },
+    {
+      "hash": "c1a83ce5",
+      "uk": "Гвинтівка"
+    },
+    {
+      "hash": "62a7c1f5",
+      "uk": "Сумка з готівкою"
+    }
+  ]
+}

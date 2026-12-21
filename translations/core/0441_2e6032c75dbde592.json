@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0441_2e6032c75dbde592.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "11f1cf3a71c28973",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "9a7f5f04",
+      "uk": "Паттер"
+    },
+    {
+      "hash": "6b89e852",
+      "uk": "Драйвер"
+    },
+    {
+      "hash": "0ac1b8f5",
+      "uk": "Ведж"
+    }
+  ]
+}

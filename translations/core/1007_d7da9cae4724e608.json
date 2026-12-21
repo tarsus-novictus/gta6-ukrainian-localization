@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "1007_d7da9cae4724e608.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "7a323e7322ef24e7",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "c06d2335",
+      "uk": "Укради ~COLOR_MISSION_SIDE~намисто~s~"
+    },
+    {
+      "hash": "97b3a573",
+      "uk": "Пошукай намисто в магазині"
+    },
+    {
+      "hash": "ab8ca53d",
+      "uk": "Обшукай магазини в ~COLOR_MISSION_SIDE~районі~s~"
+    },
+    {
+      "hash": "ee06d542",
+      "uk": "Рокрідж"
+    },
+    {
+      "hash": "3aa651a9",
+      "uk": "~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Ґолд Бламер"
+    },
+    {
+      "hash": "476802bc",
+      "uk": "Спробуй у наступному магазині"
+    }
+  ]
+}

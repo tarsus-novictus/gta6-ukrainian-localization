@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0185_978612ae4a09543d.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "63bc41a9773a081b",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "aae61015",
+      "uk": "Ви можете помістити продукти у свій багажник ~BLIP_STYLE_PERSONAL_VEHICLE~, щоб відвезти їх додому ~1b~"
+    },
+    {
+      "hash": "c96d0f59",
+      "uk": "Віднесіть продукти на кухню"
+    }
+  ]
+}

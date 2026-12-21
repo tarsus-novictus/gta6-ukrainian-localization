@@ -1,0 +1,25 @@
+{
+  "source": "core",
+  "file": "0186_f528b8be34845d8e.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "55cf4910e00915e6",
+  "entry_count": 4,
+  "entries": [
+    {
+      "hash": "54d32e3c",
+      "uk": "Вдарити ~o~продавця~s~"
+    },
+    {
+      "hash": "9a1ab545",
+      "uk": "Пограбувати"
+    },
+    {
+      "hash": "643b0834",
+      "uk": "Просто купуй"
+    },
+    {
+      "hash": "3bc3482a",
+      "uk": "Прийняти пропозицію"
+    }
+  ]
+}

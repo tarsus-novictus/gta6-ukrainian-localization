@@ -1,0 +1,33 @@
+{
+  "source": "core",
+  "file": "0994_95dd3b37ac23a9f4.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "3b4a04177ebd5701",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "7cda266f",
+      "uk": "Біжіть!"
+    },
+    {
+      "hash": "cdb5f72f",
+      "uk": "Назад..."
+    },
+    {
+      "hash": "b81ed417",
+      "uk": "Привітатися"
+    },
+    {
+      "hash": "98eaa92c",
+      "uk": "Балаклава"
+    },
+    {
+      "hash": "db5b0989",
+      "uk": "Було весело!"
+    },
+    {
+      "hash": "87ec9eb0",
+      "uk": "Не втручайся"
+    }
+  ]
+}

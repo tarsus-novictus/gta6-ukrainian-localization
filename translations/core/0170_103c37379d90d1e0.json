@@ -1,0 +1,305 @@
+{
+  "source": "core",
+  "file": "0170_103c37379d90d1e0.yldb",
+  "ngroups": 8,
+  "table_fingerprint": "2e20e4daa77f3a1c",
+  "entry_count": 74,
+  "entries": [
+    {
+      "hash": "c63b803d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Цей довбаний тип... спершу вбийте його!"
+    },
+    {
+      "hash": "e97f902a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Бля... Це божевілля!"
+    },
+    {
+      "hash": "23ad204a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Нумо, ходімо!"
+    },
+    {
+      "hash": "8fb47847",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де Скендер?"
+    },
+    {
+      "hash": "29881458",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Шукайте щілини в броні!"
+    },
+    {
+      "hash": "1301bc03",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Рушайте! Схопіть їх!"
+    },
+    {
+      "hash": "9e89440f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Наздоженіть його!"
+    },
+    {
+      "hash": "a3c6d06e",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Рушайте за ними!"
+    },
+    {
+      "hash": "94a20c75",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де ціль?"
+    },
+    {
+      "hash": "a225c012",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Ставайте в стрій!"
+    },
+    {
+      "hash": "d61464aa",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Бля! Хай хтось припинить мої страждання!"
+    },
+    {
+      "hash": "f7ec70ba",
+      "uk": "Не дурій!"
+    },
+    {
+      "hash": "15f384d7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Тисніть! Тисніть!"
+    },
+    {
+      "hash": "820ddcfa",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Фатміре! Ліворуч від тебе!"
+    },
+    {
+      "hash": "5bda78fc",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Жилет! Цілься вище!"
+    },
+    {
+      "hash": "d6798cc6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Ще один! Тут!"
+    },
+    {
+      "hash": "dd60a098",
+      "uk": "Тобі кінець, чоловіче!"
+    },
+    {
+      "hash": "f60c44ae",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Я прикрию!"
+    },
+    {
+      "hash": "3e9e84a6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де вони..."
+    },
+    {
+      "hash": "19c9dd1b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Зосередься на дівчині!"
+    },
+    {
+      "hash": "802ba547",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де той тип?"
+    },
+    {
+      "hash": "68dba502",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Не можу до них дістатися!"
+    },
+    {
+      "hash": "a0a81116",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Що таке? Стріляй! Стріляй!"
+    },
+    {
+      "hash": "c132312d",
+      "uk": "Розділіть їх!"
+    },
+    {
+      "hash": "1c26912d",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Позаду тебе!"
+    },
+    {
+      "hash": "d1fa3d0b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Бля! Вони зникли!"
+    },
+    {
+      "hash": "0d8f714b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Куди вони поділися?"
+    },
+    {
+      "hash": "3b5c2d79",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де вони?"
+    },
+    {
+      "hash": "5a48c93a",
+      "uk": "Гаразд, рушаймо!"
+    },
+    {
+      "hash": "e8de7513",
+      "uk": "Гей! Ні!"
+    },
+    {
+      "hash": "d91c25fe",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Зосередься на тому типі!"
+    },
+    {
+      "hash": "75e38da1",
+      "uk": "Вони тебе, бля, знайдуть!"
+    },
+    {
+      "hash": "6b3f0581",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Та пішов ти!"
+    },
+    {
+      "hash": "80cbf1c3",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~У мене влучили! Бля!"
+    },
+    {
+      "hash": "e63459d6",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Назад! Відступаємо!"
+    },
+    {
+      "hash": "c6c0f1e0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Треба з цим покінчити!"
+    },
+    {
+      "hash": "d67585c4",
+      "uk": "Вставай! Вставай!"
+    },
+    {
+      "hash": "30e2c5f7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Рухайтеся! Вони на колесах!"
+    },
+    {
+      "hash": "7477f1d4",
+      "uk": "Попрощайся!"
+    },
+    {
+      "hash": "0ec4c9f4",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Та пішли ви всі!"
+    },
+    {
+      "hash": "68aaad87",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Я тебе вб'ю!"
+    },
+    {
+      "hash": "f43d098c",
+      "uk": "~sl:0.6~Що тепер робитимеш?"
+    },
+    {
+      "hash": "190231f6",
+      "uk": "~sl:0.4~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Я тебе дістав!"
+    },
+    {
+      "hash": "2d8719d9",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Їбав я твою матір!"
+    },
+    {
+      "hash": "960cedb3",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Просто стріляй!"
+    },
+    {
+      "hash": "bb460a35",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Допоможіть!"
+    },
+    {
+      "hash": "1c17f247",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Бля! Я свого загубив!"
+    },
+    {
+      "hash": "c4593212",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Цей мій! Бери другого!"
+    },
+    {
+      "hash": "9952264b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Заходимо!"
+    },
+    {
+      "hash": "5d7bf23d",
+      "uk": "Ви оточені!"
+    },
+    {
+      "hash": "1d6b1e06",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Нумо закінчимо це!"
+    },
+    {
+      "hash": "df726a75",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Так, у тебе вийшло!"
+    },
+    {
+      "hash": "62627e12",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Негайно все перекрийте!"
+    },
+    {
+      "hash": "d19a62e7",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Де дівчина?"
+    },
+    {
+      "hash": "64efa2be",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~У тебе влучили?"
+    },
+    {
+      "hash": "4af86ed0",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Прикрий мене!"
+    },
+    {
+      "hash": "a2a4fa86",
+      "uk": "Молися, жіночко!"
+    },
+    {
+      "hash": "4b0fb6db",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Та пішов ти!"
+    },
+    {
+      "hash": "9a6ecacb",
+      "uk": "~sl:0.8~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Що... Хто це зробив?"
+    },
+    {
+      "hash": "e644a6bf",
+      "uk": "Он там!"
+    },
+    {
+      "hash": "675e073f",
+      "uk": "~sl:0.7~Довбаний американський мудак!"
+    },
+    {
+      "hash": "4446eb4a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Як... Що?"
+    },
+    {
+      "hash": "87759704",
+      "uk": "~sl:2.4~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Що це було?!"
+    },
+    {
+      "hash": "9db4071b",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Чорт!"
+    },
+    {
+      "hash": "68407f4b",
+      "uk": "Цей мій! Бери того!"
+    },
+    {
+      "hash": "57220723",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Перезаряджай!"
+    },
+    {
+      "hash": "9024f774",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Швидше!"
+    },
+    {
+      "hash": "c8895708",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Усе! Ми всіх загубили!"
+    },
+    {
+      "hash": "34896325",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Не загуби її!"
+    },
+    {
+      "hash": "ac710775",
+      "uk": "~sl:0.4~Побачимось у пеклі!"
+    },
+    {
+      "hash": "bef2f360",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Куди ти йдеш?"
+    },
+    {
+      "hash": "1d9beb4f",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Ось тут! Дивись!"
+    },
+    {
+      "hash": "33098f9a",
+      "uk": "~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Довбана дівчина... заваліть її!"
+    },
+    {
+      "hash": "03fb3f8a",
+      "uk": "~sl:0.4~~COLOR_SUBTITLE_FOREIGN_DIALOGUE~Бля... ай!"
+    }
+  ]
+}

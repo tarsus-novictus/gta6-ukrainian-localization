@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0638_8ba1404789ee6de9.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "eff13221231aa2c1",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "f19c7276",
+      "uk": "Це збіг!"
+    },
+    {
+      "hash": "ea31df88",
+      "uk": "У вас збіг із ~1~"
+    }
+  ]
+}

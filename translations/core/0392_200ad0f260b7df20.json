@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0392_200ad0f260b7df20.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "cf97c7a4af14badb",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "6ef00409",
+      "uk": "Поверніться в салон, коли у вас буде достатньо грошей."
+    },
+    {
+      "hash": "7db221eb",
+      "uk": "Змініть зачіску або бороду"
+    },
+    {
+      "hash": "7dc86bd5",
+      "uk": "Зверніться до ~o~перукаря~s~"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "1006_6b65547cdaf44bea.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "0bb7c9b4cdded5e9",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "a36d2958",
+      "uk": "Піти"
+    },
+    {
+      "hash": "949b314f",
+      "uk": "Важіль"
+    },
+    {
+      "hash": "28ab3915",
+      "uk": "Висока"
+    },
+    {
+      "hash": "154a6cd8",
+      "uk": "Низька"
+    },
+    {
+      "hash": "782782ad",
+      "uk": "Середній"
+    }
+  ]
+}

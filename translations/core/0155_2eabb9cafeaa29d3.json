@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0155_2eabb9cafeaa29d3.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "6a3d8a0fdfba98bb",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "52da3e6c",
+      "uk": "Не брати участі"
+    },
+    {
+      "hash": "dd794c80",
+      "uk": "Гонка"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "core",
+  "file": "0719_f30f853aafc0456a.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "1a8f830bb96db2b0",
+  "entry_count": 3,
+  "entries": [
+    {
+      "hash": "e5f46e35",
+      "uk": "Подивитись"
+    },
+    {
+      "hash": "50980226",
+      "uk": "Ти в порядку?"
+    },
+    {
+      "hash": "68f09f37",
+      "uk": "Дати сигарету"
+    }
+  ]
+}

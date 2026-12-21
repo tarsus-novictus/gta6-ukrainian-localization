@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "1043_f5cccd477de66a1b.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "3e131d4f72890b25",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "0711b138",
+      "uk": "Молодець"
+    },
+    {
+      "hash": "5dab1045",
+      "uk": "Ключі тверезі"
+    },
+    {
+      "hash": "2fdbc73e",
+      "uk": "Підозрюваний"
+    },
+    {
+      "hash": "5eacd6d9",
+      "uk": "Нема на що дивитись..."
+    },
+    {
+      "hash": "210860b9",
+      "uk": "Що відбувається?"
+    }
+  ]
+}

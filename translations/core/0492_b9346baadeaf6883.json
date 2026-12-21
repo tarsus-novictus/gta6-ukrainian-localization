@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0492_b9346baadeaf6883.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "be1b2f0b29d3141c",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "0a8f958b",
+      "uk": "Поповнити боєприпаси (Заповнено)"
+    },
+    {
+      "hash": "6502b780",
+      "uk": "Поповнити боєприпаси"
+    }
+  ]
+}

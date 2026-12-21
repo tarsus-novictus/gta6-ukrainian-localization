@@ -1,0 +1,17 @@
+{
+  "source": "core",
+  "file": "0942_e968dc77db604afe.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "027e360bac2fba97",
+  "entry_count": 2,
+  "entries": [
+    {
+      "hash": "da107b3b",
+      "uk": "Поверніться на ~o~позицію~s~"
+    },
+    {
+      "hash": "1c1a7483",
+      "uk": "Перейдіть на ~o~початкову позицію~s~"
+    }
+  ]
+}

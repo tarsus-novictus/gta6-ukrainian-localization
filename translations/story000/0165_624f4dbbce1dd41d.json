@@ -1,0 +1,33 @@
+{
+  "source": "story000",
+  "file": "0165_624f4dbbce1dd41d.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "4014cb426e8819cc",
+  "entry_count": 6,
+  "entries": [
+    {
+      "hash": "aa98aa21",
+      "uk": "Виглядаєш як лайно"
+    },
+    {
+      "hash": "c2fd4e3d",
+      "uk": "Що коїться?"
+    },
+    {
+      "hash": "93f82177",
+      "uk": "Продовжуй"
+    },
+    {
+      "hash": "cd4bd20e",
+      "uk": "Смердюча срака?"
+    },
+    {
+      "hash": "2e896ee6",
+      "uk": "Розминка для бет?"
+    },
+    {
+      "hash": "11cc88bc",
+      "uk": "Ти як?"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "core",
+  "file": "0510_66e373f92c78fb85.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "c02da58391b46ffd",
+  "entry_count": 5,
+  "entries": [
+    {
+      "hash": "5ddf300c",
+      "uk": "Відмовитися"
+    },
+    {
+      "hash": "eeb747b1",
+      "uk": "Ти як?"
+    },
+    {
+      "hash": "1d1191c5",
+      "uk": "До побачення"
+    },
+    {
+      "hash": "ab043ef5",
+      "uk": "Дуа д'Ор?"
+    },
+    {
+      "hash": "6781e5f6",
+      "uk": "Дати цигарку"
+    }
+  ]
+}

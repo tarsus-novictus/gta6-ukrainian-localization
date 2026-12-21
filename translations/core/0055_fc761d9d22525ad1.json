@@ -1,0 +1,49 @@
+{
+  "source": "core",
+  "file": "0055_fc761d9d22525ad1.yldb",
+  "ngroups": 2,
+  "table_fingerprint": "17a07226f0f595cb",
+  "entry_count": 10,
+  "entries": [
+    {
+      "hash": "3a902b5b",
+      "uk": "Використовуйте ~INPUTGROUP_LOOK~, щоб зосередити увагу"
+    },
+    {
+      "hash": "9b1ff81c",
+      "uk": "Використовуйте ~INPUTGROUP_MOVE~ та ~INPUTGROUP_LOOK~, щоб зосередити увагу"
+    },
+    {
+      "hash": "11d00a58",
+      "uk": "Утримуйте ~INPUT_SCRIPT_LT~ та ~INPUT_SCRIPT_RT~, щоб глибоко вдихнути"
+    },
+    {
+      "hash": "648413e2",
+      "uk": "Зосередитися"
+    },
+    {
+      "hash": "50bdeece",
+      "uk": "Дихати"
+    },
+    {
+      "hash": "0e30f3ea",
+      "uk": "Натисніть ~INPUT_SCRIPT_RT~ або ~INPUT_SCRIPT_LT~ ще раз, щоб видихнути"
+    },
+    {
+      "hash": "58a6e4af",
+      "uk": "Відпустіть ~INPUT_SCRIPT_LT~ та ~INPUT_SCRIPT_RT~, щоб видихнути"
+    },
+    {
+      "hash": "5a0662f3",
+      "uk": "Натисніть ~INPUT_SCRIPT_RT~ або ~INPUT_SCRIPT_LT~, щоб відпустити думку"
+    },
+    {
+      "hash": "c25649d4",
+      "uk": "Використовуйте ~INPUT_SCRIPT_LT~ та ~INPUT_SCRIPT_RT~, щоб відпустити думку"
+    },
+    {
+      "hash": "a96d3af5",
+      "uk": "Натисніть ~INPUT_SCRIPT_RT~ або ~INPUT_SCRIPT_LT~, щоб глибоко вдихнути"
+    }
+  ]
+}
